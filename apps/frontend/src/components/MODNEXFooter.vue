@@ -47,7 +47,7 @@ const messages = defineMessages({
 	},
 	launcher: {
 		id: 'modnex.footer.launcher',
-		defaultMessage: 'MODNEX App',
+		defaultMessage: 'Modrinth App',
 	},
 	hosting: {
 		id: 'modnex.footer.hosting',
