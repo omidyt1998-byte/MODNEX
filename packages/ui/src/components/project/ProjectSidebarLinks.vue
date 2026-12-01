@@ -9,11 +9,11 @@
 			projectV3?.link_urls.store?.url ||
 			project.donation_urls.length > 0
 		"
-		class="flex flex-col gap-3"
+		class="mnx-project-panel mnx-project-panel--links flex flex-col gap-3"
 	>
-		<h2 class="text-lg m-0">{{ formatMessage(messages.title) }}</h2>
+		<h2 class="mnx-project-panel__title text-lg m-0">{{ formatMessage(messages.title) }}</h2>
 		<div
-			class="flex flex-col gap-3 font-semibold [&>a]:flex [&>a]:gap-2 [&>a]:items-center [&>a]:w-fit [&>a]:text-primary [&>a]:leading-[1.2] [&>a:hover]:underline"
+			class="mnx-project-panel__links flex flex-col gap-2 font-semibold [&>a]:flex [&>a]:gap-2 [&>a]:items-center [&>a]:w-fit [&>a]:text-primary [&>a]:leading-[1.2] [&>a:hover]:underline"
 		>
 			<a
 				v-if="project.issues_url"
@@ -213,3 +213,41 @@ const messages = defineMessages({
 	},
 })
 </script>
+
+<style scoped>
+.mnx-project-panel {
+	position: relative;
+	overflow: hidden;
+	padding: 1.15rem !important;
+	border: 1px solid color-mix(in srgb, var(--color-brand) 18%, var(--color-button-border)) !important;
+	border-radius: 1.15rem !important;
+	background:
+		radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--color-brand) 10%, transparent), transparent 60%),
+		linear-gradient(145deg, color-mix(in srgb, var(--color-surface-2) 96%, transparent), var(--color-surface-1)) !important;
+	box-shadow: 0 12px 34px rgb(0 0 0 / 10%), inset 0 1px 0 rgb(255 255 255 / 4%);
+}
+.mnx-project-panel::before {
+	position: absolute;
+	inset: 0 auto 0 0;
+	width: 3px;
+	background: linear-gradient(180deg, var(--color-brand), transparent 85%);
+	content: '';
+}
+.mnx-project-panel__title { font-weight: 800 !important; letter-spacing: -.025em; }
+.mnx-project-panel__links :deep(a) {
+	width: 100% !important;
+	min-height: 2.45rem;
+	padding: .55rem .65rem;
+	border: 1px solid transparent;
+	border-radius: .75rem;
+	text-decoration: none !important;
+	transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+.mnx-project-panel__links :deep(a:hover) {
+	transform: translateX(-2px);
+	border-color: color-mix(in srgb, var(--color-brand) 24%, transparent);
+	background: color-mix(in srgb, var(--color-brand) 10%, var(--color-surface-2));
+}
+.mnx-project-panel__links :deep(a > svg:first-child) { color: var(--color-brand); }
+.mnx-project-panel__links :deep(.external-icon) { margin-inline-start: auto; opacity: .55; }
+</style>
