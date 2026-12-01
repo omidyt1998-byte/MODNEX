@@ -29,6 +29,13 @@ export default defineNuxtPlugin(async () => {
 	const keybinds = useModerationKeybinds()
 	const settings = useModerationSettings()
 	const auth = await useAuth()
+	const configuredSiteUrl = String(config.public.siteUrl || window.location.origin)
+	let siteOrigin = window.location.origin
+	try {
+		siteOrigin = new URL(configuredSiteUrl, window.location.origin).origin
+	} catch {
+		// Fall back to the current MODNEX origin if a custom URL is malformed.
+	}
 
 	window.addEventListener('keydown', (event) => {
 		if (event.repeat || !isStaff(auth.value.user)) {
@@ -42,7 +49,7 @@ export default defineNuxtPlugin(async () => {
 
 		keybinds.value.handle(event, {
 			scope: 'global',
-			officialUrl: `${String(config.public.siteUrl).replace(/\/+$/, '')}${pathAndSearch}`,
+			officialUrl: `${siteOrigin}${pathAndSearch}`,
 			alternativeUrl: alternativeOrigin ? `${alternativeOrigin}${pathAndSearch}` : '',
 			notifyCopied,
 		})
