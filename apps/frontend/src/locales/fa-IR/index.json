@@ -78,7 +78,7 @@
     "message": "پلاگین‌ها"
   },
   "modnex.footer.powered-by": {
-    "message": "داده پروژه‌ها از API رسمی Modrinth دریافت می‌شود."
+    "message": "داده‌های پروژه از API رسمی Modrinth دریافت می‌شوند."
   },
   "modnex.footer.projects": {
     "message": "پروژه‌های شما"
@@ -117,7 +117,7 @@
     "message": "جست‌وجو"
   },
   "modnex.home.search.placeholder": {
-    "message": "جست‌وجوی مود، مودپک، شیدر و ..."
+    "message": "جست‌وجوی مود، مودپک، شیدر و موارد دیگر..."
   },
   "modnex.nav.creators": {
     "message": "سازندگان"
@@ -267,19 +267,19 @@
     "message": "جست‌وجو"
   },
   "layout.nav.discover": {
-    "message": "کشف محتوا"
+    "message": "کاوش"
   },
   "layout.menu-toggle.action": {
     "message": "باز و بسته‌کردن منو"
   },
   "layout.avatar.alt": {
-    "message": "تصویر نمایه شما"
+    "message": "تصویر نمایهٔ شما"
   },
   "layout.action.change-theme": {
     "message": "تغییر پوسته"
   },
   "layout.nav.modrinth-home-page": {
-    "message": "صفحه اصلی MODNEX"
+    "message": "صفحهٔ اصلی MODNEX"
   },
   "layout.action.create-new": {
     "message": "ساخت مورد جدید..."
@@ -291,7 +291,7 @@
     "message": "تأیید ایمیل لازم است"
   },
   "layout.publish.email-verification-required.description": {
-    "message": "برای انتشار در MODNEX باید ایمیل خود را تأیید کنید."
+    "message": "برای انتشار در MODNEX ابتدا باید نشانی ایمیلت را تأیید کنی."
   },
   "layout.action.review-projects": {
     "message": "بررسی پروژه‌ها"
@@ -309,19 +309,19 @@
     "message": "جست‌وجوی فایل"
   },
   "layout.action.manage-server-notices": {
-    "message": "مدیریت اعلان‌های سرور"
+    "message": "مدیریت اطلاعیه‌های سرور"
   },
   "layout.action.analytics-events": {
-    "message": "رویدادهای تحلیلی"
+    "message": "رویدادهای آماری"
   },
   "layout.action.new-project": {
-    "message": "پروژه جدید"
+    "message": "پروژهٔ جدید"
   },
   "layout.action.new-server-project": {
-    "message": "پروژه سرور جدید"
+    "message": "پروژهٔ سرور جدید"
   },
   "layout.action.new-collection": {
-    "message": "مجموعه جدید"
+    "message": "مجموعهٔ جدید"
   },
   "layout.action.new-organization": {
     "message": "سازمان جدید"
@@ -331,9 +331,6 @@
   },
   "layout.nav.saved-projects": {
     "message": "پروژه‌های ذخیره‌شده"
-  },
-  "layout.nav.upgrade-to-modrinth-plus": {
-    "message": "ارتقا به MODNEX+"
   },
   "layout.nav.projects": {
     "message": "پروژه‌ها"
@@ -348,7 +345,7 @@
     "message": "گزارش‌های فعال"
   },
   "layout.nav.switch-account": {
-    "message": "تغییر حساب"
+    "message": "تعویض حساب"
   },
   "layout.nav.add-account": {
     "message": "افزودن حساب"
@@ -360,7 +357,7 @@
     "message": "ادامه بدون ورود"
   },
   "layout.nav.switch-account-failed": {
-    "message": "تغییر حساب انجام نشد. دوباره تلاش کنید."
+    "message": "تعویض حساب انجام نشد. دوباره تلاش کن."
   },
   "layout.mobile.open-menu": {
     "message": "بازکردن منو"
@@ -369,22 +366,22 @@
     "message": "بستن منو"
   },
   "layout.meta.description": {
-    "message": "مودها، مودپک‌ها، شیدرها، ریسورس‌پک‌ها، دیتاپک‌ها و پلاگین‌های ماینکرفت را در MODNEX کشف و منتشر کن."
+    "message": "MODNEX؛ کتابخانه‌ای برای کشف و انتشار مودها، مودپک‌ها، شیدرها، بسته‌های منبع، دیتاپک‌ها و پلاگین‌های ماینکرفت."
   },
   "layout.meta.og-description": {
-    "message": "کشف و انتشار محتوای ماینکرفت در MODNEX"
+    "message": "پروژه‌های ماینکرفت را در MODNEX کشف و منتشر کن."
   },
   "auth.sign-in.sign-in-with": {
     "message": "ورود به MODNEX"
   },
   "auth.sign-in.provider-notice": {
-    "message": "احراز هویت از طریق سرویس رسمی حساب کاربری Modrinth انجام می‌شود. برای ورود به MODNEX از حساب موجود Modrinth خود استفاده کنید."
+    "message": "ورود به MODNEX از طریق سرویس رسمی حساب کاربری Modrinth انجام می‌شود. با همان حساب Modrinth خود ادامه بده؛ MODNEX برایت گذرواژهٔ جداگانه‌ای ایجاد نمی‌کند."
   },
   "auth.sign-in.launcher.reauthenticate.title": {
-    "message": "تأیید حساب MODNEX"
+    "message": "تأیید دوبارهٔ حساب MODNEX"
   },
   "auth.sign-in.choose-account": {
-    "message": "یک حساب برای MODNEX انتخاب کنید"
+    "message": "انتخاب حساب برای MODNEX"
   },
   "modnex.desktop.title": {
     "message": "نسخه دسکتاپ MODNEX"
@@ -532,5 +529,215 @@
   },
   "auth.sign-in.launcher.complete.go-to-website": {
     "message": "بازگشت به MODNEX"
+  },
+  "modnex.home.eyebrow": {
+    "message": "کتابخانهٔ جامعهٔ ماینکرفت"
+  },
+  "modnex.home.heading": {
+    "message": "ماجراجویی بعدی‌ات را در ماینکرفت پیدا کن."
+  },
+  "modnex.home.intro": {
+    "message": "مودها، مودپک‌ها، شیدرها و پروژه‌های جامعه را در یک کتابخانهٔ یکپارچه کشف کن."
+  },
+  "modnex.home.search.label": {
+    "message": "جست‌وجوی پروژه‌های ماینکرفت"
+  },
+  "modnex.home.search.button": {
+    "message": "جست‌وجو"
+  },
+  "modnex.home.searching": {
+    "message": "در حال جست‌وجو..."
+  },
+  "modnex.home.search.error": {
+    "message": "جست‌وجو ناموفق بود. دوباره تلاش کن."
+  },
+  "modnex.home.search.no-results": {
+    "message": "پروژه‌ای با این عبارت پیدا نشد."
+  },
+  "modnex.home.search.all-results": {
+    "message": "نمایش همهٔ نتایج"
+  },
+  "modnex.home.categories.label": {
+    "message": "دسته‌بندی‌ها"
+  },
+  "modnex.home.category.mods": {
+    "message": "مودها"
+  },
+  "modnex.home.category.modpacks": {
+    "message": "مودپک‌ها"
+  },
+  "modnex.home.category.shaders": {
+    "message": "شیدرها"
+  },
+  "modnex.home.category.resourcepacks": {
+    "message": "بسته‌های منبع"
+  },
+  "modnex.home.category.datapacks": {
+    "message": "دیتاپک‌ها"
+  },
+  "modnex.home.category.plugins": {
+    "message": "پلاگین‌ها"
+  },
+  "modnex.home.category.servers": {
+    "message": "سرورها"
+  },
+  "modnex.home.explore": {
+    "message": "کاوش پروژه‌ها"
+  },
+  "modnex.home.sign-in": {
+    "message": "ورود به حساب"
+  },
+  "modnex.home.dashboard": {
+    "message": "رفتن به داشبورد"
+  },
+  "modnex.home.featured.eyebrow": {
+    "message": "منتخب‌های جامعه"
+  },
+  "modnex.home.featured.title": {
+    "message": "پروژه‌هایی که ارزش کشف‌کردن دارند"
+  },
+  "modnex.home.featured.intro": {
+    "message": "گزیده‌ای از پروژه‌های جامعهٔ ماینکرفت."
+  },
+  "modnex.home.featured.empty": {
+    "message": "پروژه‌های منتخب به‌زودی اینجا نمایش داده می‌شوند."
+  },
+  "modnex.home.browse-all": {
+    "message": "مشاهدهٔ همهٔ پروژه‌ها"
+  },
+  "modnex.home.feature.search.title": {
+    "message": "جست‌وجوی هدفمند"
+  },
+  "modnex.home.feature.search.description": {
+    "message": "پروژه‌ها را بر اساس نام پیدا کن و با فیلترهای دقیق، انتخابت را محدودتر کن."
+  },
+  "modnex.home.feature.explore.title": {
+    "message": "دسته‌بندی‌های متنوع"
+  },
+  "modnex.home.feature.explore.description": {
+    "message": "مود، مودپک، شیدر، بستهٔ منبع، دیتاپک، پلاگین و سرور را کاوش کن."
+  },
+  "modnex.home.feature.creator.title": {
+    "message": "فضایی برای سازندگان"
+  },
+  "modnex.home.feature.creator.description": {
+    "message": "پروژه منتشر کن، نسخه‌ها را مدیریت کن و جامعهٔ خودت را از تغییرات باخبر نگه دار."
+  },
+  "modnex.plus.status": {
+    "message": "در دست توسعه"
+  },
+  "modnex.plus.title": {
+    "message": "MODNEX+ در راه است"
+  },
+  "modnex.plus.description": {
+    "message": "اشتراک MODNEX+ هنوز منتشر نشده است. در این صفحه امکان ثبت اشتراک، پرداخت یا انجام عملیات مالی وجود ندارد."
+  },
+  "modnex.plus.explore": {
+    "message": "کاوش پروژه‌ها"
+  },
+  "layout.banner.add-email.description": {
+    "message": "برای امنیت حساب، لازم است یک نشانی ایمیل به حساب خود اضافه کنی."
+  },
+  "layout.banner.verify-email.description": {
+    "message": "برای امنیت حساب، لازم است نشانی ایمیل خود را تأیید کنی."
+  },
+  "layout.banner.preview.title": {
+    "message": "این یک نسخهٔ پیش‌نمایش از MODNEX است."
+  },
+  "layout.banner.preview.description": {
+    "message": "این نسخه برای آزمایش و بررسی قابلیت‌های در حال توسعه ساخته شده است. شاخهٔ ساخت: {ref}."
+  },
+  "layout.banner.staging.title": {
+    "message": "در محیط آزمایشی MODNEX هستی."
+  },
+  "layout.banner.staging.description": {
+    "message": "این محیط برای آزمایش و اشکال‌زدایی استفاده می‌شود و ممکن است نسخه‌های در حال توسعه را اجرا کند."
+  },
+  "layout.banner.account-action": {
+    "message": "اقدام لازم برای حساب"
+  },
+  "layout.banner.add-email.button": {
+    "message": "رفتن به تنظیمات حساب"
+  },
+  "layout.banner.verify-email.action": {
+    "message": "ارسال دوبارهٔ ایمیل تأیید"
+  },
+  "layout.banner.subscription-payment-failed.title": {
+    "message": "نیاز به بررسی پرداخت اشتراک"
+  },
+  "layout.banner.subscription-payment-failed.description": {
+    "message": "تمدید یک یا چند اشتراک ناموفق بوده است. برای جلوگیری از قطع دسترسی، روش پرداخت را بررسی کن."
+  },
+  "layout.banner.subscription-payment-failed.button": {
+    "message": "به‌روزرسانی اطلاعات پرداخت"
+  },
+  "layout.banner.tax.title": {
+    "message": "فرم مالیاتی لازم است"
+  },
+  "layout.banner.tax.description": {
+    "message": "برای ادامهٔ برداشت درآمد، لازم است فرم مالیاتی تکمیل شود. برداشت‌ها تا زمان ارسال فرم متوقف می‌مانند."
+  },
+  "layout.banner.tax.action": {
+    "message": "تکمیل فرم مالیاتی"
+  },
+  "layout.banner.tin-mismatch.title": {
+    "message": "اطلاعات مالیاتی تأیید نشد"
+  },
+  "layout.banner.tin-mismatch.description": {
+    "message": "برداشت‌ها موقتاً متوقف شده‌اند؛ برای اصلاح اطلاعات مالیاتی با پشتیبانی تماس بگیر."
+  },
+  "layout.banner.tin-mismatch.action": {
+    "message": "تماس با پشتیبانی"
+  },
+  "layout.banner.build-fail.title": {
+    "message": "ساخت وضعیت سایت از API ناموفق بود."
+  },
+  "layout.banner.build-fail.description": {
+    "message": "سایت نتوانست هنگام ساخت، اطلاعات اولیه را از API دریافت کند. ممکن است سرویس موقتاً در دسترس نباشد یا تنظیمات نادرست باشند. نشانی API: {url} — خطاها: {errors}"
+  },
+  "layout.banner.build-fail.ignore": {
+    "message": "نادیده‌گرفتن"
+  },
+  "layout.banner.build-fail.always-ignore": {
+    "message": "همیشه نادیده بگیر"
+  },
+  "auth.two-factor.incorrect-code": {
+    "message": "کد دومرحله‌ای نادرست است. دوباره تلاش کن یا از کد پشتیبان استفاده کن."
+  },
+  "auth.sign-in.forgot-password": {
+    "message": "گذرواژه را فراموش کرده‌ای؟"
+  },
+  "auth.sign-in.no-account": {
+    "message": "حساب کاربری نداری؟"
+  },
+  "auth.sign-in.create-account": {
+    "message": "ساخت حساب"
+  },
+  "auth.sign-in.reauthenticate.use-different-account": {
+    "message": "استفاده از حسابی دیگر"
+  },
+  "auth.sign-in.add-account": {
+    "message": "افزودن حساب"
+  },
+  "auth.sign-in.choose-existing-account": {
+    "message": "استفاده از حساب موجود"
+  },
+  "auth.sign-in.2fa.label": {
+    "message": "تأیید هویت دومرحله‌ای"
+  },
+  "auth.sign-in.2fa.description": {
+    "message": "کد ۶ رقمی برنامهٔ تأیید هویت یا یکی از کدهای پشتیبان را وارد کن."
+  },
+  "auth.continue-with-provider": {
+    "message": "ادامه با {provider}"
+  },
+  "auth.sign-in.continue-with-email": {
+    "message": "ادامه با ایمیل"
+  },
+  "auth.sign-in.last-sign-in": {
+    "message": "آخرین روش استفاده‌شده"
+  },
+  "auth.sign-in.continue-with-passkey": {
+    "message": "ادامه با کلید عبور"
   }
 }
