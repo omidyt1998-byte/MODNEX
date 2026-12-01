@@ -476,7 +476,7 @@
 				</div>
 
 				<div class="normal-page__content">
-					<NavTabs :links="navLinks" replace page-nav />
+					<NavTabs :links="navLinks" replace page-nav class="mnx-project-tabs" />
 					<GameAwardsNomineeCard
 						v-if="gameAwardsNominee && isProjectDescriptionPage"
 						v-bind="gameAwardsNominee"
@@ -2579,5 +2579,37 @@ provideProjectPageContext({
 
 .new-page {
 	column-gap: 1.5rem;
+}
+</style>
+
+<style scoped>
+.mnx-project-tabs {
+	margin-bottom: 1rem;
+	padding: .35rem;
+	border: 1px solid color-mix(in srgb, var(--color-brand) 18%, var(--color-button-border));
+	border-radius: 1rem;
+	background: linear-gradient(120deg, color-mix(in srgb, var(--color-surface-2) 96%, transparent), var(--color-surface-1));
+	box-shadow: 0 8px 24px rgb(0 0 0 / 8%), inset 0 1px 0 rgb(255 255 255 / 4%);
+}
+.mnx-project-tabs :deep(a),
+.mnx-project-tabs :deep(button) {
+	min-height: 2.55rem;
+	border: 1px solid transparent;
+	border-radius: .75rem;
+	font-weight: 750;
+	transition: color 160ms ease, background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+.mnx-project-tabs :deep(a:hover),
+.mnx-project-tabs :deep(button:hover) {
+	transform: translateY(-1px);
+	border-color: color-mix(in srgb, var(--color-brand) 25%, transparent);
+	background: color-mix(in srgb, var(--color-brand) 9%, var(--color-surface-2));
+}
+.mnx-project-tabs :deep([aria-current="page"]),
+.mnx-project-tabs :deep(.router-link-active) {
+	border-color: color-mix(in srgb, var(--color-brand) 30%, transparent);
+	background: linear-gradient(135deg, color-mix(in srgb, var(--color-brand) 20%, var(--color-surface-2)), color-mix(in srgb, var(--color-brand) 8%, var(--color-surface-2)));
+	color: var(--color-contrast);
+	box-shadow: inset 0 1px 0 rgb(255 255 255 / 7%);
 }
 </style>
