@@ -700,7 +700,7 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 .search-background {
 	width: 100%;
 	height: 20rem;
-	background-image: url('https://minecraft.wiki/images/Tiny_Takeover_Key_Art.png?025dc');
+	background-image: radial-gradient(ellipse at 18% 20%, rgba(57, 184, 255, 0.28), transparent 38rem), radial-gradient(ellipse at 82% 10%, rgba(155, 114, 255, 0.22), transparent 34rem), linear-gradient(180deg, rgba(8, 11, 20, 0.2), transparent);
 	background-size: cover;
 	background-position: 50% 25%;
 	pointer-events: none;
