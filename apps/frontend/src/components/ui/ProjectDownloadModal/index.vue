@@ -14,6 +14,15 @@
 		</template>
 		<template #default>
 			<div v-if="project" class="mx-auto flex w-full flex-col gap-4">
+				<div class="mnx-download-hero">
+					<div class="mnx-download-hero__icon">
+						<DownloadIcon aria-hidden="true" />
+					</div>
+					<div class="mnx-download-hero__copy">
+						<span>{{ formatMessage(messages.downloadCenterLabel) }}</span>
+						<p>{{ formatMessage(messages.downloadCenterDescription) }}</p>
+					</div>
+				</div>
 				<DownloadProject
 					:project="project"
 					:versions="versions"
@@ -866,3 +875,57 @@ onUnmounted(() => {
 
 defineExpose({ show, hide })
 </script>
+
+<style scoped lang="scss">
+.mnx-download-hero {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	padding: 1rem;
+	border: 1px solid color-mix(in srgb, var(--color-brand) 28%, var(--color-button-border));
+	border-radius: 1.1rem;
+	background:
+		radial-gradient(ellipse at 0% 0%, color-mix(in srgb, var(--color-brand) 18%, transparent), transparent 68%),
+		color-mix(in srgb, var(--color-surface-2) 84%, transparent);
+}
+
+.mnx-download-hero__icon {
+	display: grid;
+	width: 2.85rem;
+	height: 2.85rem;
+	flex: 0 0 auto;
+	place-items: center;
+	border: 1px solid color-mix(in srgb, var(--color-brand) 34%, transparent);
+	border-radius: 0.9rem;
+	background: color-mix(in srgb, var(--color-brand) 15%, transparent);
+	color: var(--color-brand);
+}
+
+.mnx-download-hero__icon :deep(svg) {
+	width: 1.35rem;
+	height: 1.35rem;
+}
+
+.mnx-download-hero__copy {
+	min-width: 0;
+}
+
+.mnx-download-hero__copy > span {
+	color: var(--color-contrast);
+	font-size: 0.95rem;
+	font-weight: 800;
+}
+
+.mnx-download-hero__copy p {
+	margin: 0.2rem 0 0;
+	color: var(--color-secondary);
+	font-size: 0.82rem;
+	line-height: 1.65;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mnx-download-hero {
+		transition: none;
+	}
+}
+</style>
