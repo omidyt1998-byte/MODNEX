@@ -561,11 +561,10 @@ html.light .mnx-glass-panel {
 }
 
 /* These are not MODNEX products; keep their pages reachable by URL, not promoted in navigation. */
-.layout a[href='/app'],
-.layout a[href='/hosting'],
-.layout a[href^='/app?'],
-.layout a[href^='/hosting?'],
+.layout a[href^='/app'],
+.layout a[href^='/hosting'],
 .layout a[href*='modrinth.com/app'],
+.layout a[href*='modrinth.com/hosting'],
 .layout a[href*='modrinth.com/servers'],
 .layout .app-btn {
 	display: none !important;
