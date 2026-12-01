@@ -1,0 +1,85 @@
+:root {
+  color-scheme: dark;
+  --mnx-bg: #080b14;
+  --mnx-surface: #101626;
+  --mnx-surface-raised: #172238;
+  --mnx-glass: rgba(16, 22, 38, 0.78);
+  --mnx-text: #f4f7ff;
+  --mnx-muted: #9aa8c2;
+  --mnx-blue: #39b8ff;
+  --mnx-violet: #9b72ff;
+  --mnx-cyan: #42e7d5;
+  --mnx-border: rgba(157, 181, 220, 0.14);
+  --mnx-border-strong: rgba(83, 183, 255, 0.34);
+  --mnx-shadow-blue: 0 0 32px rgba(57, 184, 255, 0.13);
+  --mnx-shadow-violet: 0 0 36px rgba(155, 114, 255, 0.14);
+  --mnx-radius-card: 1.15rem;
+  --mnx-motion-fast: 150ms;
+  --mnx-motion-normal: 240ms;
+  --mnx-ease: cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(57, 184, 255, 0.09), transparent 34rem),
+    radial-gradient(ellipse at 92% 14%, rgba(155, 114, 255, 0.09), transparent 38rem),
+    var(--mnx-bg);
+}
+
+.mnx-brand-gradient {
+  background: linear-gradient(105deg, var(--mnx-blue), #72d6ff 48%, var(--mnx-violet));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.mnx-glass-panel {
+  border: 1px solid var(--mnx-border);
+  border-radius: var(--mnx-radius-card);
+  background: var(--mnx-glass);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.mnx-card-interactive {
+  transition:
+    border-color var(--mnx-motion-normal) var(--mnx-ease),
+    background-color var(--mnx-motion-normal) var(--mnx-ease),
+    transform var(--mnx-motion-normal) var(--mnx-ease),
+    box-shadow var(--mnx-motion-normal) var(--mnx-ease);
+}
+
+.mnx-card-interactive:hover {
+  transform: translateY(-3px);
+  border-color: var(--mnx-border-strong);
+  box-shadow: var(--mnx-shadow-blue), 0 18px 48px rgba(0, 0, 0, 0.24);
+}
+
+.mnx-focus-ring:focus-visible {
+  outline: 2px solid var(--mnx-cyan);
+  outline-offset: 3px;
+}
+
+html[dir='rtl'] {
+  text-align: start;
+}
+
+html[dir='rtl'] body {
+  font-feature-settings: 'kern';
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mnx-card-interactive {
+    transition: none;
+  }
+
+  .mnx-card-interactive:hover {
+    transform: none;
+  }
+}
