@@ -375,7 +375,7 @@
     "message": "ورود به MODNEX"
   },
   "auth.sign-in.provider-notice": {
-    "message": "ورود به MODNEX از طریق سرویس رسمی حساب کاربری Modrinth انجام می‌شود. با همان حساب Modrinth خود ادامه بده؛ MODNEX برایت گذرواژهٔ جداگانه‌ای ایجاد نمی‌کند."
+    "message": "با ایمیل و گذرواژه یا روش‌های ورود پشتیبانی‌شده وارد حساب مستقل MODNEX شو. اتصال اختیاری Modrinth کاملاً جداگانه مدیریت می‌شود."
   },
   "auth.sign-in.launcher.reauthenticate.title": {
     "message": "ورود به نسخهٔ دسکتاپ MODNEX"
@@ -459,10 +459,10 @@
     "message": "مجموعه‌ها"
   },
   "auth.sign-up.provider-notice": {
-    "message": "ساخت حساب و ورود به‌صورت امن توسط سرویس رسمی حساب کاربری Modrinth انجام می‌شود. MODNEX گذرواژهٔ حساب شما را ذخیره نمی‌کند."
+    "message": "حساب MODNEX با ایمیل و گذرواژه ساخته می‌شود. اتصال اختیاری Modrinth مستقل است و به حساب MODNEX وابستگی ندارد."
   },
   "auth.sign-up.legal-dislaimer": {
-    "message": "با ساخت حساب، با <terms-link>شرایط استفاده از سرویس حساب</terms-link> و <privacy-policy-link>سیاست حفظ حریم خصوصی</privacy-policy-link> ارائه‌دهندهٔ رسمی حساب Modrinth موافقت می‌کنی."
+    "message": "با ساخت حساب MODNEX، با <terms-link>شرایط استفادهٔ MODNEX</terms-link> و <privacy-policy-link>سیاست حفظ حریم خصوصی MODNEX</privacy-policy-link> موافقت می‌کنی."
   },
   "auth.create-account.date-of-birth.not-meet-age-requirement": {
     "message": "شرایط سنی ارائه‌دهندهٔ سرویس حساب را نداری."
@@ -793,5 +793,86 @@
   },
   "modnex.nav.categories": {
     "message": "دسته‌بندی‌ها"
+  },
+  "auth.google-coming-soon": {
+    "message": "گوگل · به‌زودی"
+  },
+  "project.download.center-label": {
+    "message": "مرکز دریافت MODNEX"
+  },
+  "project.download.center-description": {
+    "message": "نسخهٔ سازگار ماینکرفت و لودر را انتخاب کن و فایل پروژه را همراه وابستگی‌های لازم دریافت کن."
+  },
+  "project.download.download": {
+    "message": "دانلود"
+  },
+  "project.download.title": {
+    "message": "دانلود {title}"
+  },
+  "project.download.download-as-zip": {
+    "message": "دانلود به‌صورت ZIP"
+  },
+  "project.download.download-with-dependencies": {
+    "message": "دانلود همراه وابستگی‌ها"
+  },
+  "project.download.download-with-recommended": {
+    "message": "دانلود همراه موارد پیشنهادی"
+  },
+  "project.download.download-with-recommended-as-zip": {
+    "message": "دانلود موارد پیشنهادی به‌صورت ZIP"
+  },
+  "project.download.failed-title": {
+    "message": "دانلود فایل‌ها ناموفق بود"
+  },
+  "project.download.failed-description": {
+    "message": "دانلود یک یا چند فایل انجام نشد. دوباره تلاش کن."
+  },
+  "project.download.base-game-version-incompatible-tooltip": {
+    "message": "این نسخهٔ ماینکرفت با پروژهٔ اصلی سازگار نیست."
+  },
+  "project.download.base-loader-incompatible-tooltip": {
+    "message": "این لودر با پروژهٔ اصلی سازگار نیست."
+  },
+  "project.download.compatible-version-title": {
+    "message": "نسخه‌های سازگار"
+  },
+  "project.download.no-game-versions-found": {
+    "message": "نسخه‌ای از ماینکرفت پیدا نشد."
+  },
+  "project.download.no-versions-available": {
+    "message": "برای نسخهٔ {gameVersion} و لودر {platform} نسخه‌ای موجود نیست."
+  },
+  "project.download.platform-unsupported-tooltip": {
+    "message": "{title} از {platform} برای نسخهٔ {gameVersion} پشتیبانی نمی‌کند."
+  },
+  "project.download.search-game-versions": {
+    "message": "جست‌وجو یا انتخاب نسخهٔ ماینکرفت"
+  },
+  "project.download.select-game-version": {
+    "message": "انتخاب نسخهٔ ماینکرفت"
+  },
+  "project.download.select-platform": {
+    "message": "انتخاب لودر"
+  },
+  "project.download.show-all-versions": {
+    "message": "نمایش همهٔ نسخه‌ها"
+  },
+  "project.download.unknown-loader": {
+    "message": "لودر ناشناخته"
+  },
+  "project.download.dependencies-title": {
+    "message": "وابستگی‌های ضروری"
+  },
+  "project.download.recommended-title": {
+    "message": "وابستگی‌های پیشنهادی"
+  },
+  "project.download.duplicate-dependencies-hidden": {
+    "message": "وابستگی‌های تکراری پنهان شده‌اند."
+  },
+  "project.download.required-resource-pack-admonition": {
+    "message": "این دیتاپک به یک ریسورس‌پک هم نیاز دارد. آن را دانلود کن و در پوشهٔ {folder} قرار بده."
+  },
+  "project.download.dependency-resource-pack-admonition": {
+    "message": "این پروژه وابستگی‌ای دارد که به ریسورس‌پک نیاز دارد. آن را دانلود کن و در پوشهٔ {folder} قرار بده."
   }
 }
