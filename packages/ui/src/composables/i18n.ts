@@ -36,7 +36,7 @@ export interface LocaleDefinition {
 }
 
 export const LOCALES: LocaleDefinition[] = [
-	// Commented out as it's RTL - will enable when we have better RTL support
+	// Additional RTL locales should be enabled only with complete layout-direction support.
 	// {
 	// 	code: 'ar-SA',
 	// 	name: 'العربية (السعودية)',
@@ -70,6 +70,13 @@ export const LOCALES: LocaleDefinition[] = [
 			id: 'locale.en-US',
 			defaultMessage: 'English (United States)',
 		}),
+	},
+	{
+		code: 'fa-IR',
+		name: 'فارسی',
+		translatedName: defineMessage({ id: 'locale.fa-IR', defaultMessage: 'Persian' }),
+		dir: 'rtl',
+		serverLanguageCode: 'fa',
 	},
 	{
 		code: 'es-419',
