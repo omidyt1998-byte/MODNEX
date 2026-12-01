@@ -1,64 +1,11 @@
 <script setup lang="ts">
-import { getChangelog, type Product } from '@modrinth/blog'
-import { ChangelogEntry, NavTabs } from '@modrinth/ui'
-import Timeline from '@modrinth/ui/src/components/base/Timeline.vue'
-
-const route = useRoute()
-
-const filter = ref<Product | undefined>(undefined)
-const allChangelogEntries = ref(getChangelog())
-
-function updateFilter() {
-	if (route.query.filter) {
-		filter.value = route.query.filter as Product
-	} else {
-		filter.value = undefined
-	}
-}
-
-updateFilter()
-
-watch(
-	() => route.query,
-	() => updateFilter(),
-)
-
-const changelogEntries = computed(() =>
-	allChangelogEntries.value.filter((x) => !filter.value || x.product === filter.value),
-)
+await navigateTo('/news/changelog', { replace: true, redirectCode: 302 })
 </script>
 
 <template>
-	<NavTabs
-		:links="[
-			{
-				label: 'All',
-				href: '',
-			},
-			{
-				label: 'Platform',
-				href: 'web',
-			},
-			{
-				label: 'Hosting',
-				href: 'hosting',
-			},
-			{
-				label: 'App',
-				href: 'app',
-			},
-		]"
-		query="filter"
-		class="mb-4"
-	/>
-	<Timeline fade-out-end>
-		<ChangelogEntry
-			v-for="(entry, index) in changelogEntries"
-			:key="entry.date"
-			:entry="entry"
-			:first="index === 0"
-			:show-type="filter === undefined"
-			has-link
-		/>
-	</Timeline>
+	<main class="mx-auto flex min-h-[50vh] max-w-3xl flex-col items-center justify-center gap-4 px-6 text-center">
+		<h1 class="text-2xl font-bold text-contrast">MODNEX</h1>
+		<p class="text-secondary">This page is now part of the MODNEX updates area.</p>
+		<NuxtLink class="text-link underline" to="/news/changelog">Continue to MODNEX updates</NuxtLink>
+	</main>
 </template>
