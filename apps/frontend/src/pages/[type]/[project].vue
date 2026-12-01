@@ -513,7 +513,6 @@ import {
 	ScaleIcon,
 	SearchIcon,
 	SettingsIcon,
-	XIcon,
 } from '@modrinth/assets'
 import { moderationSettings } from '@modrinth/moderation'
 import {
