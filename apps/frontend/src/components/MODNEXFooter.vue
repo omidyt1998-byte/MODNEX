@@ -30,10 +30,6 @@ const messages = defineMessages({
 		id: 'modnex.footer.creators',
 		defaultMessage: 'Creators',
 	},
-	tools: {
-		id: 'modnex.footer.tools',
-		defaultMessage: 'Tools',
-	},
 	resources: {
 		id: 'modnex.footer.resources',
 		defaultMessage: 'Resources',
@@ -96,10 +92,6 @@ const year = new Date().getFullYear()
 				<NuxtLink to="/dashboard/projects">{{ formatMessage(messages.projects) }}</NuxtLink>
 				<NuxtLink to="/dashboard/organizations">{{ formatMessage(messages.organizations) }}</NuxtLink>
 				<NuxtLink to="/auth/sign-up">{{ formatMessage(messages.signUp) }}</NuxtLink>
-			</div>
-			<div class="mnx-footer__column">
-				<h3>{{ formatMessage(messages.tools) }}</h3>
-				<NuxtLink to="/discover">{{ formatMessage(messages.discover) }}</NuxtLink>
 			</div>
 			<div class="mnx-footer__column">
 				<h3>{{ formatMessage(messages.resources) }}</h3>
