@@ -1,4 +1,34 @@
 {
+  "landing.button.discover-mods": {
+    "message": "کشف مودها"
+  },
+  "landing.button.go-to-dashboard": {
+    "message": "رفتن به داشبورد"
+  },
+  "landing.heading.the-place-for-minecraft.data-packs": {
+    "message": "دیتاپک‌ها"
+  },
+  "landing.heading.the-place-for-minecraft.modpacks": {
+    "message": "مودپک‌ها"
+  },
+  "landing.heading.the-place-for-minecraft.mods": {
+    "message": "مودها"
+  },
+  "landing.heading.the-place-for-minecraft.plugins": {
+    "message": "پلاگین‌ها"
+  },
+  "landing.heading.the-place-for-minecraft.resource-packs": {
+    "message": "بسته‌های منبع"
+  },
+  "landing.heading.the-place-for-minecraft.servers": {
+    "message": "سرورها"
+  },
+  "landing.heading.the-place-for-minecraft.shaders": {
+    "message": "شیدرها"
+  },
+  "landing.subheading": {
+    "message": "مودها، مودپک‌ها، شیدرها و ساخته‌های جامعه ماینکرفت را در یک کتابخانه سینمایی کشف کن."
+  },
   "modnex.brand.name": {
     "message": "MODNEX"
   },
@@ -23,6 +53,9 @@
   "modnex.footer.creators": {
     "message": "سازندگان"
   },
+  "modnex.footer.datapacks": {
+    "message": "دیتاپک‌ها"
+  },
   "modnex.footer.disclaimer": {
     "message": "MODNEX یک فورک مستقل جامعه است و وابستگی رسمی به موجانگ، مایکروسافت یا شرکت Rinth ندارد."
   },
@@ -35,11 +68,20 @@
   "modnex.footer.launcher": {
     "message": "اپلیکیشن MODNEX"
   },
+  "modnex.footer.modpacks": {
+    "message": "مودپک‌ها"
+  },
+  "modnex.footer.mods": {
+    "message": "مودها"
+  },
   "modnex.footer.news": {
     "message": "اخبار"
   },
   "modnex.footer.organizations": {
     "message": "سازمان‌ها"
+  },
+  "modnex.footer.plugins": {
+    "message": "پلاگین‌ها"
   },
   "modnex.footer.powered-by": {
     "message": "اطلاعات پروژه‌ها با API مودرینث دریافت می‌شود."
@@ -47,8 +89,17 @@
   "modnex.footer.projects": {
     "message": "پروژه‌های شما"
   },
+  "modnex.footer.resourcepacks": {
+    "message": "ریسورس‌پک‌ها"
+  },
   "modnex.footer.resources": {
     "message": "منابع"
+  },
+  "modnex.footer.servers": {
+    "message": "سرورها"
+  },
+  "modnex.footer.shaders": {
+    "message": "شیدرها"
   },
   "modnex.footer.sign-up": {
     "message": "ساخت حساب کاربری"
