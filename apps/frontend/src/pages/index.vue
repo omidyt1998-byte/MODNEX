@@ -1,7 +1,7 @@
 <template>
 	<div>
 		<div class="landing-hero">
-			<ModrinthIcon class="modrinth-icon text-brand" />
+			<MODNEXAnimatedLogo class="modnex-hero-mark" />
 			<h1 class="main-header">
 				<IntlFormatted :message-id="messages.thePlaceForMinecraft">
 					<template #~content>
@@ -22,9 +22,35 @@
 					</template>
 				</IntlFormatted>
 			</h1>
+			<p class="modnex-hero-kicker">{{ formatMessage(messages.heroKicker) }}</p>
 			<h2>
 				{{ formatMessage(messages.discoverHeading) }}
 			</h2>
+			<form class="modnex-hero-search" role="search" @submit.prevent="navigateToSearch">
+				<Input
+					id="modnex-hero-search-input"
+					v-model="searchQuery"
+					:icon="SearchIcon"
+					type="search"
+					name="query"
+					:placeholder="formatMessage(messages.searchPlaceholder)"
+					autocomplete="off"
+					wrapper-class="w-full"
+					@input="updateSearchProjects"
+				/>
+				<button class="modnex-search-submit" type="submit">
+					<SearchIcon aria-hidden="true" />
+					{{ formatMessage(messages.searchAction) }}
+				</button>
+			</form>
+			<nav class="modnex-quick-links" :aria-label="formatMessage(messages.quickLinksLabel)">
+				<ButtonLink type="quiet" to="/discover/mods">{{ formatMessage(contentTypeMessages.mods) }}</ButtonLink>
+				<ButtonLink type="quiet" to="/discover/modpacks">{{ formatMessage(contentTypeMessages.modpacks) }}</ButtonLink>
+				<ButtonLink type="quiet" to="/discover/shaders">{{ formatMessage(contentTypeMessages.shaders) }}</ButtonLink>
+				<ButtonLink type="quiet" to="/discover/resourcepacks">{{ formatMessage(contentTypeMessages.resourcePacks) }}</ButtonLink>
+				<ButtonLink type="quiet" to="/discover/datapacks">{{ formatMessage(contentTypeMessages.dataPacks) }}</ButtonLink>
+				<ButtonLink type="quiet" to="/discover/plugins">{{ formatMessage(contentTypeMessages.plugins) }}</ButtonLink>
+			</nav>
 			<div class="mx-auto mb-20 flex w-fit flex-wrap justify-center gap-5">
 				<ButtonLink type="colored" color="brand" size="xl" to="/discover/mods">
 					<CompassIcon aria-hidden="true" />
@@ -446,7 +472,6 @@ import {
 	CompassIcon,
 	DashboardIcon,
 	LogInIcon,
-	ModrinthIcon,
 	SearchIcon,
 } from '@modrinth/assets'
 import {
@@ -463,6 +488,8 @@ import {
 	useVIntl,
 } from '@modrinth/ui'
 import { ref } from 'vue'
+
+import MODNEXAnimatedLogo from '~/components/MODNEXAnimatedLogo.vue'
 
 import ATLauncherLogo from '~/assets/images/external/atlauncher.svg?component'
 import PrismLauncherLogo from '~/assets/images/external/prism.svg?component'
@@ -501,6 +528,11 @@ async function updateSearchProjects() {
 	searchProjects.value = await getSearchProjects()
 }
 
+function navigateToSearch() {
+	const query = searchQuery.value.trim()
+	void navigateTo({ path: '/discover/mods', query: query ? { query } : undefined })
+}
+
 async function getSearchProjects() {
 	try {
 		const res = await labrinth.projects_v2.search({
@@ -522,12 +554,28 @@ if (searchProjects.value.length === 0) {
 const messages = defineMessages({
 	thePlaceForMinecraft: {
 		id: 'landing.heading.the-place-for-minecraft',
-		defaultMessage: 'The place for Minecraft {content}',
+		defaultMessage: 'Your Minecraft universe, expanded with {content}',
 	},
 	discoverHeading: {
 		id: 'landing.subheading',
 		defaultMessage:
-			'Discover, play, and share Minecraft content through our open-source platform built for the community.',
+			'Explore mods, modpacks, shaders, and community-made creations from one cinematic library.',
+	},
+	heroKicker: {
+		id: 'modnex.home.kicker',
+		defaultMessage: 'THE MODDING UNIVERSE, REIMAGINED',
+	},
+	searchPlaceholder: {
+		id: 'modnex.home.search.placeholder',
+		defaultMessage: 'Search mods, modpacks, shaders, and more...',
+	},
+	searchAction: {
+		id: 'modnex.home.search.action',
+		defaultMessage: 'Search',
+	},
+	quickLinksLabel: {
+		id: 'modnex.home.quick-links.label',
+		defaultMessage: 'Browse content types',
 	},
 	discoverMods: {
 		id: 'landing.button.discover-mods',
@@ -578,7 +626,7 @@ const messages = defineMessages({
 	findWhatYouWantDescription: {
 		id: 'landing.feature.search.description',
 		defaultMessage:
-			"Modrinth's lightning-fast search and powerful filters let you find what you want as you type.",
+			'MODNEX search and powerful filters help you find the right project as you type.',
 	},
 	followProjectsHeading: {
 		id: 'landing.feature.follow.heading',
@@ -595,7 +643,7 @@ const messages = defineMessages({
 	playWithLauncherDescription: {
 		id: 'landing.feature.launcher.description',
 		defaultMessage:
-			"Modrinth's open-source API lets launchers add deep integration with Modrinth. You can use Modrinth through <link>our own app</link> and some of the most popular launchers like ATLauncher, MultiMC, and Prism Launcher.",
+			'MODNEX is powered by the open Modrinth API, allowing launchers to integrate project discovery and updates. You can use MODNEX through <link>our own app</link> and popular launchers like ATLauncher, MultiMC, and Prism Launcher.',
 	},
 	notificationsHeading: {
 		id: 'landing.notifications.heading',
@@ -616,7 +664,7 @@ const messages = defineMessages({
 	launcherGraphicAlt: {
 		id: 'landing.launcher.graphic-alt',
 		defaultMessage:
-			'A simplified representation of a Minecraft window, with the Mojang Studios logo in Modrinth green.',
+			'A simplified Minecraft window with MODNEX blue and violet accent lighting.',
 	},
 	prismLauncherLabel: {
 		id: 'landing.launcher.prism-launcher-label',
@@ -624,7 +672,7 @@ const messages = defineMessages({
 	},
 	modrinthAppLabel: {
 		id: 'landing.launcher.modrinth-app-label',
-		defaultMessage: 'Modrinth App',
+		defaultMessage: 'MODNEX App',
 	},
 	atlauncherLabel: {
 		id: 'landing.launcher.atlauncher-label',
@@ -721,8 +769,12 @@ const creatorFeatureMessages = defineMessages({
 
 <style lang="scss" scoped>
 .landing-hero {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
 	background-image: var(--landing-maze-bg);
 	background-size: cover;
+	background-position: center;
 	object-fit: contain;
 	padding: 6rem 1rem 12rem 1rem;
 
@@ -1507,4 +1559,146 @@ const creatorFeatureMessages = defineMessages({
 		font-size: 5.25rem;
 	}
 }
+
+	.modnex-hero-mark {
+		width: 7.5rem;
+		height: 7.5rem;
+		margin-bottom: 1.5rem;
+		filter: drop-shadow(0 0 2rem rgba(57, 184, 255, 0.3));
+	}
+
+	.modnex-hero-kicker {
+		margin: 0 0 1rem;
+		color: var(--mnx-cyan);
+		font-size: 0.75rem;
+		font-weight: 800;
+		letter-spacing: 0.22em;
+		text-transform: uppercase;
+	}
+
+	.modnex-hero-search {
+		box-sizing: border-box;
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		width: min(100%, 48rem);
+		margin: 0 auto 1.25rem;
+		padding: 0.45rem;
+		border: 1px solid var(--mnx-border-strong);
+		border-radius: 1.2rem;
+		background: var(--mnx-glass);
+		box-shadow: var(--mnx-shadow-blue), 0 1.5rem 4rem rgba(0, 0, 0, 0.22);
+		backdrop-filter: blur(1.25rem);
+		-webkit-backdrop-filter: blur(1.25rem);
+
+		:deep(.iconified-input) {
+			width: 100%;
+			min-width: 0;
+			background: transparent;
+			box-shadow: none;
+		}
+
+		:deep(input) {
+			min-height: 3.15rem;
+			border: 0;
+			background: transparent;
+			box-shadow: none;
+		}
+
+		&:focus-within {
+			border-color: var(--mnx-cyan);
+			box-shadow: 0 0 0 3px rgba(66, 231, 213, 0.1), var(--mnx-shadow-blue);
+		}
+	}
+
+	.modnex-search-submit {
+		flex: 0 0 auto;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem;
+		min-height: 3.1rem;
+		padding: 0 1.25rem;
+		border: 0;
+		border-radius: 0.9rem;
+		background: linear-gradient(110deg, var(--mnx-blue), var(--mnx-violet));
+		color: #06101e;
+		font-size: 0.95rem;
+		font-weight: 800;
+		cursor: pointer;
+		transition: filter 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+		box-shadow: 0 0.5rem 1.5rem rgba(57, 184, 255, 0.18);
+
+		&:hover {
+			filter: brightness(1.08);
+			transform: translateY(-1px);
+			box-shadow: 0 0.7rem 1.8rem rgba(57, 184, 255, 0.25);
+		}
+
+		&:focus-visible {
+			outline: 2px solid var(--mnx-cyan);
+			outline-offset: 3px;
+		}
+	}
+
+	.modnex-quick-links {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-wrap: wrap;
+		gap: 0.45rem;
+		width: min(100%, 54rem);
+		margin: 0 auto 2.5rem;
+
+		> a {
+			min-height: 2.2rem;
+			padding: 0.35rem 0.8rem;
+			border: 1px solid var(--mnx-border);
+			border-radius: 999px;
+			background: rgba(15, 23, 40, 0.5);
+			color: var(--landing-color-subheading);
+			font-size: 0.85rem;
+			transition: color 180ms ease, border-color 180ms ease, background 180ms ease;
+
+			&:hover {
+				border-color: var(--mnx-border-strong);
+				background: rgba(57, 184, 255, 0.1);
+				color: var(--mnx-cyan);
+			}
+		}
+	}
+
+	.main-header-strong {
+		background-image: linear-gradient(100deg, #39b8ff 0%, #72d6ff 46%, #a78bfa 100%);
+	}
+
+	@media screen and (max-width: 560px) {
+		.modnex-hero-mark {
+			width: 5.75rem;
+			height: 5.75rem;
+		}
+
+		.modnex-hero-kicker {
+			font-size: 0.65rem;
+			letter-spacing: 0.14em;
+		}
+
+		.modnex-hero-search {
+			flex-direction: column;
+			align-items: stretch;
+			padding: 0.65rem;
+		}
+
+		.modnex-search-submit {
+			width: 100%;
+		}
+
+		.modnex-quick-links {
+			gap: 0.35rem;
+			> a {
+				font-size: 0.75rem;
+			}
+		}
+	}
+
 </style>
