@@ -1,182 +1,106 @@
 <template>
-	<PurchaseModal
-		ref="purchaseModal"
-		:product="midasProduct"
-		:country="country"
-		:publishable-key="config.public.stripePublishableKey"
-		:send-billing-request="
-			async (body) =>
-				await useBaseFetch('billing/payment', { internal: true, method: 'POST', body })
-		"
-		:fetch-payment-data="fetchPaymentData"
-		:on-error="
-			(err) =>
-				addNotification({
-					title: 'An error occurred',
-					type: 'error',
-					text: getApiErrorMessage(err),
-				})
-		"
-		:customer="customer"
-		:payment-methods="paymentMethods"
-		:return-url="`${config.public.siteUrl}/settings/billing`"
-	/>
-	<div class="main-hero">
-		<div class="flex max-w-screen-lg flex-col items-center gap-4 text-center">
-			<ModrinthPlusIcon class="h-8 w-max text-contrast" />
-			<h1 class="m-0 text-[4rem]">Support creators and go ad-free</h1>
-			<p class="m-0 mb-4 text-[18px] leading-relaxed">
-				Subscribe to MODNEX+ to go ad-free, support Modrinth's development, and get an
-				exclusive profile badge! Half your subscription goes directly to Modrinth creators. Cancel
-				anytime.
-			</p>
-			<p class="m-0 text-[2rem] font-bold text-purple">
-				{{ formatPrice(price.prices.intervals.monthly, price.currency_code) }}/mo
-			</p>
-			<p class="m-0 mb-4 text-secondary">
-				or save
-				{{ calculateSavings(price.prices.intervals.monthly, price.prices.intervals.yearly) }}% with
-				annual billing!
-			</p>
-			<ButtonLink
-				v-if="auth.user && hasActiveMidas(auth.user)"
-				type="colored"
-				color="purple"
-				size="xl"
-				to="/settings/billing"
-			>
-				<SettingsIcon aria-hidden="true" />
-				Manage subscription
-			</ButtonLink>
-			<Button
-				v-else-if="auth.user"
-				type="colored"
-				color="purple"
-				size="xl"
-				@click="purchaseModal.show()"
-				>Subscribe</Button
-			>
-			<ButtonLink
-				v-else
-				type="colored"
-				color="purple"
-				size="xl"
-				:to="`/auth/sign-in?redirect=${encodeURIComponent('/plus?showModal=true')}`"
-			>
-				Subscribe
-			</ButtonLink>
-		</div>
-	</div>
-	<div class="perks-hero">
-		<h2>What you get with MODNEX+!</h2>
-		<div class="mt-8 grid max-w-screen-lg gap-8 lg:grid-cols-3">
-			<div class="flex flex-col gap-4 rounded-xl bg-bg-raised p-4">
-				<HeartIcon class="h-8 w-8 text-purple" />
-				<span class="text-lg font-bold">Support Modrinth creators</span>
-				<span class="leading-5 text-secondary">
-					50% of your subscription goes directly to Modrinth creators.
-				</span>
-			</div>
-			<div class="flex flex-col gap-4 rounded-xl bg-bg-raised p-4">
-				<SparklesIcon class="h-8 w-8 text-purple" />
-				<span class="text-lg font-bold">Remove all ads</span>
-				<span class="leading-5 text-secondary">
-					Never see an advertisement again on the Modrinth app.
-				</span>
-			</div>
-			<div class="flex flex-col gap-4 rounded-xl bg-bg-raised p-4">
-				<StarIcon class="h-8 w-8 text-purple" />
-				<span class="text-lg font-bold">Profile badge</span>
-				<span class="leading-5 text-secondary">Get an exclusive badge on your user page.</span>
-			</div>
-		</div>
-		<span class="mt-4 text-secondary">...and much more coming soon™!</span>
-	</div>
+	<main class="mnx-plus-page">
+		<section class="mnx-plus-card mnx-glass-panel">
+			<MODNEXAnimatedLogo class="mnx-plus-logo" />
+			<span class="mnx-plus-status">{{ formatMessage(messages.status) }}</span>
+			<h1>{{ formatMessage(messages.title) }}</h1>
+			<p>{{ formatMessage(messages.description) }}</p>
+			<NuxtLink class="mnx-plus-link" to="/discover/mods">
+				{{ formatMessage(messages.explore) }}
+			</NuxtLink>
+		</section>
+	</main>
 </template>
-<script setup>
-import { getApiErrorMessage } from '@modrinth/api-client'
-import { HeartIcon, ModrinthPlusIcon, SettingsIcon, SparklesIcon, StarIcon } from '@modrinth/assets'
-import {
-	Button,
-	ButtonLink,
-	injectNotificationManager,
-	PurchaseModal,
-	useFormatPrice,
-} from '@modrinth/ui'
-import { calculateSavings, getCurrency } from '@modrinth/utils'
 
-import { useBaseFetch } from '@/composables/fetch.js'
-import { products } from '~/generated/state.json'
-import { hasActiveMidas } from '~/utils/user-membership.ts'
+<script setup lang="ts">
+import { defineMessages, useVIntl } from '@modrinth/ui'
 
-const { addNotification } = injectNotificationManager()
-const formatPrice = useFormatPrice()
+import MODNEXAnimatedLogo from '~/components/MODNEXAnimatedLogo.vue'
 
-const title = 'Subscribe to MODNEX+!'
-const description =
-	"Subscribe to MODNEX+ to go ad-free, support Modrinth's development, and get an exclusive profile badge! Half your subscription goes directly to Modrinth creators."
+const { formatMessage } = useVIntl()
+const messages = defineMessages({
+	status: { id: 'modnex.plus.status', defaultMessage: 'IN DEVELOPMENT' },
+	title: { id: 'modnex.plus.title', defaultMessage: 'MODNEX+ is on the way' },
+	description: {
+		id: 'modnex.plus.description',
+		defaultMessage:
+			'MODNEX+ is not available yet. No subscription, payment or billing action can be completed on this page.',
+	},
+	explore: { id: 'modnex.plus.explore', defaultMessage: 'Explore projects' },
+})
 
 useSeoMeta({
-	title,
-	description,
-	ogTitle: title,
-	ogDescription: description,
-})
-
-useHead({
-	script: [
-		{
-			src: 'https://js.stripe.com/v3/',
-			defer: true,
-			async: true,
-		},
-	],
-})
-
-const config = useRuntimeConfig()
-
-const auth = await useAuth()
-const purchaseModal = ref()
-const midasProduct = ref(products.find((x) => x.metadata.type === 'midas'))
-const country = useUserCountry()
-const price = computed(() =>
-	midasProduct.value.prices.find((x) => x.currency_code === getCurrency(country.value)),
-)
-const customer = ref()
-const paymentMethods = ref([])
-
-async function fetchPaymentData() {
-	;[customer.value, paymentMethods.value] = await Promise.all([
-		useBaseFetch('billing/customer', { internal: true }),
-		useBaseFetch('billing/payment_methods', { internal: true }),
-	])
-}
-
-const route = useRoute()
-onMounted(() => {
-	if (route.query.showModal) {
-		purchaseModal.value.show()
-	}
+	title: () => formatMessage(messages.title) + ' | MODNEX',
+	description: () => formatMessage(messages.description),
+	ogTitle: () => formatMessage(messages.title) + ' | MODNEX',
+	ogDescription: () => formatMessage(messages.description),
 })
 </script>
-<style lang="scss" scoped>
-.main-hero {
-	background:
-		linear-gradient(360deg, rgba(199, 138, 255, 0.2) 10.92%, var(--color-bg) 100%),
-		var(--color-accent-contrast);
-	margin-top: -5rem;
-	padding: 11.25rem 1rem 8rem;
 
-	display: flex;
-	align-items: center;
-	flex-direction: column;
+<style lang="scss" scoped>
+.mnx-plus-page {
+	display: grid;
+	min-height: min(75vh, 58rem);
+	place-items: center;
+	padding: clamp(2rem, 6vw, 6rem) 1rem;
+	background:
+		radial-gradient(ellipse at 18% 18%, rgba(57, 184, 255, 0.13), transparent 30rem),
+		radial-gradient(ellipse at 82% 72%, rgba(155, 114, 255, 0.14), transparent 32rem);
 }
 
-.perks-hero {
-	background-color: var(--color-accent-contrast);
+.mnx-plus-card {
 	display: flex;
-	align-items: center;
+	width: min(100%, 48rem);
 	flex-direction: column;
-	padding: 4rem 1rem;
+	align-items: center;
+	gap: 1.2rem;
+	padding: clamp(2rem, 6vw, 4.5rem);
+	border: 1px solid rgba(151, 190, 238, 0.24);
+	border-radius: 2rem;
+	background: linear-gradient(145deg, rgba(20, 32, 54, 0.78), rgba(11, 17, 31, 0.72));
+	text-align: center;
+	box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.24), inset 0 1px rgba(255, 255, 255, 0.12);
+	backdrop-filter: blur(26px) saturate(160%);
+	-webkit-backdrop-filter: blur(26px) saturate(160%);
+}
+
+.mnx-plus-logo {
+	width: 4.5rem;
+	height: 4.5rem;
+}
+
+.mnx-plus-status {
+	padding: 0.45rem 0.85rem;
+	border: 1px solid rgba(66, 231, 213, 0.35);
+	border-radius: 999px;
+	color: #72f1df;
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.16em;
+}
+
+h1 {
+	margin: 0;
+	color: #f4f7ff;
+	font-size: clamp(2rem, 5vw, 3.5rem);
+	font-weight: 900;
+}
+
+p {
+	max-width: 39rem;
+	margin: 0;
+	color: #a9b8d2;
+	line-height: 1.9;
+}
+
+.mnx-plus-link {
+	margin-top: 0.5rem;
+	padding: 0.9rem 1.35rem;
+	border-radius: 0.95rem;
+	background: linear-gradient(110deg, #54c7ff, #72eadd);
+	color: #06121e;
+	font-weight: 800;
+	text-decoration: none;
+	box-shadow: 0 0 2rem rgba(57, 184, 255, 0.24);
 }
 </style>
