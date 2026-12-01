@@ -226,7 +226,7 @@ html.light .mnx-footer {
 
 .mnx-footer__columns {
 	display: grid;
-	grid-template-columns: minmax(14rem, 1.5fr) repeat(3, minmax(9rem, 1fr));
+	grid-template-columns: minmax(14rem, 1.5fr) repeat(4, minmax(9rem, 1fr));
 	gap: 2rem;
 }
 
@@ -291,5 +291,42 @@ html.light .mnx-footer {
 	.mnx-footer__bottom {
 		align-items: flex-start;
 		flex-direction: column;
+	}
+}
+
+
+/* Right-to-left layout refinements */
+html[dir='rtl'] body {
+	direction: rtl;
+	text-align: right;
+}
+
+html[dir='rtl'] .layout,
+html[dir='rtl'] .layout > header,
+html[dir='rtl'] .layout main,
+html[dir='rtl'] .mnx-footer {
+	direction: rtl;
+}
+
+html[dir='rtl'] .modnex-hero-search,
+html[dir='rtl'] .modnex-quick-links,
+html[dir='rtl'] .mnx-footer__bottom {
+	direction: rtl;
+}
+
+html[dir='rtl'] input,
+html[dir='rtl'] textarea {
+	text-align: right;
+}
+
+html[dir='rtl'] .layout main .project-card-container,
+html[dir='rtl'] .layout main .project-card-container > div {
+	direction: rtl;
+	text-align: right;
+}
+
+@media (max-width: 860px) {
+	.mnx-footer__columns {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 }
