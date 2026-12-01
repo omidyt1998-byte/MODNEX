@@ -692,7 +692,7 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 		</section>
 
 		<aside
-			class="min-w-0"
+			class="mnx-browse-sidebar min-w-0"
 			:class="cosmetics.rightSearchLayout ? 'lg:order-2' : 'lg:order-1'"
 			:aria-label="formatMessage(commonMessages.filtersLabel)"
 		>
@@ -769,5 +769,42 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 	pointer-events: none;
 	mask-image: linear-gradient(to bottom, black, transparent);
 	opacity: 0.25;
+}
+</style>
+
+<style lang="scss" scoped>
+.mnx-browse-sidebar {
+	min-width: 0;
+}
+.mnx-browse-sidebar :deep(.card) {
+	position: relative;
+	overflow: hidden;
+	border: 1px solid color-mix(in srgb, var(--color-brand) 16%, var(--color-button-border)) !important;
+	border-radius: 1.05rem !important;
+	background:
+		radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--color-brand) 8%, transparent), transparent 58%),
+		linear-gradient(145deg, color-mix(in srgb, var(--color-surface-2) 96%, transparent), var(--color-surface-1)) !important;
+	box-shadow: 0 9px 26px rgb(0 0 0 / 9%), inset 0 1px 0 rgb(255 255 255 / 4%);
+}
+.mnx-browse-sidebar :deep(button),
+.mnx-browse-sidebar :deep([role="button"]) {
+	border-radius: .75rem;
+	transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+.mnx-browse-sidebar :deep(button:hover),
+.mnx-browse-sidebar :deep([role="button"]:hover) {
+	border-color: color-mix(in srgb, var(--color-brand) 28%, var(--color-button-border));
+}
+.mnx-browse-sidebar :deep(input:not([type="checkbox"]):not([type="radio"])) {
+	border-radius: .75rem;
+}
+.mnx-browse-sidebar :deep([role="checkbox"]),
+.mnx-browse-sidebar :deep([role="radio"]),
+.mnx-browse-sidebar :deep(input[type="checkbox"]),
+.mnx-browse-sidebar :deep(input[type="radio"]) {
+	accent-color: var(--color-brand);
+}
+@media (max-width: 1023px) {
+	.mnx-browse-sidebar :deep(.card) { border-radius: .9rem !important; }
 }
 </style>
