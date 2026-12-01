@@ -50,14 +50,6 @@ const messages = defineMessages({
 		id: 'modnex.footer.sign-up',
 		defaultMessage: 'Create an account',
 	},
-	news: {
-		id: 'modnex.footer.news',
-		defaultMessage: 'News',
-	},
-	changelog: {
-		id: 'modnex.footer.changelog',
-		defaultMessage: 'Changelog',
-	},
 	source: {
 		id: 'modnex.footer.source',
 		defaultMessage: 'Source code',
@@ -111,8 +103,6 @@ const year = new Date().getFullYear()
 			</div>
 			<div class="mnx-footer__column">
 				<h3>{{ formatMessage(messages.resources) }}</h3>
-				<NuxtLink to="/news">{{ formatMessage(messages.news) }}</NuxtLink>
-				<NuxtLink to="/news/changelog">{{ formatMessage(messages.changelog) }}</NuxtLink>
 				<a href="https://docs.modrinth.com/api/" target="_blank" rel="noopener noreferrer">{{ formatMessage(messages.api) }}</a>
 				<a href="https://github.com/omidyt1998-byte/MODNEX" target="_blank" rel="noopener noreferrer">{{ formatMessage(messages.source) }}</a>
 			</div>
