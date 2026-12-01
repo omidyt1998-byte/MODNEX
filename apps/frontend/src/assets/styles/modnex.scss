@@ -459,3 +459,37 @@ html.light .layout main [class*='browse-sidebar'] {
 		letter-spacing: 0.2em;
 	}
 }
+
+
+/* Distinctive floating navigation instead of the upstream full-width bar. */
+.layout > header.desktop-only {
+	top: 0.75rem;
+	margin-top: 0.75rem;
+	border-top: 1px solid rgba(163, 205, 255, 0.2);
+	border-radius: 1.5rem;
+}
+
+.layout > header.desktop-only > div:nth-child(2) a,
+.layout > header.desktop-only > div:nth-child(2) button {
+	border: 1px solid transparent;
+	border-radius: 0.9rem;
+	transition:
+		background var(--mnx-motion-fast) var(--mnx-ease),
+		border-color var(--mnx-motion-fast) var(--mnx-ease),
+		transform var(--mnx-motion-fast) var(--mnx-ease);
+}
+
+.layout > header.desktop-only > div:nth-child(2) a:hover,
+.layout > header.desktop-only > div:nth-child(2) button:hover {
+	border-color: rgba(57, 184, 255, 0.22);
+	background: rgba(57, 184, 255, 0.09);
+}
+
+@media (max-width: 1023px) {
+	.layout > header.desktop-only {
+		top: 0;
+		margin-top: 0;
+		border-top: 0;
+		border-radius: 0 0 1.35rem 1.35rem;
+	}
+}
