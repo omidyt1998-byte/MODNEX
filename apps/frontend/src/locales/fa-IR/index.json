@@ -45,7 +45,7 @@
     "message": "لودر"
   },
   "modnex.footer.api": {
-    "message": "مستندات API زیرساخت (Modrinth)"
+    "message": "مستندات API منبع داده"
   },
   "modnex.footer.changelog": {
     "message": "تغییرات نسخه‌ها"
@@ -78,7 +78,7 @@
     "message": "پلاگین‌ها"
   },
   "modnex.footer.powered-by": {
-    "message": "داده‌های پروژه از API رسمی Modrinth دریافت می‌شوند."
+    "message": "داده‌های پروژه در حال حاضر از API Modrinth دریافت می‌شوند."
   },
   "modnex.footer.projects": {
     "message": "پروژه‌های شما"
