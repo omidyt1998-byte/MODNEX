@@ -334,8 +334,8 @@
 									y2="37"
 									gradientUnits="userSpaceOnUse"
 								>
-									<stop stop-color="#C1E1B1" />
-									<stop offset="1" stop-color="#A7BDE6" />
+									<stop stop-color="#39B8FF" />
+									<stop offset="1" stop-color="#9B72FF" />
 								</linearGradient>
 							</defs>
 						</svg>
@@ -361,8 +361,8 @@
 									y2="23.5"
 									gradientUnits="userSpaceOnUse"
 								>
-									<stop stop-color="#C1E1B1" />
-									<stop offset="1" stop-color="#A7BDE6" />
+									<stop stop-color="#39B8FF" />
+									<stop offset="1" stop-color="#9B72FF" />
 								</linearGradient>
 							</defs>
 						</svg>
@@ -386,8 +386,8 @@
 									y2="29.375"
 									gradientUnits="userSpaceOnUse"
 								>
-									<stop stop-color="#C1E1B1" />
-									<stop offset="1" stop-color="#A7BDE6" />
+									<stop stop-color="#39B8FF" />
+									<stop offset="1" stop-color="#9B72FF" />
 								</linearGradient>
 							</defs>
 						</svg>
@@ -411,8 +411,8 @@
 									y2="38.25"
 									gradientUnits="userSpaceOnUse"
 								>
-									<stop stop-color="#C1E1B1" />
-									<stop offset="1" stop-color="#A7BDE6" />
+									<stop stop-color="#39B8FF" />
+									<stop offset="1" stop-color="#9B72FF" />
 								</linearGradient>
 							</defs>
 						</svg>
@@ -438,8 +438,8 @@
 									y2="38.25"
 									gradientUnits="userSpaceOnUse"
 								>
-									<stop stop-color="#C1E1B1" />
-									<stop offset="1" stop-color="#A7BDE6" />
+									<stop stop-color="#39B8FF" />
+									<stop offset="1" stop-color="#9B72FF" />
 								</linearGradient>
 							</defs>
 						</svg>
@@ -463,8 +463,8 @@
 									y2="31.5"
 									gradientUnits="userSpaceOnUse"
 								>
-									<stop stop-color="#C1E1B1" />
-									<stop offset="1" stop-color="#A7BDE6" />
+									<stop stop-color="#39B8FF" />
+									<stop offset="1" stop-color="#9B72FF" />
 								</linearGradient>
 							</defs>
 						</svg>
@@ -1032,7 +1032,7 @@ const creatorFeatureMessages = defineMessages({
 					z-index: -1;
 					inset: 0 0 -0.75rem -0.75rem;
 
-					background: linear-gradient(0deg, #05ce45 0%, rgba(5, 206, 69, 0) 100%);
+					background: linear-gradient(0deg, #39b8ff 0%, rgba(5, 206, 69, 0) 100%);
 					opacity: 0.2;
 					border-radius: 1rem;
 					margin-top: auto;
@@ -1366,7 +1366,7 @@ const creatorFeatureMessages = defineMessages({
 
 .main-header-strong {
 	font-weight: 600;
-	background-color: #00bd3c;
+	background-color: #9b72ff;
 	background-image: linear-gradient(180deg, #a7d0ff 0%, var(--color-brand) 60%);
 	background-size: 100%;
 	background-clip: text;
