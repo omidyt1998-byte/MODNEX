@@ -73,17 +73,16 @@
 			:api-url="config.public.apiBaseUrl"
 		/>
 
-		<ViewOnModrinthBanner />
 		<header
 			class="desktop-only relative z-[5] mx-auto grid max-w-[1280px] grid-cols-[1fr_auto] items-center gap-2 px-6 py-4 lg:grid-cols-[auto_1fr_auto]"
 		>
 			<div>
 				<NuxtLink
 					to="/"
-					:aria-label="formatMessage(messages.modrinthHomePage)"
+					:aria-label="'MODNEX home page'"
 					class="group hover:brightness-[--hover-brightness] focus-visible:brightness-[--hover-brightness]"
 				>
-					<TextLogo
+					<MODNEXLogo
 						aria-hidden="true"
 						class="h-7 w-auto text-contrast transition-transform group-active:scale-[0.98]"
 					/>
@@ -801,7 +800,7 @@
 			<BatchCreditModal v-if="auth.user && isAdmin(auth.user)" ref="modal_batch_credit" />
 			<slot id="main" />
 		</main>
-		<ModrinthFooter />
+		<MODNEXFooter />
 	</div>
 </template>
 <script setup>
@@ -878,7 +877,6 @@ import { isAdmin, isStaff } from '@modrinth/utils'
 import { useQuery } from '@tanstack/vue-query'
 
 import { getTaxThreshold } from '@/providers/creator-withdraw.ts'
-import TextLogo from '~/components/brand/TextLogo.vue'
 import BatchCreditModal from '~/components/ui/admin/BatchCreditModal.vue'
 import GeneratedStateErrorsBanner from '~/components/ui/banner/GeneratedStateErrorsBanner.vue'
 import PreviewBanner from '~/components/ui/banner/PreviewBanner.vue'
@@ -888,11 +886,9 @@ import SubscriptionPaymentFailedBanner from '~/components/ui/banner/Subscription
 import TaxComplianceBanner from '~/components/ui/banner/TaxComplianceBanner.vue'
 import TaxIdMismatchBanner from '~/components/ui/banner/TaxIdMismatchBanner.vue'
 import VerifyEmailBanner from '~/components/ui/banner/VerifyEmailBanner.vue'
-import ViewOnModrinthBanner from '~/components/ui/banner/ViewOnModrinthBanner.vue'
 import CollectionCreateModal from '~/components/ui/create/CollectionCreateModal.vue'
 import OrganizationCreateModal from '~/components/ui/create/OrganizationCreateModal.vue'
 import ProjectCreateModal from '~/components/ui/create/ProjectCreateModal.vue'
-import ModrinthFooter from '~/components/ui/ModrinthFooter.vue'
 import {
 	browseSignedOut,
 	forgetStoredAccount,
@@ -1195,33 +1191,31 @@ useHead({
 	],
 })
 useSeoMeta({
-	title: 'Modrinth',
+	title: 'MODNEX — Minecraft Mods & Modpacks',
 	description: () =>
 		formatMessage({
 			id: 'layout.meta.description',
 			defaultMessage:
-				'Download Minecraft mods, plugins, datapacks, shaders, resourcepacks, and modpacks on Modrinth. ' +
-				'Discover and publish projects on Modrinth with a modern, easy to use interface and API.',
+				'Discover Minecraft mods, modpacks, shaders, resource packs, datapacks and plugins on MODNEX. ' +
+				'Explore projects, releases and creators in one place.',
 		}),
-	publisher: 'Modrinth',
-	themeColor: '#1bd96a',
+	publisher: 'MODNEX',
+	themeColor: '#080b14',
 	colorScheme: 'dark light',
 
 	// OpenGraph
-	ogTitle: 'Modrinth',
-	ogSiteName: 'Modrinth',
+	ogTitle: 'MODNEX',
+	ogSiteName: 'MODNEX',
 	ogDescription: () =>
 		formatMessage({
 			id: 'layout.meta.og-description',
 			defaultMessage: 'Discover and publish Minecraft content!',
 		}),
 	ogType: 'website',
-	ogImage: 'https://cdn.modrinth.com/modrinth-new.png',
 	ogUrl: canonicalUrl,
 
 	// Twitter
 	twitterCard: 'summary',
-	twitterSite: '@modrinth',
 })
 
 const isMobileMenuOpen = ref(false)
