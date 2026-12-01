@@ -514,5 +514,8 @@
   },
   "modnex.hosting.explore": {
     "message": "کشف سرورهای جامعه"
+  },
+  "auth.create-account.info-panel.text": {
+    "message": "سرویس حساب کاربری از تاریخ تولد شما هنگام ثبت‌نام برای بررسی شرایط سنی استفاده می‌کند."
   }
 }
