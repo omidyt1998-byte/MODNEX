@@ -40,7 +40,7 @@
 							class="mnx-home__search-result mnx-glass-panel"
 							:to="projectPath(project)"
 						>
-							<Avatar :src="project.icon_url" :alt="project.title" size="md" />
+							<Avatar :src="project.icon_url" :alt="project.title" size="sm" />
 							<span class="mnx-home__result-copy">
 								<strong>{{ project.title }}</strong>
 								<small>{{ project.description }}</small>
@@ -73,11 +73,11 @@
 						<CompassIcon aria-hidden="true" />
 						{{ formatMessage(messages.explore) }}
 					</ButtonLink>
-					<ButtonLink v-if="!auth.user" type="outlined" size="xl" to="/auth/sign-in">
+					<ButtonLink v-if="!auth.user" type="quiet" class="mnx-home__secondary-action" size="xl" to="/auth/sign-in">
 						<LogInIcon aria-hidden="true" />
 						{{ formatMessage(messages.signIn) }}
 					</ButtonLink>
-					<ButtonLink v-else type="outlined" size="xl" to="/dashboard/projects">
+					<ButtonLink v-else type="quiet" class="mnx-home__secondary-action" size="xl" to="/dashboard/projects">
 						<DashboardIcon aria-hidden="true" />
 						{{ formatMessage(messages.dashboard) }}
 					</ButtonLink>
@@ -99,7 +99,7 @@
 					class="mnx-home__project mnx-glass-panel"
 					:to="projectPath(project)"
 				>
-					<Avatar :src="project.icon_url" :alt="project.title" size="lg" />
+					<Avatar :src="project.icon_url" :alt="project.title" size="sm" />
 					<div class="mnx-home__project-copy">
 						<strong>{{ project.title }}</strong>
 						<p>{{ project.description }}</p>
