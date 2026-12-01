@@ -13,9 +13,9 @@
 				{{ formatMessage(messages.authProviderNotice) }}
 			</p>
 			<section class="flex flex-col gap-2.5">
-				<Button disabled aria-label="ثبت‌نام با گوگل؛ به‌زودی">
+				<Button disabled :aria-label="formatMessage(messages.googleComingSoon)">
 					<GoogleColorIcon />
-					<span>ثبت‌نام با گوگل (به‌زودی)</span>
+					<span>{{ formatMessage(messages.googleComingSoon) }}</span>
 				</Button>
 				<ButtonLink
 					:disabled="!oauthCodeChallenge"
@@ -236,7 +236,7 @@ const messages = defineMessages({
 	authProviderNotice: {
 		id: 'auth.sign-up.provider-notice',
 		defaultMessage:
-			'Account creation and sign-in are securely processed by the official Modrinth account service. MODNEX does not store your account password.',
+			'Create an independent MODNEX account with your email and password. Any optional Modrinth connection is managed separately.',
 	},
 	continueWithProvider: {
 		id: 'auth.continue-with-provider',
@@ -245,7 +245,7 @@ const messages = defineMessages({
 	legalDisclaimer: {
 		id: 'auth.sign-up.legal-dislaimer',
 		defaultMessage:
-			"By creating a MODNEX account, you agree to the <terms-link>account service Terms</terms-link> and <privacy-policy-link>Privacy Policy</privacy-policy-link> of the official Modrinth account provider.",
+			"By creating a MODNEX account, you agree to the <terms-link>MODNEX Terms of Service</terms-link> and <privacy-policy-link>MODNEX Privacy Policy</privacy-policy-link>.",
 	},
 	alreadyHaveAccountLabel: {
 		id: 'auth.sign-up.sign-in-option.title',
@@ -262,6 +262,10 @@ const messages = defineMessages({
 	showOtherOptions: {
 		id: 'auth.sign-up.show-other-options',
 		defaultMessage: 'Show other options',
+	},
+	googleComingSoon: {
+		id: 'auth.google-coming-soon',
+		defaultMessage: 'Google · coming soon',
 	},
 })
 </script>
