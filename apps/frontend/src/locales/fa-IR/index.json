@@ -400,5 +400,65 @@
   },
   "modnex.desktop.note": {
     "message": "هنوز فایل نصب دسکتاپی منتشر نشده است؛ ما لانچر محصول دیگری را با نام MODNEX عرضه نمی‌کنیم."
+  },
+  "project-type.datapack.singular": {
+    "message": "دیتاپک"
+  },
+  "project-type.datapack.plural": {
+    "message": "دیتاپک‌ها"
+  },
+  "project-type.mod.singular": {
+    "message": "مود"
+  },
+  "project-type.mod.plural": {
+    "message": "مودها"
+  },
+  "project-type.modpack.singular": {
+    "message": "مودپک"
+  },
+  "project-type.modpack.plural": {
+    "message": "مودپک‌ها"
+  },
+  "project-type.plugin.singular": {
+    "message": "پلاگین"
+  },
+  "project-type.plugin.plural": {
+    "message": "پلاگین‌ها"
+  },
+  "project-type.resourcepack.singular": {
+    "message": "ریسورس‌پک"
+  },
+  "project-type.resourcepack.plural": {
+    "message": "ریسورس‌پک‌ها"
+  },
+  "project-type.server.singular": {
+    "message": "سرور"
+  },
+  "project-type.server.plural": {
+    "message": "سرورها"
+  },
+  "project-type.minecraft_java_server.singular": {
+    "message": "سرور"
+  },
+  "project-type.minecraft_java_server.plural": {
+    "message": "سرورها"
+  },
+  "project-type.shader.singular": {
+    "message": "شیدر"
+  },
+  "project-type.shader.plural": {
+    "message": "شیدرها"
+  },
+  "project-type.project.singular": {
+    "message": "پروژه"
+  },
+  "project-type.project.plural": {
+    "message": "پروژه‌ها"
+  },
+  "project-type.collection.singular": {
+    "message": "مجموعه"
+  },
+  "project-type.collection.plural": {
+    "message": "مجموعه‌ها"
   }
 }
