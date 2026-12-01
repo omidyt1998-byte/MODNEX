@@ -12,7 +12,8 @@ import IntlMessageFormat from 'intl-messageformat'
 import { LRUCache } from 'lru-cache'
 
 const debug = useDebugLogger('i18n')
-const DEFAULT_LOCALE = 'en-US'
+const DEFAULT_LOCALE = 'fa-IR'
+const FALLBACK_LOCALE = 'en-US'
 
 const frontendLocaleModules = import.meta.glob<{ default: CrowdinMessages }>(
 	'../locales/*/index.json',
@@ -126,22 +127,6 @@ async function loadLocale(code: string): Promise<void> {
 	}
 }
 
-function parseAcceptLanguage(header: string): string | null {
-	try {
-		for (const lang of header
-			.split(',')
-			.map((l) => l.split(';')[0]?.trim())
-			.filter(Boolean)) {
-			const exact = LOCALES.find((loc) => loc.code === lang)
-			if (exact) return exact.code
-			const prefix = LOCALES.find((loc) => loc.code.startsWith(lang.split('-')[0] + '-'))
-			if (prefix) return prefix.code
-		}
-	} catch {
-		// Malformed header, ignore
-	}
-	return null
-}
 
 export default defineNuxtPlugin({
 	name: 'i18n',
@@ -149,12 +134,17 @@ export default defineNuxtPlugin({
 	async setup(nuxtApp) {
 		const locale = useState<string>('i18n-locale', () => DEFAULT_LOCALE)
 
-		useHead({ htmlAttrs: { lang: () => locale.value } })
+		useHead({
+			htmlAttrs: {
+				lang: () => locale.value,
+				dir: () => LOCALES.find((item) => item.code === locale.value)?.dir ?? 'ltr',
+			},
+		})
 
 		function t(key: string, values?: Record<string, unknown>): string {
 			const currentLocale = locale.value
 			const localeMessages = messageCache.get(currentLocale)
-			const fallbackMessages = messageCache.get(DEFAULT_LOCALE)
+			const fallbackMessages = messageCache.get(FALLBACK_LOCALE)
 			const msg = localeMessages?.[key] ?? fallbackMessages?.[key]
 
 			if (!msg) {
@@ -174,7 +164,7 @@ export default defineNuxtPlugin({
 
 			const fallbackMsg = fallbackMessages?.[key]
 			if (fallbackMsg && fallbackMsg !== msg) {
-				return formatIcuMessage(fallbackMsg, DEFAULT_LOCALE, values) ?? fallbackMsg
+				return formatIcuMessage(fallbackMsg, FALLBACK_LOCALE, values) ?? fallbackMsg
 			}
 
 			return msg
@@ -205,30 +195,23 @@ export default defineNuxtPlugin({
 			if (persist) {
 				// Awaiting loadLocale above drops the Nuxt context on the server, where useCookie needs it
 				nuxtApp.runWithContext(() => {
-					useCookie('locale', { maxAge: 31536000, path: '/' }).value = newLocale
+					useCookie('modnex-locale', { maxAge: 31536000, path: '/' }).value = newLocale
 				})
 			}
 		}
 
-		// Detect initial locale (cookie > Accept-Language > default)
-		const cookieLocale = useCookie('locale').value
-		let detectedLocale = DEFAULT_LOCALE
-		if (cookieLocale && LOCALES.some((l) => l.code === cookieLocale)) {
-			detectedLocale = cookieLocale
-			debug('init: locale from cookie', detectedLocale)
-		} else if (import.meta.server) {
-			const acceptLang = useRequestHeaders(['accept-language'])['accept-language']
-			if (acceptLang) {
-				detectedLocale = parseAcceptLanguage(acceptLang) ?? DEFAULT_LOCALE
-				debug('init: locale from Accept-Language', detectedLocale)
-			}
-		}
+		// Persian is the first-visit default; a saved language preference always wins.
+		const cookieLocale = useCookie('modnex-locale').value
+		const detectedLocale =
+			cookieLocale && LOCALES.some((l) => l.code === cookieLocale)
+				? cookieLocale
+				: DEFAULT_LOCALE
 
-		debug('init: detected locale', { detectedLocale, cookieLocale, isServer: import.meta.server })
+		debug('init: detected locale', { detectedLocale, cookieLocale })
 
-		// Load locales (hits cache after first request)
-		await loadLocale(DEFAULT_LOCALE)
-		if (detectedLocale !== DEFAULT_LOCALE) await loadLocale(detectedLocale)
+		// Always load English as a fallback for strings not yet translated into Persian.
+		await loadLocale(FALLBACK_LOCALE)
+		if (detectedLocale !== FALLBACK_LOCALE) await loadLocale(detectedLocale)
 		locale.value = detectedLocale
 
 		debug('init: complete', { locale: locale.value })

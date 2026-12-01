@@ -73,17 +73,16 @@
 			:api-url="config.public.apiBaseUrl"
 		/>
 
-		<ViewOnModrinthBanner />
 		<header
 			class="desktop-only relative z-[5] mx-auto grid max-w-[1280px] grid-cols-[1fr_auto] items-center gap-2 px-6 py-4 lg:grid-cols-[auto_1fr_auto]"
 		>
 			<div>
 				<NuxtLink
 					to="/"
-					:aria-label="formatMessage(messages.modrinthHomePage)"
+					:aria-label="'MODNEX home page'"
 					class="group hover:brightness-[--hover-brightness] focus-visible:brightness-[--hover-brightness]"
 				>
-					<TextLogo
+					<MODNEXLogo
 						aria-hidden="true"
 						class="h-7 w-auto text-contrast transition-transform group-active:scale-[0.98]"
 					/>
@@ -330,39 +329,7 @@
 							{{ formatMessage(commonProjectTypeCategoryMessages.server) }}
 						</template>
 					</TeleportOverflowMenu>
-					<ButtonLink
-						type="quiet"
-						to="/hosting"
-						:class="
-							route.name?.startsWith('hosting') ||
-							(route.name?.startsWith('discover-') && !!route.query.sid)
-								? (route.name === 'hosting' ? 'main-nav-primary' : 'main-nav-secondary') ===
-									'main-nav-primary'
-									? '!bg-[var(--color-button-bg-selected)] !text-[var(--color-button-text-selected)] [&>svg]:!text-[var(--color-button-text-selected)]'
-									: '!bg-[var(--color-button-bg)] !text-contrast'
-								: ''
-						"
-					>
-						<ServerStackIcon aria-hidden="true" />
-						{{ formatMessage(navMenuMessages.hostAServer) }}
-					</ButtonLink>
-					<ButtonLink
-						type="quiet"
-						to="/app"
-						:class="
-							route.name === 'app'
-								? true
-									? '!bg-[var(--color-button-bg-selected)] !text-[var(--color-button-text-selected)] [&>svg]:!text-[var(--color-button-text-selected)]'
-									: '!bg-[var(--color-button-bg)] !text-contrast'
-								: ''
-						"
-					>
-						<DownloadIcon aria-hidden="true" />
-						<span class="hidden md:contents">{{
-							formatMessage(navMenuMessages.getModrinthApp)
-						}}</span>
-						<span class="contents md:hidden">{{ formatMessage(navMenuMessages.modrinthApp) }}</span>
-					</ButtonLink>
+
 				</template>
 			</div>
 			<div class="flex items-center gap-1">
@@ -501,7 +468,7 @@
 						},
 					]"
 				>
-					<ModrinthIcon aria-hidden="true" />
+					<MODNEXLogo aria-hidden="true" class="h-5 w-5" />
 					<DropdownIcon aria-hidden="true" class="h-5 w-5 text-secondary" />
 				</TeleportOverflowMenu>
 				<TeleportOverflowMenu
@@ -674,10 +641,6 @@
 							<LibraryIcon class="icon" />
 							{{ formatMessage(commonMessages.collectionsLabel) }}
 						</ButtonLink>
-						<ButtonLink class="!h-auto !whitespace-normal" to="/hosting/manage">
-							<ServerIcon class="icon" />
-							{{ formatMessage(commonMessages.serversLabel) }}
-						</ButtonLink>
 						<ButtonLink
 							v-if="auth.user.role === 'moderator' || auth.user.role === 'admin'"
 							class="!h-auto !whitespace-normal"
@@ -801,12 +764,11 @@
 			<BatchCreditModal v-if="auth.user && isAdmin(auth.user)" ref="modal_batch_credit" />
 			<slot id="main" />
 		</main>
-		<ModrinthFooter />
+		<MODNEXFooter />
 	</div>
 </template>
 <script setup>
 import {
-	ArrowBigUpDashIcon,
 	ArrowLeftRightIcon,
 	BellIcon,
 	BookOpenIcon,
@@ -817,7 +779,6 @@ import {
 	CollectionPlusIcon,
 	CompassIcon,
 	CurrencyIcon,
-	DownloadIcon,
 	DropdownIcon,
 	FileSearchCornerIcon,
 	GlassesIcon,
@@ -830,7 +791,6 @@ import {
 	LogInIcon,
 	LogOutIcon,
 	MailIcon,
-	ModrinthIcon,
 	MoonIcon,
 	OrganizationIcon,
 	OrganizationPlusIcon,
@@ -844,7 +804,6 @@ import {
 	ServerIcon,
 	ServerPlusIcon,
 	ServerSearchIcon,
-	ServerStackIcon,
 	SettingsIcon,
 	SunIcon,
 	ToggleRightIcon,
@@ -878,7 +837,8 @@ import { isAdmin, isStaff } from '@modrinth/utils'
 import { useQuery } from '@tanstack/vue-query'
 
 import { getTaxThreshold } from '@/providers/creator-withdraw.ts'
-import TextLogo from '~/components/brand/TextLogo.vue'
+import MODNEXFooter from '~/components/MODNEXFooter.vue'
+import MODNEXLogo from '~/components/MODNEXLogo.vue'
 import BatchCreditModal from '~/components/ui/admin/BatchCreditModal.vue'
 import GeneratedStateErrorsBanner from '~/components/ui/banner/GeneratedStateErrorsBanner.vue'
 import PreviewBanner from '~/components/ui/banner/PreviewBanner.vue'
@@ -888,11 +848,9 @@ import SubscriptionPaymentFailedBanner from '~/components/ui/banner/Subscription
 import TaxComplianceBanner from '~/components/ui/banner/TaxComplianceBanner.vue'
 import TaxIdMismatchBanner from '~/components/ui/banner/TaxIdMismatchBanner.vue'
 import VerifyEmailBanner from '~/components/ui/banner/VerifyEmailBanner.vue'
-import ViewOnModrinthBanner from '~/components/ui/banner/ViewOnModrinthBanner.vue'
 import CollectionCreateModal from '~/components/ui/create/CollectionCreateModal.vue'
 import OrganizationCreateModal from '~/components/ui/create/OrganizationCreateModal.vue'
 import ProjectCreateModal from '~/components/ui/create/ProjectCreateModal.vue'
-import ModrinthFooter from '~/components/ui/ModrinthFooter.vue'
 import {
 	browseSignedOut,
 	forgetStoredAccount,
@@ -910,8 +868,6 @@ import {
 } from '~/generated/state.json'
 import { provideCurrentProjectId } from '~/providers/current-project.ts'
 import { getProjectTypeMessage } from '~/utils/i18n-project-type.ts'
-import { hasActiveMidas } from '~/utils/user-membership.ts'
-
 const country = useUserCountry()
 
 const { formatMessage } = useVIntl()
@@ -1031,18 +987,6 @@ const navMenuMessages = defineMessages({
 		id: 'layout.nav.discover',
 		defaultMessage: 'Discover',
 	},
-	hostAServer: {
-		id: 'layout.nav.host-a-server',
-		defaultMessage: 'Host a server',
-	},
-	getModrinthApp: {
-		id: 'layout.nav.get-modrinth-app',
-		defaultMessage: 'Get Modrinth App',
-	},
-	modrinthApp: {
-		id: 'layout.nav.modrinth-app',
-		defaultMessage: 'Modrinth App',
-	},
 })
 
 const messages = defineMessages({
@@ -1060,7 +1004,7 @@ const messages = defineMessages({
 	},
 	modrinthHomePage: {
 		id: 'layout.nav.modrinth-home-page',
-		defaultMessage: 'Modrinth home page',
+		defaultMessage: 'MODNEX home page',
 	},
 	createNew: {
 		id: 'layout.action.create-new',
@@ -1076,7 +1020,7 @@ const messages = defineMessages({
 	},
 	verifyEmailBeforePublishing: {
 		id: 'layout.publish.email-verification-required.description',
-		defaultMessage: 'You must verify your email before publishing on Modrinth.',
+		defaultMessage: 'You must verify your email before publishing on MODNEX.',
 	},
 	reviewProjects: {
 		id: 'layout.action.review-projects',
@@ -1130,10 +1074,6 @@ const messages = defineMessages({
 		id: 'layout.nav.saved-projects',
 		defaultMessage: 'Saved projects',
 	},
-	upgradeToModrinthPlus: {
-		id: 'layout.nav.upgrade-to-modrinth-plus',
-		defaultMessage: 'Upgrade to Modrinth+',
-	},
 	projects: {
 		id: 'layout.nav.projects',
 		defaultMessage: 'Projects',
@@ -1149,10 +1089,6 @@ const messages = defineMessages({
 	activeReports: {
 		id: 'layout.nav.active-reports',
 		defaultMessage: 'Active reports',
-	},
-	myServers: {
-		id: 'layout.nav.my-servers',
-		defaultMessage: 'My servers',
 	},
 	switchAccount: {
 		id: 'layout.nav.switch-account',
@@ -1195,33 +1131,31 @@ useHead({
 	],
 })
 useSeoMeta({
-	title: 'Modrinth',
+	title: 'MODNEX — Minecraft Mods & Modpacks',
 	description: () =>
 		formatMessage({
 			id: 'layout.meta.description',
 			defaultMessage:
-				'Download Minecraft mods, plugins, datapacks, shaders, resourcepacks, and modpacks on Modrinth. ' +
-				'Discover and publish projects on Modrinth with a modern, easy to use interface and API.',
+				'Discover Minecraft mods, modpacks, shaders, resource packs, datapacks and plugins on MODNEX. ' +
+				'Explore projects, releases and creators in one place.',
 		}),
-	publisher: 'Modrinth',
-	themeColor: '#1bd96a',
+	publisher: 'MODNEX',
+	themeColor: '#080b14',
 	colorScheme: 'dark light',
 
 	// OpenGraph
-	ogTitle: 'Modrinth',
-	ogSiteName: 'Modrinth',
+	ogTitle: 'MODNEX',
+	ogSiteName: 'MODNEX',
 	ogDescription: () =>
 		formatMessage({
 			id: 'layout.meta.og-description',
 			defaultMessage: 'Discover and publish Minecraft content!',
 		}),
 	ogType: 'website',
-	ogImage: 'https://cdn.modrinth.com/modrinth-new.png',
 	ogUrl: canonicalUrl,
 
 	// Twitter
 	twitterCard: 'summary',
-	twitterSite: '@modrinth',
 })
 
 const isMobileMenuOpen = ref(false)
@@ -1332,22 +1266,6 @@ const userMenuOptions = computed(() => {
 			icon: UserIcon,
 			type: 'link',
 			to: `/user/${user.username}`,
-		},
-		{
-			id: 'plus',
-			label: formatMessage(messages.upgradeToModrinthPlus),
-			icon: ArrowBigUpDashIcon,
-			type: 'link',
-			to: '/plus',
-			tone: 'purple',
-			shown: !flags.value.hidePlusPromoInUserMenu && !hasActiveMidas(user),
-		},
-		{
-			id: 'servers',
-			label: formatMessage(messages.myServers),
-			icon: ServerStackIcon,
-			type: 'link',
-			to: '/hosting/manage',
 		},
 		{
 			id: 'flags',

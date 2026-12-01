@@ -6,19 +6,19 @@
     "message": "Continue"
   },
   "ads-consent.accept": {
-    "message": "Accept all"
+    "message": "Continue"
   },
   "ads-consent.body": {
-    "message": "Ads make Modrinth possible and fund creator payouts. Our partners may store or access cookies on the website to personalize ads and measure performance."
+    "message": "MODNEX does not currently operate a third-party advertising or creator ad-revenue program. You can review privacy preferences at any time."
   },
   "ads-consent.manage": {
-    "message": "Manage preferences"
+    "message": "Privacy preferences"
   },
   "ads-consent.reject": {
-    "message": "Reject all"
+    "message": "Not now"
   },
   "ads-consent.title": {
-    "message": "Your privacy and how ads support Modrinth"
+    "message": "Your privacy on MODNEX"
   },
   "analytics.action.add": {
     "message": "Add"
@@ -783,7 +783,7 @@
     "message": "Date of birth"
   },
   "auth.create-account.date-of-birth.not-meet-age-requirement": {
-    "message": "You do not meet the age requirement to create an account at Modrinth."
+    "message": "You do not meet the age requirement to create an account with the account provider."
   },
   "auth.create-account.date-of-birth.placeholder": {
     "message": "Select your date of birth"
@@ -795,7 +795,7 @@
     "message": "Date of birth required"
   },
   "auth.create-account.date-of-birth.under13-helper": {
-    "message": "You cannot create an account at Modrinth unless you are over 13 years old."
+    "message": "The account provider requires users to be over 13 years old."
   },
   "auth.create-account.info-panel.source-code-link": {
     "message": "Relevant source code"
@@ -810,7 +810,7 @@
     "message": "Security check"
   },
   "auth.create-account.subscribe.label": {
-    "message": "Keep me updated on the cool things Modrinth is working on via email"
+    "message": "Receive occasional MODNEX project and product updates by email."
   },
   "auth.create-account.title": {
     "message": "Create an Account"
@@ -894,7 +894,7 @@
     "message": "Add account"
   },
   "auth.sign-in.choose-account": {
-    "message": "Choose an account to use in Modrinth App"
+    "message": "Choose an account for MODNEX"
   },
   "auth.sign-in.choose-existing-account": {
     "message": "Use an existing account"
@@ -918,25 +918,25 @@
     "message": "Last used"
   },
   "auth.sign-in.launcher.callback.title": {
-    "message": "Modrinth App sign-in callback"
+    "message": "MODNEX Desktop sign-in callback"
   },
   "auth.sign-in.launcher.complete.go-to-website": {
-    "message": "Go to Modrinth.com"
+    "message": "Go to MODNEX"
   },
   "auth.sign-in.launcher.complete.return-button": {
-    "message": "Open Modrinth App"
+    "message": "Return to MODNEX Desktop"
   },
   "auth.sign-in.launcher.handoff-failed": {
-    "message": "Couldn't finish signing in to the Modrinth App. Try again."
+    "message": "Couldn’t finish signing in to MODNEX Desktop. Try again."
   },
   "auth.sign-in.launcher.opening.description": {
     "message": "If the app doesn’t open, use the button below to finish signing in."
   },
   "auth.sign-in.launcher.opening.title": {
-    "message": "Opening Modrinth App..."
+    "message": "Opening MODNEX Desktop..."
   },
   "auth.sign-in.launcher.reauthenticate.title": {
-    "message": "Sign into Modrinth App"
+    "message": "Sign in to MODNEX Desktop"
   },
   "auth.sign-in.no-account": {
     "message": "Don't have an account?"
@@ -945,7 +945,7 @@
     "message": "Use a different account"
   },
   "auth.sign-in.sign-in-with": {
-    "message": "Sign into Modrinth"
+    "message": "Sign in to MODNEX"
   },
   "auth.sign-in.title": {
     "message": "Sign In"
@@ -957,7 +957,7 @@
     "message": "Continue with Email"
   },
   "auth.sign-up.legal-dislaimer": {
-    "message": "By creating an account, you agree to Modrinth's <terms-link>Terms</terms-link> and <privacy-policy-link>Privacy Policy</privacy-policy-link>."
+    "message": "By creating an account, you agree to the <terms-link>account service Terms</terms-link> and <privacy-policy-link>Privacy Policy</privacy-policy-link> of the official Modrinth account provider."
   },
   "auth.sign-up.show-fewer-options": {
     "message": "Show fewer options"
@@ -2601,13 +2601,13 @@
     "message": "Go to dashboard"
   },
   "landing.creator.feature.constantly-evolving.description": {
-    "message": "Get the best modding experience possible with constant updates from the Modrinth team"
+    "message": "Get a polished modding experience with regular updates from the MODNEX team."
   },
   "landing.creator.feature.constantly-evolving.title": {
     "message": "Constantly Evolving"
   },
   "landing.creator.feature.data-statistics.description": {
-    "message": "Get detailed reports on page views, download counts, and revenue"
+    "message": "Get detailed reports on project views, downloads and audience activity."
   },
   "landing.creator.feature.data-statistics.title": {
     "message": "Data and Statistics"
@@ -2625,10 +2625,10 @@
     "message": "Diverse Ecosystem"
   },
   "landing.creator.feature.monetization.description": {
-    "message": "Get paid ad revenue from your project pages and withdraw your funds at any time"
+    "message": "Publish and manage your projects, versions, teams and community from one workspace."
   },
   "landing.creator.feature.monetization.title": {
-    "message": "Monetization"
+    "message": "Creator tools"
   },
   "landing.creator.feature.team-management.description": {
     "message": "Invite your teammates and manage roles and permissions with ease"
@@ -2646,7 +2646,7 @@
     "message": "Follow projects you love"
   },
   "landing.feature.launcher.description": {
-    "message": "Modrinth's open-source API lets launchers add deep integration with Modrinth. You can use Modrinth through <link>our own app</link> and some of the most popular launchers like ATLauncher, MultiMC, and Prism Launcher."
+    "message": "MODNEX search and filters help you find projects. Compatible downloads can be opened with a launcher that supports the project format."
   },
   "landing.feature.launcher.heading": {
     "message": "Play with your favorite launcher"
@@ -2658,7 +2658,7 @@
     "message": "Find what you want, quickly and easily"
   },
   "landing.heading.the-place-for-minecraft": {
-    "message": "The place for Minecraft {content}"
+    "message": "Your Minecraft universe, expanded with {content}"
   },
   "landing.heading.the-place-for-minecraft.data-packs": {
     "message": "data packs"
@@ -2685,10 +2685,10 @@
     "message": "ATLauncher"
   },
   "landing.launcher.graphic-alt": {
-    "message": "A simplified representation of a Minecraft window, with the Mojang Studios logo in Modrinth green."
+    "message": "A custom MODNEX desktop-app concept with blue and violet accent lighting."
   },
   "landing.launcher.modrinth-app-label": {
-    "message": "Modrinth App"
+    "message": "MODNEX Desktop · in development"
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -2778,13 +2778,13 @@
     "message": "Visit account settings"
   },
   "layout.banner.add-email.description": {
-    "message": "For security reasons, Modrinth needs you to register an email address to your account."
+    "message": "For account security, please add an email address to your account."
   },
   "layout.banner.build-fail.always-ignore": {
     "message": "Always ignore"
   },
   "layout.banner.build-fail.description": {
-    "message": "This deploy of Modrinth's frontend failed to generate state from the API. This may be due to an outage or an error in configuration. Rebuild when the API is available. Error codes: {errors}; Current API URL is: {url}"
+    "message": "This MODNEX deployment could not generate its initial state from the API. This may be due to a service outage or a configuration error. Rebuild when the API is available. Error codes: {errors}; Current API URL: {url}"
   },
   "layout.banner.build-fail.ignore": {
     "message": "Ignore"
@@ -2793,16 +2793,16 @@
     "message": "Error generating state from API when building."
   },
   "layout.banner.preview.description": {
-    "message": "If you meant to access the official Modrinth website, visit {url}. This preview deploy is used by Modrinth staff for testing purposes. It was built using {ref}."
+    "message": "This preview deployment of MODNEX is used for testing. It was built using {ref}."
   },
   "layout.banner.preview.title": {
-    "message": "This is a preview deploy of the Modrinth website."
+    "message": "This is a MODNEX preview deployment."
   },
   "layout.banner.staging.description": {
-    "message": "The staging environment is completely separate from the production Modrinth database. This is used for testing and debugging purposes, and may be running in-development versions of the Modrinth backend or frontend newer than the production instance."
+    "message": "The staging environment is separate from production and is used to test upcoming MODNEX changes."
   },
   "layout.banner.staging.title": {
-    "message": "You’re viewing Modrinth’s staging environment"
+    "message": "You’re viewing the MODNEX staging environment."
   },
   "layout.banner.subscription-payment-failed.button": {
     "message": "Update billing info"
@@ -2817,7 +2817,7 @@
     "message": "Complete tax form"
   },
   "layout.banner.tax.description": {
-    "message": "You've already withdrawn over {threshold} from Modrinth this year. To comply with tax regulations, you need to complete a tax form. Your withdrawals are paused until this form is submitted."
+    "message": "You have withdrawn over {threshold} this year. To comply with tax regulations, you need to complete a tax form. Withdrawals are paused until this form is submitted."
   },
   "layout.banner.tax.title": {
     "message": "Tax form required"
@@ -2835,7 +2835,7 @@
     "message": "Re-send verification email"
   },
   "layout.banner.verify-email.description": {
-    "message": "For security reasons, Modrinth needs you to verify the email address associated with your account."
+    "message": "For account security, please verify the email address associated with your account."
   },
   "layout.footer.about": {
     "message": "About"
@@ -2892,22 +2892,22 @@
     "message": "Terms of Use"
   },
   "layout.footer.modrinth-information": {
-    "message": "Modrinth information"
+    "message": "MODNEX information"
   },
   "layout.footer.open-source": {
-    "message": "Modrinth is <github-link>open source</github-link>."
+    "message": "MODNEX is <github-link>open source</github-link>."
   },
   "layout.footer.products": {
     "message": "Products"
   },
   "layout.footer.products.app": {
-    "message": "Modrinth App"
+    "message": "MODNEX Desktop · in development"
   },
   "layout.footer.products.plus": {
-    "message": "Modrinth+"
+    "message": "MODNEX+ · in development"
   },
   "layout.footer.products.servers": {
-    "message": "Modrinth Hosting"
+    "message": "Community servers"
   },
   "layout.footer.resources": {
     "message": "Resources"
@@ -2949,10 +2949,10 @@
     "message": "Toggle menu"
   },
   "layout.meta.description": {
-    "message": "Download Minecraft mods, plugins, datapacks, shaders, resourcepacks, and modpacks on Modrinth. Discover and publish projects on Modrinth with a modern, easy to use interface and API."
+    "message": "Discover Minecraft mods, modpacks, shaders, resource packs, datapacks and plugins on MODNEX. Explore projects, releases and creators in one place."
   },
   "layout.meta.og-description": {
-    "message": "Discover and publish Minecraft content!"
+    "message": "Discover and publish Minecraft content on MODNEX."
   },
   "layout.mobile.close-menu": {
     "message": "Close menu"
@@ -2970,19 +2970,19 @@
     "message": "Discover"
   },
   "layout.nav.get-modrinth-app": {
-    "message": "Get Modrinth App"
+    "message": "MODNEX Desktop · in development"
   },
   "layout.nav.home": {
     "message": "Home"
   },
   "layout.nav.host-a-server": {
-    "message": "Host a server"
+    "message": "Explore community servers"
   },
   "layout.nav.modrinth-app": {
-    "message": "Modrinth App"
+    "message": "MODNEX Desktop"
   },
   "layout.nav.modrinth-home-page": {
-    "message": "Modrinth home page"
+    "message": "MODNEX home page"
   },
   "layout.nav.my-servers": {
     "message": "My servers"
@@ -3015,7 +3015,7 @@
     "message": "Couldn't switch accounts. Please try again."
   },
   "layout.nav.upgrade-to-modrinth-plus": {
-    "message": "Upgrade to Modrinth+"
+    "message": "MODNEX+ · in development"
   },
   "layout.nav.use-signed-out": {
     "message": "Use signed out"

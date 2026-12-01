@@ -9,6 +9,9 @@
 			<div class="mx-auto text-center text-2xl font-semibold text-contrast">
 				{{ formatMessage(messages.signUpWithTitle) }}
 			</div>
+			<p class="m-0 text-center text-sm leading-6 text-secondary">
+				{{ formatMessage(messages.authProviderNotice) }}
+			</p>
 			<section class="flex flex-col gap-2.5">
 				<ButtonLink
 					:disabled="!oauthCodeChallenge"
@@ -234,6 +237,11 @@ const messages = defineMessages({
 		id: 'auth.sign-up.title.sign-up-with',
 		defaultMessage: 'Create an Account',
 	},
+	authProviderNotice: {
+		id: 'auth.sign-up.provider-notice',
+		defaultMessage:
+			'Account creation and sign-in are securely processed by the official Modrinth account service. MODNEX does not store your account password.',
+	},
 	continueWithProvider: {
 		id: 'auth.continue-with-provider',
 		defaultMessage: 'Continue with {provider}',
@@ -241,7 +249,7 @@ const messages = defineMessages({
 	legalDisclaimer: {
 		id: 'auth.sign-up.legal-dislaimer',
 		defaultMessage:
-			"By creating an account, you agree to Modrinth's <terms-link>Terms</terms-link> and <privacy-policy-link>Privacy Policy</privacy-policy-link>.",
+			"By creating a MODNEX account, you agree to the <terms-link>account service Terms</terms-link> and <privacy-policy-link>Privacy Policy</privacy-policy-link> of the official Modrinth account provider.",
 	},
 	alreadyHaveAccountLabel: {
 		id: 'auth.sign-up.sign-in-option.title',

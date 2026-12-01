@@ -9,21 +9,11 @@ import moderationMessages, {
 	moderationMessagesDirectory,
 } from '../../packages/moderation/vite-plugin'
 
-const STAGING_API_URL = 'https://staging-api.modrinth.com/v2/'
+const PRODUCTION_API_URL = 'https://api.modrinth.com/v2/'
 const STAGING_SHARED_INSTANCES_API_URL = 'https://staging-shared-instances.modrinth.com'
 const API_CLIENT_SOURCE = fileURLToPath(
 	new URL('../../packages/api-client/src/index.ts', import.meta.url),
 )
-
-const preloadedFonts = [
-	'inter/Inter-Regular.woff2',
-	'inter/Inter-Medium.woff2',
-	'inter/Inter-SemiBold.woff2',
-	'inter/Inter-Bold.woff2',
-]
-
-const PROD_MODRINTH_URL = 'https://modrinth.com'
-const STAGING_MODRINTH_URL = 'https://staging.modrinth.com'
 
 export default defineNuxtConfig({
 	srcDir: 'src/',
@@ -35,28 +25,31 @@ export default defineNuxtConfig({
 		buildAssetsDir: '/_assets/',
 		head: {
 			htmlAttrs: {
-				lang: 'en',
+				lang: 'fa-IR',
+				dir: 'rtl',
 			},
-			title: 'Modrinth',
+			title: 'MODNEX — Minecraft Mods & Modpacks',
 			link: [
-				// The type is necessary because the linter can't always compare this very nested/complex type on itself
-				...preloadedFonts.map((font): object => {
-					return {
-						rel: 'preload',
-						href: `https://cdn.modrinth.com/fonts/${font}?v=3.19`,
-						as: 'font',
-						type: 'font/woff2',
-						crossorigin: 'anonymous',
-					}
-				}),
+				{
+					rel: 'icon',
+					type: 'image/svg+xml',
+					href: '/brand/modnex-icon.svg',
+				},
 				{
 					rel: 'search',
 					type: 'application/opensearchdescription+xml',
 					href: '/opensearch.xml',
-					title: 'Modrinth mods',
+					title: 'MODNEX mods',
 				},
 			],
 		},
+		meta: [
+			{ name: 'theme-color', content: '#080b14' },
+			{
+				name: 'description',
+				content: 'Discover Minecraft mods, modpacks, shaders, resource packs and more on MODNEX.',
+			},
+		],
 	},
 	vite: {
 		css: {
@@ -144,7 +137,7 @@ export default defineNuxtConfig({
 
 			const client = new GenericModrinthClient({
 				labrinthBaseUrl: API_URL.replace('/v2/', ''),
-				userAgent: 'Knossos generator (support@modrinth.com)',
+				userAgent: 'omidyt1998-byte/MODNEX-generator/0.1.0 (github.com/omidyt1998-byte/MODNEX)',
 			})
 
 			const generatedState = await client.labrinth.state.build()
@@ -171,7 +164,7 @@ export default defineNuxtConfig({
 			console.log('Tags generated!')
 
 			const robotsContent =
-				getDomain() === PROD_MODRINTH_URL && process.env.PREVIEW !== 'true'
+				isProduction() && process.env.PREVIEW !== 'true'
 					? 'User-agent: *\nDisallow: /_internal/'
 					: 'User-agent: *\nDisallow: /'
 
@@ -205,8 +198,8 @@ export default defineNuxtConfig({
 			preview: process.env.PREVIEW === 'true',
 			featureFlagOverrides: getFeatureFlagOverrides(),
 
-			owner: process.env.VERCEL_GIT_REPO_OWNER || 'modrinth',
-			slug: process.env.VERCEL_GIT_REPO_SLUG || 'code',
+			owner: process.env.VERCEL_GIT_REPO_OWNER || 'omidyt1998-byte',
+			slug: process.env.VERCEL_GIT_REPO_SLUG || 'MODNEX',
 			branch:
 				process.env.VERCEL_GIT_COMMIT_REF ||
 				process.env.CF_PAGES_BRANCH ||
@@ -312,7 +305,7 @@ export default defineNuxtConfig({
 
 function getApiUrl() {
 	// @ts-ignore
-	return process.env.BROWSER_BASE_URL ?? globalThis.BROWSER_BASE_URL ?? STAGING_API_URL
+	return process.env.BROWSER_BASE_URL ?? globalThis.BROWSER_BASE_URL ?? PRODUCTION_API_URL
 }
 
 function getSharedInstancesApiUrl() {
@@ -342,18 +335,23 @@ function getFeatureFlagOverrides() {
 }
 
 function getDomain() {
-	if (process.env.NODE_ENV === 'production') {
-		if (process.env.HEROKU_APP_NAME) {
-			return `https://${process.env.HEROKU_APP_NAME}.herokuapp.com`
-		} else if (process.env.VERCEL_URL) {
-			return `https://${process.env.VERCEL_URL}`
-		} else if (getApiUrl() === STAGING_API_URL) {
-			return STAGING_MODRINTH_URL
-		} else {
-			return PROD_MODRINTH_URL
-		}
-	} else {
-		const port = process.env.PORT || 3000
-		return `http://localhost:${port}`
+	const configuredSiteUrl = process.env.PUBLIC_SITE_URL ?? process.env.NUXT_PUBLIC_SITE_URL
+	if (configuredSiteUrl) return configuredSiteUrl.replace(/\/+$/, '')
+
+	if (process.env.HEROKU_APP_NAME) {
+		return `https://${process.env.HEROKU_APP_NAME}.herokuapp.com`
 	}
+
+	if (process.env.VERCEL_URL) {
+		return `https://${process.env.VERCEL_URL}`
+	}
+
+	if (process.env.CF_PAGES_URL) {
+		return process.env.CF_PAGES_URL
+	}
+
+	if (isProduction()) return 'https://modnex.invalid'
+
+	const port = process.env.PORT || 3000
+	return `http://localhost:${port}`
 }

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 88" role="img" aria-labelledby="title desc">
+  <title id="title">MODNEX</title>
+  <desc id="desc">Original geometric portal mark and MODNEX wordmark</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39B8FF"/><stop offset=".52" stop-color="#72D6FF"/><stop offset="1" stop-color="#9B72FF"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g transform="translate(7 8)" fill="none" stroke="url(#g)" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M34 2 62 18 62 50 34 66 6 50 6 18Z" stroke-width="3.5" opacity=".95"/>
+    <path d="M18 45V22l16 12 16-12v23" stroke-width="5" stroke-linecap="round"/>
+    <path d="M34 2v13M62 18l-12 7M6 18l12 7" stroke-width="2" opacity=".6"/>
+  </g>
+  <text x="88" y="57" fill="#F4F7FF" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" letter-spacing="3">MODNEX</text>
+  <path d="M91 68h194" stroke="url(#g)" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+</svg>

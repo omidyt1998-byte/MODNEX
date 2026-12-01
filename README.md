@@ -1,54 +1,51 @@
-<picture>
-	<source media="(prefers-color-scheme: light)" srcset=".github/assets/monorepo_cover_light.png">
-	<img alt="Modrinth Monorepo Cover" src=".github/assets/monorepo_cover.png">
-</picture>
+# MODNEX
 
-![Issues](https://img.shields.io/github/issues-raw/Modrinth/code?color=c78aff&label=issues&style=for-the-badge)
-![Pull Requests](https://img.shields.io/github/issues-pr-raw/Modrinth/code?color=c78aff&label=PRs&style=for-the-badge)
-![Contributors](https://img.shields.io/github/contributors/Modrinth/code?color=c78aff&label=contributors&style=for-the-badge)
-![Lines of Code](https://img.shields.io/endpoint?url=https://loctopus.creeperkatze.dev/github/modrinth/code/badge?style=flat&logoColor=white&color=c78aff&style=for-the-badge)
-![Commit Activity](https://img.shields.io/github/commit-activity/m/Modrinth/code?color=c78aff&label=commits&style=for-the-badge)
-![Last Commit](https://img.shields.io/github/last-commit/Modrinth/code?color=c78aff&label=last%20commit&style=for-the-badge)
+MODNEX is an independent, Persian/English-focused fork of the Modrinth codebase, built to make Minecraft mods, modpacks, shaders, resource packs, datapacks and plugins easier to discover.
 
-## Modrinth Monorepo
+> MODNEX is an independent community project and is not affiliated with or endorsed by Rinth, Inc. Modrinth is referenced only to identify the upstream open-source project and API.
 
-Welcome to the Modrinth Monorepo, the primary codebase for the Modrinth website, app, API and documentation. It contains ![Lines of code](https://img.shields.io/endpoint?url=https://loctopus.creeperkatze.dev/github/modrinth/code/badge%3Fformat%3Dhuman&logoColor=white&color=black&label=) lines of code and has ![Contributors](https://img.shields.io/github/contributors/Modrinth/code?color=black&label=) contributors!
+## Project direction
 
-If you're not a developer and you've stumbled upon this repository, you can access the web interface on the [Modrinth website](https://modrinth.com) and download the latest release of the app [here](https://modrinth.com/app).
+- **Brand:** MODNEX
+- **Languages:** English and Persian (`fa-IR`, RTL)
+- **Website stack:** Nuxt 3, Vue 3 and Tailwind CSS
+- **Project data:** the existing `@modrinth/api-client` and Modrinth API
+- **Approach:** preserve the upstream project, API and creator workflows while building a distinct MODNEX experience
+
+## Repository layout
+
+| Area | Path |
+| --- | --- |
+| Website | `apps/frontend` |
+| API service | `apps/labrinth` |
+| Desktop application | `apps/app` and `apps/app-frontend` |
+| Shared UI | `packages/ui` |
+| API client | `packages/api-client` |
 
 ## Development
 
-This repository contains several projects. For detailed development information, please refer to their respective guides:
+Use the repository's pinned Node and pnpm versions. From the repository root:
 
-| Project       | Directory              | Guide                                                     |
-| ------------- | ---------------------- | --------------------------------------------------------- |
-| Website       | `apps/frontend`        | [Guide](https://docs.modrinth.com/contributing/knossos/)  |
-| App           | `apps/app`             | [Guide](https://docs.modrinth.com/contributing/theseus/)  |
-| API           | `apps/labrinth`        | [Guide](https://docs.modrinth.com/contributing/labrinth/) |
-| Documentation | `apps/docs`            | [Guide](https://docs.modrinth.com/contributing/docs/)     |
+```bash
+pnpm install
+```
 
-Shared libraries live in `packages/`.
+For website development, follow `apps/frontend/AGENTS.md` and the upstream contributor guide. The website development command is:
 
-## Contributing
+```bash
+pnpm web:dev
+```
 
-We welcome contributions! Before submitting any contributions, please read our [contributing guidelines](https://docs.modrinth.com/contributing/getting-started/).
+For a Windows/PowerShell walkthrough in Persian, see [RUN_MODNEX_LOCAL_FA.md](./RUN_MODNEX_LOCAL_FA.md).
 
-If you plan to fork this repository for your own purposes, please review our [copying guidelines](COPYING.md).
+## Upstream and licensing
 
-## Sponsors
+- Upstream source: https://github.com/modrinth/code
+- Upstream website/API documentation: https://docs.modrinth.com/
+- Review `COPYING.md` and each package's `LICENSE`/ `COPYING.md` before redistributing modified components.
+- The web frontend is licensed under GNU AGPL v3 only; other packages may have separate terms.
+- All Modrinth trademarks, logos and other restricted brand assets must remain excluded from MODNEX. MODNEX uses its own original brand assets.
 
-[![CI powered by Namespace](https://namespace.so/oss/badge.svg)](https://namespace.so/github-actions/?utm_source=oss&utm_campaign=modrinth)
+## Status
 
-Thanks to [Namespace](https://namespace.so/github-actions/?utm_source=oss&utm_campaign=modrinth) for sponsoring Modrinth's CI.
-
-## Security
-
-If you discover a security vulnerability within our codebase, please follow our [responsible disclosure guidelines](https://modrinth.com/legal/security).
-
-## Support
-
-If you need help with the Modrinth web interface or app, please visit our [support page](https://support.modrinth.com). For general inquiries, you can also join our [Discord server](https://discord.modrinth.com).
-
-## License
-
-All packages in this repository are licensed under their respective licenses. See the [copying guidelines](COPYING.md) for details, including restrictions on Modrinth branding.
+The `modnex/initial-brand-system` branch contains the MODNEX brand foundation, neon homepage and global theme work, an operational homepage search entry point, rebranded project cards and shared brand assets, plus initial Persian locale and RTL support. The existing project discovery, project details, versions, creator dashboard and account flows are retained from the upstream codebase. This is still a development branch: broad translation coverage, the remaining historical/news asset audit, desktop-app release work, full RTL QA and production verification remain open.

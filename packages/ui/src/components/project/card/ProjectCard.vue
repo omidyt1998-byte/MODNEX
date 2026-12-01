@@ -19,12 +19,7 @@
 					alt=""
 					class="absolute w-full h-full inset-0 object-cover object-center"
 				/>
-				<img
-					v-else
-					src="https://cdn.modrinth.com/landing-new/landing.webp"
-					alt=""
-					class="absolute w-full h-full inset-0 object-cover object-center placeholder-banner scale-[200%]"
-				/>
+				<div v-else aria-hidden="true" class="absolute inset-0 placeholder-banner"></div>
 			</div>
 			<div class="p-4 flex flex-col gap-3 grow">
 				<div class="flex gap-3">
@@ -419,6 +414,10 @@ const cssColor = computed(() => {
 }
 
 .placeholder-banner {
-	opacity: 0.7;
+	opacity: 0.92;
+	background:
+		radial-gradient(ellipse at 18% 18%, rgba(57, 184, 255, 0.48), transparent 58%),
+		radial-gradient(ellipse at 82% 78%, rgba(155, 114, 255, 0.42), transparent 58%),
+		linear-gradient(135deg, #121d33 0%, #080b14 58%, #17112d 100%);
 }
 </style>

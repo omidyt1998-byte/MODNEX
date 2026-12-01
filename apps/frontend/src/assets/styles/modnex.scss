@@ -1,0 +1,584 @@
+:root {
+  --mnx-bg: #080b14;
+  --mnx-surface: #101626;
+  --mnx-surface-raised: #172238;
+  --mnx-glass: rgba(16, 22, 38, 0.78);
+  --mnx-text: #f4f7ff;
+  --mnx-muted: #9aa8c2;
+  --mnx-blue: #39b8ff;
+  --mnx-violet: #9b72ff;
+  --mnx-cyan: #42e7d5;
+  --mnx-border: rgba(157, 181, 220, 0.14);
+  --mnx-border-strong: rgba(83, 183, 255, 0.34);
+  --mnx-shadow-blue: 0 0 32px rgba(57, 184, 255, 0.13);
+  --mnx-shadow-violet: 0 0 36px rgba(155, 114, 255, 0.14);
+  --mnx-radius-card: 1.15rem;
+  --mnx-motion-fast: 150ms;
+  --mnx-motion-normal: 240ms;
+  --mnx-ease: cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+html.dark-mode,
+html.dark,
+html.oled-mode,
+html.retro-mode {
+  color-scheme: dark;
+}
+
+html.light-mode {
+  color-scheme: light;
+}
+
+html.dark-mode body,
+html.dark body,
+html.oled-mode body,
+html.retro-mode body {
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(57, 184, 255, 0.09), transparent 34rem),
+    radial-gradient(ellipse at 92% 14%, rgba(155, 114, 255, 0.09), transparent 38rem),
+    var(--mnx-bg);
+}
+
+.mnx-brand-gradient {
+  background: linear-gradient(105deg, var(--mnx-blue), #72d6ff 48%, var(--mnx-violet));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.mnx-glass-panel {
+  border: 1px solid var(--mnx-border);
+  border-radius: var(--mnx-radius-card);
+  background: var(--mnx-glass);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.mnx-card-interactive {
+  transition:
+    border-color var(--mnx-motion-normal) var(--mnx-ease),
+    background-color var(--mnx-motion-normal) var(--mnx-ease),
+    transform var(--mnx-motion-normal) var(--mnx-ease),
+    box-shadow var(--mnx-motion-normal) var(--mnx-ease);
+}
+
+.mnx-card-interactive:hover {
+  transform: translateY(-3px);
+  border-color: var(--mnx-border-strong);
+  box-shadow: var(--mnx-shadow-blue), 0 18px 48px rgba(0, 0, 0, 0.24);
+}
+
+.mnx-focus-ring:focus-visible {
+  outline: 2px solid var(--mnx-cyan);
+  outline-offset: 3px;
+}
+
+html[dir='rtl'] {
+  text-align: start;
+}
+
+html[dir='rtl'] body {
+  font-feature-settings: 'kern';
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mnx-card-interactive {
+    transition: none;
+  }
+
+  .mnx-card-interactive:hover {
+    transform: none;
+  }
+}
+
+
+/* Shared MODNEX surface system */
+.layout {
+	background: transparent;
+}
+
+.layout > header {
+	position: sticky !important;
+	top: 0;
+	z-index: 40 !important;
+	width: min(calc(100% - 2rem), 1440px);
+	margin-inline: auto;
+	border: 1px solid var(--mnx-border);
+	border-top: 0;
+	border-radius: 0 0 1.35rem 1.35rem;
+	background: rgba(8, 11, 20, 0.82);
+	box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.2);
+	backdrop-filter: blur(1.25rem);
+	-webkit-backdrop-filter: blur(1.25rem);
+}
+
+html.light-mode .layout > header,
+html.light .layout > header {
+	background: rgba(248, 251, 255, 0.86);
+	box-shadow: 0 1rem 3rem rgba(35, 78, 124, 0.08);
+}
+
+.layout > header a,
+.layout > header button {
+	transition:
+		color var(--mnx-motion-fast) var(--mnx-ease),
+		background-color var(--mnx-motion-fast) var(--mnx-ease),
+		border-color var(--mnx-motion-fast) var(--mnx-ease);
+}
+
+.layout > header a:hover,
+.layout > header button:hover {
+	color: var(--mnx-cyan);
+}
+
+.layout main {
+	position: relative;
+}
+
+.layout main .project-card-container > div {
+	border: 1px solid var(--mnx-border) !important;
+	border-radius: var(--mnx-radius-card) !important;
+	background: linear-gradient(145deg, rgba(20, 30, 50, 0.96), rgba(12, 19, 34, 0.94)) !important;
+	box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.18);
+	transition:
+		transform var(--mnx-motion-normal) var(--mnx-ease),
+		border-color var(--mnx-motion-normal) var(--mnx-ease),
+		box-shadow var(--mnx-motion-normal) var(--mnx-ease);
+}
+
+.layout main .project-card-container:hover > div {
+	transform: translateY(-2px);
+	border-color: var(--mnx-border-strong) !important;
+	box-shadow: var(--mnx-shadow-blue), 0 1.25rem 3rem rgba(0, 0, 0, 0.24);
+}
+
+html.light-mode .layout main .project-card-container > div,
+html.light .layout main .project-card-container > div {
+	background: linear-gradient(145deg, rgba(255, 255, 255, 0.98), rgba(241, 247, 253, 0.96)) !important;
+	box-shadow: 0 1rem 2.5rem rgba(35, 78, 124, 0.08);
+}
+
+.layout main .project-card__icon {
+	border: 1px solid var(--mnx-border);
+	border-radius: 1rem;
+}
+
+.layout main .browse-sidebar,
+.layout main [class*='browse-sidebar'],
+.layout main [class*='BrowseSidebar'] {
+	border-color: var(--mnx-border);
+}
+
+.mobile-navigation .mobile-navbar,
+.mobile-navigation .nav-menu {
+	border-top: 1px solid var(--mnx-border);
+	background: var(--mnx-glass);
+	backdrop-filter: blur(1.25rem);
+	-webkit-backdrop-filter: blur(1.25rem);
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+	outline-color: var(--mnx-cyan);
+}
+
+.mnx-footer {
+	position: relative;
+	isolation: isolate;
+	margin: 5rem auto 0;
+	width: min(calc(100% - 2rem), 1440px);
+	padding: 3rem 1.5rem 1.5rem;
+	border: 1px solid var(--mnx-border);
+	border-bottom: 0;
+	border-radius: 1.6rem 1.6rem 0 0;
+	background:
+		radial-gradient(ellipse at 8% 0%, rgba(57, 184, 255, 0.09), transparent 30rem),
+		radial-gradient(ellipse at 94% 10%, rgba(155, 114, 255, 0.09), transparent 30rem),
+		rgba(10, 15, 27, 0.94);
+	box-shadow: 0 -1rem 4rem rgba(0, 0, 0, 0.14);
+}
+
+html.light-mode .mnx-footer,
+html.light .mnx-footer {
+	background:
+		radial-gradient(ellipse at 8% 0%, rgba(57, 184, 255, 0.1), transparent 30rem),
+		radial-gradient(ellipse at 94% 10%, rgba(155, 114, 255, 0.08), transparent 30rem),
+		rgba(248, 251, 255, 0.98);
+}
+
+.mnx-footer a {
+	text-decoration: none;
+	transition: color var(--mnx-motion-fast) var(--mnx-ease);
+}
+
+.mnx-footer a:hover {
+	color: var(--mnx-cyan);
+}
+
+.mnx-footer__columns {
+	display: grid;
+	grid-template-columns: minmax(14rem, 1.5fr) repeat(3, minmax(9rem, 1fr));
+	gap: 2rem;
+}
+
+.mnx-footer__column {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.65rem;
+}
+
+.mnx-footer__column h3 {
+	margin: 0 0 0.25rem;
+	color: var(--mnx-text);
+	font-size: 0.9rem;
+	font-weight: 800;
+}
+
+.mnx-footer__column a {
+	color: var(--mnx-muted);
+	font-size: 0.88rem;
+}
+
+.mnx-footer__bottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-top: 2.5rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--mnx-border);
+	color: var(--mnx-muted);
+	font-size: 0.75rem;
+}
+
+@media (max-width: 860px) {
+	.layout > header {
+		position: relative !important;
+		width: 100%;
+		border-radius: 0;
+		border-inline: 0;
+	}
+
+	.mnx-footer__columns {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.mnx-footer__brand {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 520px) {
+	.mnx-footer {
+		padding: 2rem 1rem 1rem;
+	}
+
+	.mnx-footer__columns {
+		grid-template-columns: 1fr 1fr;
+		gap: 1.5rem 1rem;
+	}
+
+	.mnx-footer__bottom {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}
+
+
+/* Right-to-left layout refinements */
+html[dir='rtl'] body {
+	direction: rtl;
+	text-align: right;
+}
+
+html[dir='rtl'] .layout,
+html[dir='rtl'] .layout > header,
+html[dir='rtl'] .layout main,
+html[dir='rtl'] .mnx-footer {
+	direction: rtl;
+}
+
+html[dir='rtl'] .modnex-hero-search,
+html[dir='rtl'] .modnex-quick-links,
+html[dir='rtl'] .mnx-footer__bottom {
+	direction: rtl;
+}
+
+html[dir='rtl'] input,
+html[dir='rtl'] textarea {
+	text-align: right;
+}
+
+html[dir='rtl'] .layout main .project-card-container,
+html[dir='rtl'] .layout main .project-card-container > div {
+	direction: rtl;
+	text-align: right;
+}
+
+@media (max-width: 860px) {
+	.mnx-footer__columns {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+
+/* MODNEX Liquid Glass refinement */
+:root {
+	--mnx-glass: rgba(15, 23, 40, 0.62);
+	--mnx-border: rgba(177, 207, 246, 0.2);
+	--mnx-glass-highlight: rgba(255, 255, 255, 0.1);
+}
+
+.layout > header {
+	background:
+		linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.015) 46%, transparent 76%),
+		rgba(8, 13, 26, 0.72) !important;
+	border-color: rgba(163, 205, 255, 0.2);
+	box-shadow:
+		0 1rem 3.2rem rgba(0, 0, 0, 0.22),
+		inset 0 1px rgba(255, 255, 255, 0.12);
+	backdrop-filter: blur(28px) saturate(175%);
+	-webkit-backdrop-filter: blur(28px) saturate(175%);
+}
+
+html.light-mode .layout > header,
+html.light .layout > header {
+	background:
+		linear-gradient(135deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.22)),
+		rgba(241, 247, 255, 0.7) !important;
+	border-color: rgba(74, 128, 190, 0.2);
+}
+
+.layout main .project-card-container > div {
+	background:
+		linear-gradient(135deg, rgba(255, 255, 255, 0.095), rgba(255, 255, 255, 0.018) 48%, transparent),
+		linear-gradient(145deg, rgba(22, 34, 57, 0.76), rgba(10, 17, 31, 0.72)) !important;
+	border-color: rgba(163, 205, 255, 0.18) !important;
+	box-shadow:
+		0 1.1rem 2.8rem rgba(0, 0, 0, 0.2),
+		inset 0 1px rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(18px) saturate(150%);
+	-webkit-backdrop-filter: blur(18px) saturate(150%);
+}
+
+html.light-mode .layout main .project-card-container > div,
+html.light .layout main .project-card-container > div {
+	background:
+		linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.4)),
+		rgba(239, 247, 255, 0.72) !important;
+	border-color: rgba(74, 128, 190, 0.18) !important;
+}
+
+.layout main .browse-sidebar,
+.layout main [class*='browse-sidebar'],
+.layout main [class*='BrowseSidebar'] {
+	background: rgba(20, 30, 50, 0.38);
+	border: 1px solid rgba(163, 205, 255, 0.14);
+	border-radius: 1.25rem;
+	backdrop-filter: blur(16px) saturate(145%);
+	-webkit-backdrop-filter: blur(16px) saturate(145%);
+}
+
+html.light-mode .layout main .browse-sidebar,
+html.light-mode .layout main [class*='browse-sidebar'],
+html.light .layout main .browse-sidebar,
+html.light .layout main [class*='browse-sidebar'] {
+	background: rgba(255, 255, 255, 0.48);
+	border-color: rgba(74, 128, 190, 0.15);
+}
+
+.mnx-footer__signature {
+	margin-top: 1.25rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--mnx-border);
+	text-align: center;
+	font-size: 0.72rem;
+	font-weight: 900;
+	letter-spacing: 0.28em;
+	background: linear-gradient(100deg, var(--mnx-blue), #8de5ff 48%, var(--mnx-violet));
+	background-clip: text;
+	-webkit-background-clip: text;
+	color: transparent;
+}
+
+.mnx-language-toggle {
+	padding: 0.45rem 0.8rem;
+	border: 1px solid var(--mnx-border);
+	border-radius: 999px;
+	color: var(--mnx-text);
+	background: rgba(255, 255, 255, 0.055);
+	font-size: 0.8rem;
+	font-weight: 700;
+	cursor: pointer;
+	transition:
+		background var(--mnx-motion-fast) var(--mnx-ease),
+		border-color var(--mnx-motion-fast) var(--mnx-ease),
+		transform var(--mnx-motion-fast) var(--mnx-ease);
+}
+
+.mnx-language-toggle:hover {
+	border-color: var(--mnx-border-strong);
+	background: rgba(57, 184, 255, 0.12);
+	transform: translateY(-1px);
+}
+
+/* Decorative homepage layers must never steal pointer input. */
+.users-section-outer::before,
+.users-section-outer .projects-transition {
+	pointer-events: none !important;
+}
+
+.users-section-outer .projects-showcase,
+.users-section-outer .projects-showcase .row,
+.users-section-outer .projects-showcase .row__content {
+	pointer-events: none;
+}
+
+.users-section-outer .projects-showcase .project {
+	pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mnx-language-toggle {
+		transition: none;
+	}
+}
+
+@media (max-width: 640px) {
+	.mnx-footer__signature {
+		letter-spacing: 0.2em;
+	}
+}
+
+
+/* Distinctive floating navigation instead of the upstream full-width bar. */
+.layout > header.desktop-only {
+	top: 0.75rem;
+	margin-top: 0.75rem;
+	border-top: 1px solid rgba(163, 205, 255, 0.2);
+	border-radius: 1.5rem;
+}
+
+.layout > header.desktop-only > div:nth-child(2) a,
+.layout > header.desktop-only > div:nth-child(2) button {
+	border: 1px solid transparent;
+	border-radius: 0.9rem;
+	transition:
+		background var(--mnx-motion-fast) var(--mnx-ease),
+		border-color var(--mnx-motion-fast) var(--mnx-ease),
+		transform var(--mnx-motion-fast) var(--mnx-ease);
+}
+
+.layout > header.desktop-only > div:nth-child(2) a:hover,
+.layout > header.desktop-only > div:nth-child(2) button:hover {
+	border-color: rgba(57, 184, 255, 0.22);
+	background: rgba(57, 184, 255, 0.09);
+}
+
+@media (max-width: 1023px) {
+	.layout > header.desktop-only {
+		top: 0;
+		margin-top: 0;
+		border-top: 0;
+		border-radius: 0 0 1.35rem 1.35rem;
+	}
+}
+
+
+/* MODNEX Liquid Glass: layered highlights stay transparent to pointer input. */
+.mnx-glass-panel {
+	position: relative;
+	isolation: isolate;
+	border-color: rgba(167, 205, 255, 0.19);
+	background:
+		linear-gradient(145deg, rgba(255, 255, 255, 0.055), transparent 38%),
+		rgba(17, 26, 44, 0.58);
+	box-shadow:
+		0 1.2rem 3.2rem rgba(0, 0, 0, 0.2),
+		inset 0 1px rgba(255, 255, 255, 0.14),
+		inset 0 -1px rgba(112, 173, 255, 0.08);
+	backdrop-filter: blur(26px) saturate(170%) contrast(104%);
+	-webkit-backdrop-filter: blur(26px) saturate(170%) contrast(104%);
+}
+
+.mnx-glass-panel::before {
+	position: absolute;
+	z-index: 0;
+	inset: 0;
+	content: '';
+	border: 1px solid rgba(255, 255, 255, 0.035);
+	border-radius: inherit;
+	background:
+		radial-gradient(ellipse at 12% 0%, rgba(255, 255, 255, 0.13), transparent 46%),
+		linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 34%, transparent 72%, rgba(104, 173, 255, 0.055));
+	pointer-events: none !important;
+}
+
+.mnx-glass-panel > * {
+	position: relative;
+	z-index: 1;
+}
+
+html.light-mode .mnx-glass-panel,
+html.light .mnx-glass-panel {
+	border-color: rgba(82, 137, 194, 0.2);
+	background:
+		linear-gradient(145deg, rgba(255, 255, 255, 0.62), transparent 42%),
+		rgba(245, 250, 255, 0.66);
+	box-shadow:
+		0 1rem 2.8rem rgba(39, 82, 127, 0.1),
+		inset 0 1px rgba(255, 255, 255, 0.85);
+}
+
+/* Never let collapsed navigation or its decorative overhang block page clicks. */
+.mobile-navigation .nav-menu:not(.expanded) {
+	pointer-events: none !important;
+	visibility: hidden;
+}
+
+.mobile-navigation .nav-menu.expanded {
+	pointer-events: auto !important;
+	visibility: visible;
+}
+
+.mobile-navigation .mobile-navbar,
+.mobile-navigation .mobile-navbar::after {
+	pointer-events: auto;
+}
+
+.mobile-navigation .mobile-navbar::after {
+	pointer-events: none !important;
+}
+
+/* These are not MODNEX products; keep their pages reachable by URL, not promoted in navigation. */
+.layout a[href^='/app'],
+.layout a[href^='/hosting'],
+.layout a[href*='modrinth.com/app'],
+.layout a[href*='modrinth.com/hosting'],
+.layout a[href*='modrinth.com/servers'],
+.layout .app-btn {
+	display: none !important;
+}
+
+/* Hide legacy ad slots if an upstream page still renders an empty placement. */
+.layout [data-ad-slot],
+.layout .ad-placeholder,
+.layout .ad-container {
+	display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mnx-glass-panel {
+		scroll-behavior: auto;
+	}
+}

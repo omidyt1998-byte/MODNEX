@@ -1,166 +1,95 @@
+<template>
+	<main class="mnx-roadmap-page">
+		<section class="mnx-roadmap-card mnx-glass-panel">
+			<span class="mnx-roadmap-status">{{ formatMessage(messages.status) }}</span>
+			<MODNEXLogo class="mnx-roadmap-logo" />
+			<h1>{{ formatMessage(messages.title) }}</h1>
+			<p>{{ formatMessage(messages.description) }}</p>
+			<NuxtLink class="mnx-roadmap-link" to="/discover/mods">
+				{{ formatMessage(messages.explore) }}
+			</NuxtLink>
+		</section>
+	</main>
+</template>
+
 <script setup lang="ts">
-import { ChevronRightIcon, GitGraphIcon, RssIcon } from '@modrinth/assets'
-import { articles as rawArticles } from '@modrinth/blog'
-import { ButtonLink, NewsArticleCard, useFormatDateTime } from '@modrinth/ui'
-import { computed, ref } from 'vue'
+import { defineMessages, useVIntl } from '@modrinth/ui'
 
-import NewsletterButton from '~/components/ui/NewsletterButton.vue'
+import MODNEXLogo from '~/components/MODNEXLogo.vue'
 
-const formatDate = useFormatDateTime({ dateStyle: 'long' })
-
-const articles = ref(
-	rawArticles
-		.map((article) => ({
-			...article,
-			path: `/news/article/${article.slug}/`,
-			thumbnail: article.thumbnail
-				? `/news/article/${article.slug}/thumbnail.webp`
-				: `/news/default.webp`,
-			title: article.title,
-			summary: article.summary,
-			date: article.date,
-			unlisted: article.unlisted,
-		}))
-		.filter((a) => !a.unlisted)
-		.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()),
-)
-
-const featuredArticle = computed(() => articles.value?.[0])
-const config = useRuntimeConfig()
+const { formatMessage } = useVIntl()
+const messages = defineMessages({
+	status: { id: 'modnex.news.status', defaultMessage: 'COMING SOON' },
+	title: { id: 'modnex.news.title', defaultMessage: 'News from MODNEX' },
+	description: {
+		id: 'modnex.news.description',
+		defaultMessage:
+			'The MODNEX news desk is being prepared. This space will share product updates, community highlights and important platform announcements.',
+	},
+	explore: { id: 'modnex.news.explore', defaultMessage: 'Explore Minecraft projects' },
+})
 
 useSeoMeta({
-	title: 'Modrinth News',
-	ogTitle: 'Modrinth News',
-	description: 'Keep up-to-date on the latest news from Modrinth.',
-	ogDescription: 'Keep up-to-date on the latest news from Modrinth.',
-	ogType: 'website',
-	ogImage: () => `${config.public.siteUrl}/news/thumbnail.webp`,
-	twitterCard: 'summary_large_image',
-	twitterImage: () => `${config.public.siteUrl}/news/thumbnail.webp`,
+	title: () => `${formatMessage(messages.title)} | MODNEX`,
+	description: () => formatMessage(messages.description),
+	ogTitle: () => `${formatMessage(messages.title)} | MODNEX`,
+	ogDescription: () => formatMessage(messages.description),
 })
 </script>
 
-<template>
-	<div class="page py-6">
-		<div class="flex flex-wrap items-center justify-between gap-4 px-6">
-			<div>
-				<h1 class="m-0 text-3xl font-semibold">News</h1>
-			</div>
-			<div class="flex gap-2">
-				<NewsletterButton />
-				<ButtonLink
-					v-tooltip="`RSS feed`"
-					href="/news/feed/rss.xml"
-					target="_blank"
-					class="!w-9 !rounded-full !px-0"
-				>
-					<RssIcon />
-				</ButtonLink>
-				<ButtonLink v-tooltip="`Changelog`" href="/news/changelog" class="!w-9 !rounded-full !px-0">
-					<GitGraphIcon />
-				</ButtonLink>
-			</div>
-		</div>
-
-		<template v-if="articles && articles.length">
-			<div
-				v-if="featuredArticle"
-				class="full-width-bg brand-gradient-bg mt-6 border-0 border-y-[1px] border-solid py-4"
-			>
-				<nuxt-link
-					:to="`${featuredArticle.path}`"
-					class="active:scale-[0.99]! group flex cursor-pointer transition-all ease-in-out hover:brightness-125"
-				>
-					<article class="featured-article px-6">
-						<div class="featured-image-container">
-							<img
-								:src="featuredArticle.thumbnail"
-								class="aspect-video w-full rounded-2xl border-[1px] border-solid border-button-border object-cover"
-							/>
-						</div>
-						<div class="featured-content">
-							<p class="m-0 font-bold">Featured article</p>
-							<h3 class="m-0 text-3xl leading-tight group-hover:underline">
-								{{ featuredArticle?.title }}
-							</h3>
-							<p class="m-0 text-lg leading-tight">{{ featuredArticle?.summary }}</p>
-							<div class="mt-auto text-secondary">
-								{{ formatDate(featuredArticle?.date) }}
-							</div>
-						</div>
-					</article>
-				</nuxt-link>
-			</div>
-
-			<div class="mt-6 px-6">
-				<div class="group flex w-fit items-center gap-1">
-					<h2 class="m-0 text-xl font-extrabold">More articles</h2>
-					<ChevronRightIcon
-						v-if="false"
-						class="ml-0 h-6 w-6 transition-all group-hover:ml-1 group-hover:text-brand"
-					/>
-				</div>
-
-				<div class="mt-4 grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-4">
-					<NewsArticleCard
-						v-for="article in articles.slice(1)"
-						:key="article.path"
-						:article="article"
-					/>
-				</div>
-			</div>
-		</template>
-
-		<div v-else class="pt-4">Error: Articles could not be loaded.</div>
-	</div>
-</template>
-
 <style lang="scss" scoped>
-.page {
-	> *:not(.full-width-bg),
-	> .full-width-bg > * {
-		max-width: 56rem;
-		margin-inline: auto;
-	}
+.mnx-roadmap-page {
+	min-height: min(72vh, 58rem);
+	display: grid;
+	place-items: center;
+	padding: clamp(2rem, 6vw, 6rem) 1.25rem;
+	background:
+		radial-gradient(ellipse at 18% 18%, rgba(57, 184, 255, 0.13), transparent 30rem),
+		radial-gradient(ellipse at 82% 72%, rgba(155, 114, 255, 0.14), transparent 32rem);
 }
-
-.brand-gradient-bg {
-	background: var(--brand-gradient-bg);
-	border-color: var(--brand-gradient-border);
-}
-
-.featured-article {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 1rem;
-	width: 100%;
-}
-
-.featured-image-container {
-	flex: 1;
-	min-width: 0;
-}
-
-.featured-content {
-	flex: 1;
-	min-width: 16rem;
+.mnx-roadmap-card {
+	width: min(100%, 48rem);
+	padding: clamp(2rem, 6vw, 4.5rem);
 	display: flex;
 	flex-direction: column;
-	gap: 0.5rem;
+	align-items: center;
+	gap: 1.25rem;
+	text-align: center;
+	border-radius: 2rem;
+	background: linear-gradient(145deg, rgba(20, 32, 54, 0.76), rgba(11, 17, 31, 0.72));
+	border: 1px solid rgba(151, 190, 238, 0.2);
+	box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.24), inset 0 1px rgba(255,255,255,.12);
+	backdrop-filter: blur(26px) saturate(160%);
+	-webkit-backdrop-filter: blur(26px) saturate(160%);
 }
-
-@media (max-width: 640px) {
-	.featured-article {
-		flex-direction: column;
-	}
-
-	.featured-image-container {
-		order: 1;
-	}
-
-	.featured-content {
-		order: 2;
-		min-width: 0;
-	}
+.mnx-roadmap-logo { width: 4.5rem; height: 4.5rem; }
+.mnx-roadmap-status {
+	border: 1px solid rgba(66, 231, 213, 0.35);
+	border-radius: 999px;
+	padding: 0.45rem 0.85rem;
+	color: #72f1df;
+	font-size: 0.72rem;
+	font-weight: 800;
+	letter-spacing: 0.16em;
+}
+h1 {
+	margin: 0;
+	font-size: clamp(2rem, 5vw, 3.5rem);
+	font-weight: 900;
+	letter-spacing: -0.04em;
+	background: linear-gradient(100deg, #fff, #83d9ff 52%, #b79aff);
+	background-clip: text;
+	-webkit-background-clip: text;
+	color: transparent;
+}
+p { max-width: 39rem; margin: 0; line-height: 1.9; color: var(--mnx-muted, #a9b8d2); }
+.mnx-roadmap-link {
+	margin-top: 0.5rem;
+	padding: 0.9rem 1.35rem;
+	border-radius: 0.95rem;
+	font-weight: 800;
+	color: #06121e;
+	background: linear-gradient(110deg, #54c7ff, #72eadd);
+	box-shadow: 0 0 2rem rgba(57, 184, 255, 0.24);
 }
 </style>

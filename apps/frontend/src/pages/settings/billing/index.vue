@@ -885,7 +885,7 @@ const messages = defineMessages({
 	},
 	midasUpsell: {
 		id: 'settings.billing.midas.upsell',
-		defaultMessage: 'Become a subscriber to Modrinth Plus!',
+		defaultMessage: 'Become a subscriber to MODNEX+!',
 	},
 	midasBenefitsTitle: {
 		id: 'settings.billing.midas.benefits.title',
@@ -897,7 +897,7 @@ const messages = defineMessages({
 	},
 	midasBenefitBadge: {
 		id: 'settings.billing.midas.benefits.badge',
-		defaultMessage: 'Modrinth+ badge on your profile',
+		defaultMessage: 'MODNEX+ badge on your profile',
 	},
 	midasBenefitSupport: {
 		id: 'settings.billing.midas.benefits.support',
@@ -1172,7 +1172,7 @@ async function switchMidasInterval(interval) {
 		})
 		await refresh()
 	} catch (error) {
-		console.error('Error switching Modrinth+ payment interval:', error)
+		console.error('Error switching MODNEX+ payment interval:', error)
 	}
 	stopLoading()
 	changingInterval.value = false

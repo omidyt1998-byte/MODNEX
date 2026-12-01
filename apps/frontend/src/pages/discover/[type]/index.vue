@@ -39,8 +39,7 @@ import { useTimeoutFn } from '@vueuse/core'
 import { computed, ref, watch } from 'vue'
 import type { LocationQueryRaw } from 'vue-router'
 
-import LogoAnimated from '~/components/brand/LogoAnimated.vue'
-import AdPlaceholder from '~/components/ui/AdPlaceholder.vue'
+import MODNEXAnimatedLogo from '~/components/MODNEXAnimatedLogo.vue'
 import { projectQueryOptions, warmProjectCheckCaches } from '~/composables/queries/project'
 import { versionQueryOptions } from '~/composables/queries/version'
 import { useDiscoverProjectTypeLinks } from '~/composables/use-discover-project-type-links'
@@ -620,7 +619,7 @@ provideBrowseManager({
 		providedBy: formatMessage(messages.providedByServer),
 		gameVersionShaderMessage: formatMessage(messages.gameVersionShaderMessage),
 	},
-	loadingComponent: LogoAnimated,
+	loadingComponent: MODNEXAnimatedLogo,
 })
 
 const stickyInstallHeaderRef = ref<HTMLElement | null>(null)
@@ -676,11 +675,7 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 			:class="cosmetics.rightSearchLayout ? 'lg:order-2' : 'lg:order-1'"
 			:aria-label="formatMessage(commonMessages.filtersLabel)"
 		>
-			<BrowseSidebar>
-				<template #prepend>
-					<AdPlaceholder v-if="!auth.user && !serverData" />
-				</template>
-			</BrowseSidebar>
+			<BrowseSidebar />
 		</aside>
 	</div>
 
@@ -700,7 +695,7 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 .search-background {
 	width: 100%;
 	height: 20rem;
-	background-image: url('https://minecraft.wiki/images/Tiny_Takeover_Key_Art.png?025dc');
+	background-image: radial-gradient(ellipse at 18% 20%, rgba(57, 184, 255, 0.28), transparent 38rem), radial-gradient(ellipse at 82% 10%, rgba(155, 114, 255, 0.22), transparent 34rem), linear-gradient(180deg, rgba(8, 11, 20, 0.2), transparent);
 	background-size: cover;
 	background-position: 50% 25%;
 	pointer-events: none;

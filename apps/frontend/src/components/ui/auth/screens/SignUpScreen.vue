@@ -19,7 +19,6 @@
 		v-model:date-of-birth="dateOfBirth"
 		v-model:username="username"
 		v-model:token="token"
-		v-model:subscribe="subscribe"
 		:globals="globals"
 		:on-complete-sign-up="createAccount"
 		:on-set-captcha-ref="setCaptchaRef"
@@ -83,7 +82,7 @@ const messages = defineMessages({
 	},
 	under13HelperText: {
 		id: 'auth.create-account.date-of-birth.under13-helper',
-		defaultMessage: 'You cannot create an account at Modrinth unless you are over 13 years old.',
+		defaultMessage: 'The account service requires users to be over 13 years old.',
 	},
 })
 
@@ -114,7 +113,6 @@ const password = ref('')
 const dateOfBirth = ref('')
 const username = ref('')
 const token = ref('')
-const subscribe = ref(false)
 const USERNAME_MAX_LENGTH = 39
 const MAX_USERNAME_SUFFIX_RETRIES = 10
 const MAX_RANDOM_USERNAME_ATTEMPTS = 10
@@ -224,7 +222,7 @@ async function createAccount(accountConsent: boolean) {
 			password: password.value,
 			email: email.value,
 			challenge: token.value,
-			sign_up_newsletter: subscribe.value,
+			sign_up_newsletter: false,
 			account_consent: accountConsent,
 			app_session: isProtocolV2,
 		})

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080B14"/>
+      <stop offset=".52" stop-color="#101A31"/>
+      <stop offset="1" stop-color="#17112D"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="220" y1="70" x2="550" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39B8FF"/>
+      <stop offset=".55" stop-color="#72D6FF"/>
+      <stop offset="1" stop-color="#9B72FF"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="matrix(460 300 -300 460 180 65)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39B8FF" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#39B8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="matrix(430 300 -300 430 1420 460)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B72FF" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#9B72FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="520" rx="32" fill="url(#bg)"/>
+  <rect width="1600" height="520" rx="32" fill="url(#glowA)"/>
+  <rect width="1600" height="520" rx="32" fill="url(#glowB)"/>
+  <g opacity=".18" stroke="#90B8EA">
+    <path d="M0 130h1600M0 260h1600M0 390h1600M200 0v520M400 0v520M600 0v520M800 0v520M1000 0v520M1200 0v520M1400 0v520"/>
+  </g>
+  <g transform="translate(200 118)" stroke="url(#neon)" stroke-linejoin="round">
+    <path d="M120 4 222 63v118L120 240 18 181V63L120 4Z" stroke-width="12"/>
+    <path d="M64 164V76l56 42 56-42v88" stroke-width="15" stroke-linecap="round"/>
+  </g>
+  <text x="500" y="280" fill="#F4F7FF" font-family="Inter, Arial, sans-serif" font-size="128" font-weight="900" letter-spacing="14">MODNEX</text>
+  <text x="510" y="365" fill="#AFC2E0" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="9">MINECRAFT MODDING ECOSYSTEM</text>
+  <path d="M510 405h790" stroke="url(#neon)" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>

@@ -2,7 +2,7 @@
 	<NewModal ref="purchaseModal">
 		<template #title>
 			<span class="text-contrast text-xl font-extrabold">
-				<template v-if="productType === 'midas'">Subscribe to Modrinth+!</template>
+				<template v-if="productType === 'midas'">Subscribe to MODNEX+!</template>
 				<template v-else-if="productType === 'pyro'">
 					<template v-if="existingSubscription"> Upgrade server plan </template>
 					<template v-else> Subscribe to Modrinth Hosting! </template>
@@ -292,7 +292,7 @@
 					<p class="my-2 text-lg font-bold text-primary">Purchase details</p>
 					<div class="mb-2 flex justify-between">
 						<span class="text-secondary">
-							{{ mutatedProduct.metadata.type === 'midas' ? 'Modrinth+' : 'Modrinth Hosting' }}
+							{{ mutatedProduct.metadata.type === 'midas' ? 'MODNEX+' : 'Modrinth Hosting' }}
 							{{
 								existingPlan
 									? `(${dayjs(renewalDate).diff(dayjs(), 'days')} days prorated)`

@@ -15,7 +15,6 @@
 		v-model:date-of-birth="dateOfBirth"
 		v-model:username="username"
 		v-model:token="token"
-		v-model:subscribe="subscribe"
 		:globals="globals"
 		:requires-dob="requiresDob"
 		:on-complete-sign-up="completeOAuthSignUp"
@@ -67,7 +66,7 @@ const messages = defineMessages({
 
 useHead({
 	title() {
-		return `${formatMessage(messages.createAccountTitle)} - Modrinth`
+		return `${formatMessage(messages.createAccountTitle)} - MODNEX`
 	},
 })
 
@@ -97,7 +96,6 @@ const defaultUsername = computed(() => {
 const dateOfBirth = ref('')
 const username = ref(defaultUsername.value)
 const token = ref('')
-const subscribe = ref(false)
 type LauncherCallback = Extract<LauncherHandoff, { type: 'callback' }>
 const launcherHandoff = ref<LauncherCallback | null>(null)
 const isProtocolV2 = isLauncherProtocolV2(route)
@@ -120,7 +118,7 @@ async function completeOAuthSignUp(accountConsent: boolean) {
 			username: username.value.trim() || defaultUsername.value,
 			state: oauthFlowState.value,
 			challenge: token.value,
-			sign_up_newsletter: subscribe.value,
+			sign_up_newsletter: false,
 			account_consent: accountConsent,
 			app_session: isProtocolV2,
 		})

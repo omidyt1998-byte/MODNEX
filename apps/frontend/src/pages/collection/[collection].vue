@@ -248,7 +248,6 @@
 						</div>
 					</div>
 				</SidebarCard>
-				<AdPlaceholder v-if="!auth.user" />
 				<SidebarCard
 					v-if="collection.id !== 'following'"
 					:title="formatMessage(commonMessages.detailsLabel)"
@@ -398,7 +397,6 @@ import dayjs from 'dayjs'
 import { onServerPrefetch } from 'vue'
 
 import CreatorStatusStats from '~/components/CreatorStatusStats.vue'
-import AdPlaceholder from '~/components/ui/AdPlaceholder.vue'
 import { useShowCreatorStatsOnPublicPages } from '~/composables/creator-project-stats'
 
 useSeoMeta({

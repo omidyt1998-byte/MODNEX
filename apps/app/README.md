@@ -1,7 +1,4 @@
-<picture>
-	<source media="(prefers-color-scheme: light)" srcset="../../.github/assets/app_cover_light.png">
-	<img alt="Modrinth App Cover" src="../../.github/assets/app_cover.png">
-</picture>
+![MODNEX](../../.github/assets/modnex-cover.svg)
 
 ## Modrinth App
 

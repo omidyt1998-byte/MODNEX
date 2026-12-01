@@ -4,6 +4,11 @@ html {
 	--dark-color-text: #b0bac5;
 	--dark-color-text-dark: #ecf9fb;
 	--color-text-secondary: var(--color-icon);
+	--color-brand: #178cc8;
+	--color-brand-highlight: rgba(23, 140, 200, 0.18);
+	--color-brand-shadow: rgba(23, 140, 200, 0.42);
+	--color-focus-ring: #138fc9;
+	--loading-bar-gradient: linear-gradient(90deg, #178cc8, #8965e8);
 }
 
 // TO BE MOVED TO OMORPHIA
@@ -94,8 +99,8 @@ html {
 	--color-table-border: #dfe2e5;
 	--color-table-alternate-row: #f0f1f2;
 
-	--landing-maze-bg: url('https://cdn.modrinth.com/landing-new/landing-light.webp');
-	--landing-maze-gradient-bg: url('https://cdn.modrinth.com/landing-new/landing-lower-light.webp');
+	--landing-maze-bg: radial-gradient(ellipse at 18% 0%, rgba(57, 184, 255, 0.13), transparent 34rem), radial-gradient(ellipse at 86% 20%, rgba(155, 114, 255, 0.1), transparent 35rem), linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
+	--landing-maze-gradient-bg: radial-gradient(ellipse at 70% 20%, rgba(57, 184, 255, 0.08), transparent 35rem);
 	--landing-maze-outer-bg: linear-gradient(180deg, #f0f0f0 0%, #ffffff 100%);
 
 	--landing-color-heading: #000;
@@ -154,6 +159,32 @@ html {
 	--banner-info-bg: #dbeafe;
 	--banner-info-text: #1e3a8a;
 	--banner-info-border: #3b82f6;
+	--color-brand: #178cc8;
+	--color-brand-highlight: rgba(23, 140, 200, 0.18);
+	--color-brand-shadow: rgba(23, 140, 200, 0.42);
+	--color-button-bg-selected: rgba(23, 140, 200, 0.16);
+	--color-button-text-selected: #116f9e;
+	--loading-bar-gradient: linear-gradient(90deg, #178cc8, #8965e8);
+	--landing-maze-bg: radial-gradient(ellipse at 18% 0%, rgba(57, 184, 255, 0.13), transparent 34rem), radial-gradient(ellipse at 86% 20%, rgba(155, 114, 255, 0.1), transparent 35rem), linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
+	--landing-maze-gradient-bg: radial-gradient(ellipse at 70% 20%, rgba(57, 184, 255, 0.08), transparent 35rem);
+	--landing-maze-outer-bg: linear-gradient(180deg, #eef4fb 0%, #f8fbff 100%);
+	--landing-color-heading: #142033;
+	--landing-color-subheading: #4a5b73;
+	--landing-transition-gradient-start: rgba(248, 251, 255, 0);
+	--landing-transition-gradient-end: #f8fbff;
+	--landing-hover-card-gradient: linear-gradient(135deg, rgba(57, 184, 255, 0.1), rgba(155, 114, 255, 0.08));
+	--landing-border-gradient: linear-gradient(120deg, rgba(57, 184, 255, 0.45), rgba(155, 114, 255, 0.25));
+	--landing-border-color: rgba(56, 125, 180, 0.22);
+	--landing-creator-gradient: linear-gradient(180deg, #f4f8fd, #edf3fa);
+	--landing-blob-gradient: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(225, 237, 250, 0.72));
+	--landing-blob-shadow: 0 20px 60px rgba(35, 78, 124, 0.12);
+	--landing-card-bg: rgba(255, 255, 255, 0.86);
+	--landing-card-shadow: 0 12px 32px rgba(35, 78, 124, 0.1);
+	--landing-blue-label: #167cab;
+	--landing-blue-label-bg: rgba(57, 184, 255, 0.12);
+	--landing-green-label: #5e4dc9;
+	--landing-green-label-bg: rgba(155, 114, 255, 0.12);
+	--landing-raw-bg: #f8fbff;
 }
 
 .dark,
@@ -205,10 +236,8 @@ html {
 	--color-table-border: #4f5864;
 	--color-table-alternate-row: #202228;
 
-	--landing-maze-bg: url('https://cdn.modrinth.com/landing-new/landing.webp');
-	--landing-maze-gradient-bg:
-		linear-gradient(0deg, #31375f 0%, rgba(8, 14, 55, 0) 100%),
-		url('https://cdn.modrinth.com/landing-new/landing-lower.webp');
+	--landing-maze-bg: radial-gradient(ellipse at 18% 0%, rgba(57, 184, 255, 0.18), transparent 34rem), radial-gradient(ellipse at 86% 20%, rgba(155, 114, 255, 0.15), transparent 35rem), linear-gradient(180deg, #080b14 0%, #0a1020 100%);
+	--landing-maze-gradient-bg: radial-gradient(ellipse at 70% 20%, rgba(57, 184, 255, 0.08), transparent 35rem);
 	--landing-maze-outer-bg: linear-gradient(180deg, #06060d 0%, #000000 100%);
 
 	--landing-color-heading: #fff;
@@ -270,6 +299,36 @@ html {
 	--banner-info-bg: #28374b;
 	--banner-info-text: #dbeafe;
 	--banner-info-border: var(--color-blue);
+	--color-brand: #39b8ff;
+	--color-brand-highlight: rgba(57, 184, 255, 0.2);
+	--color-brand-shadow: rgba(57, 184, 255, 0.58);
+	--color-button-bg-selected: rgba(57, 184, 255, 0.18);
+	--color-button-text-selected: #bfeaff;
+	--color-focus-ring: #42e7d5;
+	--loading-bar-gradient: linear-gradient(90deg, #39b8ff, #9b72ff);
+	--brand-gradient-bg: linear-gradient(130deg, rgba(57, 184, 255, 0.12), rgba(155, 114, 255, 0.12));
+	--brand-gradient-strong-bg: linear-gradient(110deg, rgba(57, 184, 255, 0.16), rgba(155, 114, 255, 0.13));
+	--brand-gradient-border: rgba(83, 183, 255, 0.2);
+	--landing-maze-bg: radial-gradient(ellipse at 18% 0%, rgba(57, 184, 255, 0.18), transparent 34rem), radial-gradient(ellipse at 86% 20%, rgba(155, 114, 255, 0.15), transparent 35rem), linear-gradient(180deg, #080b14 0%, #0a1020 100%);
+	--landing-maze-gradient-bg: radial-gradient(ellipse at 70% 20%, rgba(57, 184, 255, 0.08), transparent 35rem);
+	--landing-maze-outer-bg: linear-gradient(180deg, #080b14 0%, #0a1020 100%);
+	--landing-color-heading: #f4f7ff;
+	--landing-color-subheading: #a9b5ca;
+	--landing-transition-gradient-start: rgba(8, 11, 20, 0);
+	--landing-transition-gradient-end: #080b14;
+	--landing-hover-card-gradient: linear-gradient(135deg, rgba(57, 184, 255, 0.12), rgba(155, 114, 255, 0.12));
+	--landing-border-gradient: linear-gradient(120deg, rgba(57, 184, 255, 0.62), rgba(155, 114, 255, 0.46));
+	--landing-border-color: rgba(83, 183, 255, 0.25);
+	--landing-creator-gradient: linear-gradient(180deg, #0b1020 0%, #090e19 100%);
+	--landing-blob-gradient: linear-gradient(145deg, rgba(22, 32, 54, 0.94), rgba(13, 20, 36, 0.84));
+	--landing-blob-shadow: 0 20px 60px rgba(0, 0, 0, 0.38), 0 0 36px rgba(57, 184, 255, 0.08);
+	--landing-card-bg: rgba(16, 24, 42, 0.88);
+	--landing-card-shadow: 0 16px 42px rgba(0, 0, 0, 0.28);
+	--landing-blue-label: #55c5ff;
+	--landing-blue-label-bg: rgba(57, 184, 255, 0.13);
+	--landing-green-label: #b69cff;
+	--landing-green-label-bg: rgba(155, 114, 255, 0.13);
+	--landing-raw-bg: #080b14;
 }
 
 .oled-mode {

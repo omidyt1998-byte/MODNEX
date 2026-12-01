@@ -1,0 +1,698 @@
+{
+  "button.accept": {
+    "message": "پذیرفتن"
+  },
+  "button.cancel": {
+    "message": "لغو"
+  },
+  "button.close": {
+    "message": "بستن"
+  },
+  "button.confirm": {
+    "message": "تأیید"
+  },
+  "button.continue": {
+    "message": "ادامه"
+  },
+  "button.create-a-project": {
+    "message": "ساخت پروژه"
+  },
+  "button.download": {
+    "message": "دانلود"
+  },
+  "button.download-files": {
+    "message": "دانلود فایل‌ها"
+  },
+  "button.edit": {
+    "message": "ویرایش"
+  },
+  "button.follow": {
+    "message": "دنبال‌کردن"
+  },
+  "button.more-options": {
+    "message": "گزینه‌های بیشتر"
+  },
+  "button.next": {
+    "message": "بعدی"
+  },
+  "button.open-in-modrinth": {
+    "message": "بازکردن در MODNEX"
+  },
+  "button.play": {
+    "message": "بازی"
+  },
+  "button.refresh": {
+    "message": "تازه‌سازی"
+  },
+  "button.remove": {
+    "message": "حذف"
+  },
+  "button.report": {
+    "message": "گزارش"
+  },
+  "button.retry": {
+    "message": "تلاش دوباره"
+  },
+  "button.save": {
+    "message": "ذخیره"
+  },
+  "input.view.gallery": {
+    "message": "نمای گالری"
+  },
+  "input.view.grid": {
+    "message": "نمای شبکه‌ای"
+  },
+  "input.view.list": {
+    "message": "نمای فهرست"
+  },
+  "label.dashboard": {
+    "message": "داشبورد"
+  },
+  "label.description": {
+    "message": "توضیحات"
+  },
+  "label.details": {
+    "message": "جزئیات"
+  },
+  "label.discover-content": {
+    "message": "کاوش محتوا"
+  },
+  "label.email": {
+    "message": "ایمیل"
+  },
+  "label.email-username": {
+    "message": "ایمیل یا نام کاربری"
+  },
+  "label.filters": {
+    "message": "فیلترها"
+  },
+  "label.loading": {
+    "message": "در حال بارگذاری..."
+  },
+  "label.notifications": {
+    "message": "اعلان‌ها"
+  },
+  "label.password": {
+    "message": "گذرواژه"
+  },
+  "label.search": {
+    "message": "جست‌وجو"
+  },
+  "locale.fa-IR": {
+    "message": "فارسی"
+  },
+  "project-type.all": {
+    "message": "همه"
+  },
+  "button.analytics": {
+    "message": "آمار"
+  },
+  "badge.alpha": {
+    "message": "آلفا"
+  },
+  "badge.beta-release": {
+    "message": "نسخه بتا"
+  },
+  "badge.beta": {
+    "message": "بتا"
+  },
+  "badge.release": {
+    "message": "نسخه پایدار"
+  },
+  "button.add-another": {
+    "message": "افزودن مورد دیگر"
+  },
+  "button.add-server-to-instance": {
+    "message": "افزودن سرور به نمونه"
+  },
+  "button.back": {
+    "message": "بازگشت"
+  },
+  "button.clear": {
+    "message": "پاک‌کردن"
+  },
+  "label.changes-saved": {
+    "message": "تغییرات ذخیره شد"
+  },
+  "label.collections": {
+    "message": "مجموعه‌ها"
+  },
+  "label.confirm-password": {
+    "message": "تأیید گذرواژه"
+  },
+  "button.copy-id": {
+    "message": "کپی شناسه"
+  },
+  "button.copy-permalink": {
+    "message": "کپی پیوند ثابت"
+  },
+  "label.created-ago": {
+    "message": "ایجادشده {ago}"
+  },
+  "button.decline": {
+    "message": "ردکردن"
+  },
+  "label.delete": {
+    "message": "حذف"
+  },
+  "label.delete-immediately": {
+    "message": "حذف فوری"
+  },
+  "label.downloading": {
+    "message": "در حال دانلود"
+  },
+  "notification.error.title": {
+    "message": "خطایی رخ داد"
+  },
+  "label.explanation": {
+    "message": "توضیحات تکمیلی"
+  },
+  "label.filter-by": {
+    "message": "فیلتر بر اساس"
+  },
+  "label.followed-projects": {
+    "message": "پروژه‌های دنبال‌شده"
+  },
+  "button.i-understand": {
+    "message": "متوجه شدم"
+  },
+  "label.moderation": {
+    "message": "نظارت محتوا"
+  },
+  "badge.new": {
+    "message": "جدید"
+  },
+  "label.no": {
+    "message": "خیر"
+  },
+  "action.no-permission": {
+    "message": "شما اجازه انجام این کار را ندارید."
+  },
+  "button.open-folder": {
+    "message": "بازکردن پوشه"
+  },
+  "button.open-in-browser": {
+    "message": "بازکردن در مرورگر"
+  },
+  "label.or": {
+    "message": "یا"
+  },
+  "label.played": {
+    "message": "بازی‌شده {ago}"
+  },
+  "collections.label.private": {
+    "message": "خصوصی"
+  },
+  "label.public": {
+    "message": "عمومی"
+  },
+  "label.rejected": {
+    "message": "ردشده"
+  },
+  "button.remove-image": {
+    "message": "حذف تصویر"
+  },
+  "button.reset": {
+    "message": "بازنشانی"
+  },
+  "button.save-changes": {
+    "message": "ذخیرهٔ تغییرات"
+  },
+  "label.saved": {
+    "message": "ذخیره‌شده"
+  },
+  "button.saving": {
+    "message": "در حال ذخیره..."
+  },
+  "label.scopes": {
+    "message": "محدوده دسترسی"
+  },
+  "label.permissions": {
+    "message": "مجوزها"
+  },
+  "input.search.placeholder": {
+    "message": "جست‌وجو..."
+  },
+  "label.server": {
+    "message": "سرور"
+  },
+  "label.servers": {
+    "message": "سرورها"
+  },
+  "label.settings": {
+    "message": "تنظیمات"
+  },
+  "button.sign-in": {
+    "message": "ورود"
+  },
+  "button.sign-out": {
+    "message": "خروج"
+  },
+  "button.sign-up": {
+    "message": "ساخت حساب"
+  },
+  "label.singleplayer": {
+    "message": "تک‌نفره"
+  },
+  "label.sort-by": {
+    "message": "مرتب‌سازی بر اساس: "
+  },
+  "button.stop": {
+    "message": "توقف"
+  },
+  "label.success": {
+    "message": "موفقیت"
+  },
+  "label.title": {
+    "message": "عنوان"
+  },
+  "button.unfollow": {
+    "message": "لغو دنبال‌کردن"
+  },
+  "label.unlisted": {
+    "message": "فهرست‌نشده"
+  },
+  "button.upload-image": {
+    "message": "بارگذاری تصویر"
+  },
+  "label.username": {
+    "message": "نام کاربری"
+  },
+  "label.visibility": {
+    "message": "نمایانی"
+  },
+  "label.visit-your-profile": {
+    "message": "مشاهدهٔ نمایه"
+  },
+  "label.yes": {
+    "message": "بله"
+  },
+  "label.platform": {
+    "message": "پلتفرم"
+  },
+  "label.game-version": {
+    "message": "نسخهٔ بازی"
+  },
+  "input.select-version.placeholder": {
+    "message": "انتخاب نسخه"
+  },
+  "input.search-version.placeholder": {
+    "message": "جست‌وجوی نسخه..."
+  },
+  "label.unknown": {
+    "message": "نامشخص"
+  },
+  "label.modpack": {
+    "message": "مودپک"
+  },
+  "button.repair": {
+    "message": "تعمیر"
+  },
+  "button.repairing": {
+    "message": "در حال تعمیر..."
+  },
+  "button.show-all-versions": {
+    "message": "نمایش همه نسخه‌ها"
+  },
+  "button.hide-snapshots": {
+    "message": "پنهان‌کردن نسخه‌های آزمایشی"
+  },
+  "label.installation-info": {
+    "message": "اطلاعات نصب"
+  },
+  "button.install": {
+    "message": "نصب"
+  },
+  "label.installed": {
+    "message": "نصب‌شده"
+  },
+  "label.validating": {
+    "message": "در حال اعتبارسنجی"
+  },
+  "label.selected": {
+    "message": "انتخاب‌شده"
+  },
+  "label.installing-content": {
+    "message": "در حال نصب محتوا"
+  },
+  "label.hide-installed-content": {
+    "message": "پنهان‌کردن محتوای نصب‌شده"
+  },
+  "label.hide-selected-content": {
+    "message": "پنهان‌کردن محتوای انتخاب‌شده"
+  },
+  "label.server-only": {
+    "message": "فقط سمت سرور"
+  },
+  "label.installed-modpack": {
+    "message": "مودپک نصب‌شده"
+  },
+  "button.change-version": {
+    "message": "تغییر نسخه"
+  },
+  "button.unlink-modpack": {
+    "message": "لغو اتصال مودپک"
+  },
+  "button.reinstall-modpack": {
+    "message": "نصب دوباره مودپک"
+  },
+  "button.reset-server": {
+    "message": "بازنشانی سرور"
+  },
+  "label.select-all": {
+    "message": "انتخاب همه"
+  },
+  "label.selection-actions": {
+    "message": "عملیات انتخاب‌شده‌ها"
+  },
+  "label.update-available": {
+    "message": "به‌روزرسانی موجود است"
+  },
+  "label.installing": {
+    "message": "در حال نصب..."
+  },
+  "label.changelog": {
+    "message": "تغییرات نسخه"
+  },
+  "button.update": {
+    "message": "به‌روزرسانی"
+  },
+  "label.content": {
+    "message": "محتوا"
+  },
+  "label.version": {
+    "message": "نسخه"
+  },
+  "label.view": {
+    "message": "نمایش"
+  },
+  "label.project": {
+    "message": "پروژه"
+  },
+  "label.actions": {
+    "message": "عملیات"
+  },
+  "label.no-items": {
+    "message": "موردی وجود ندارد"
+  },
+  "label.plan-unknown": {
+    "message": "نامشخص"
+  },
+  "label.plan-small": {
+    "message": "کوچک"
+  },
+  "label.plan-medium": {
+    "message": "متوسط"
+  },
+  "label.plan-large": {
+    "message": "بزرگ"
+  },
+  "label.plan-custom": {
+    "message": "سفارشی"
+  },
+  "button.copy-link": {
+    "message": "کپی پیوند"
+  },
+  "button.switch-to-version": {
+    "message": "تغییر به این نسخه"
+  },
+  "button.switch-version": {
+    "message": "تعویض نسخه"
+  },
+  "label.updating": {
+    "message": "در حال به‌روزرسانی..."
+  },
+  "label.delete-failed": {
+    "message": "حذف ناموفق بود"
+  },
+  "label.upload-failed": {
+    "message": "بارگذاری ناموفق بود"
+  },
+  "label.rename-failed": {
+    "message": "تغییر نام ناموفق بود"
+  },
+  "label.move-failed": {
+    "message": "انتقال ناموفق بود"
+  },
+  "label.create-failed": {
+    "message": "ایجاد ناموفق بود"
+  },
+  "label.extract-failed": {
+    "message": "استخراج ناموفق بود"
+  },
+  "button.show-file": {
+    "message": "نمایش فایل"
+  },
+  "button.enable": {
+    "message": "فعال‌کردن"
+  },
+  "button.disable": {
+    "message": "غیرفعال‌کردن"
+  },
+  "button.rename": {
+    "message": "تغییر نام"
+  },
+  "button.move": {
+    "message": "انتقال"
+  },
+  "button.extract": {
+    "message": "استخراج"
+  },
+  "label.done": {
+    "message": "انجام شد"
+  },
+  "button.copy-filename": {
+    "message": "کپی نام فایل"
+  },
+  "button.copy-full-path": {
+    "message": "کپی مسیر کامل"
+  },
+  "label.copied-filename": {
+    "message": "نام فایل کپی شد"
+  },
+  "label.copied-path": {
+    "message": "مسیر کپی شد"
+  },
+  "button.open-in-folder": {
+    "message": "بازکردن در پوشه"
+  },
+  "label.download-failed": {
+    "message": "دانلود ناموفق بود"
+  },
+  "project.about.details.created": {
+    "message": "ایجادشده در {date}"
+  },
+  "project.about.details.submitted": {
+    "message": "ارسال‌شده در {date}"
+  },
+  "project.about.details.published": {
+    "message": "منتشرشده در {date}"
+  },
+  "project.about.details.updated": {
+    "message": "به‌روزرسانی‌شده در {date}"
+  },
+  "project.download-count-tooltip": {
+    "message": "{count, number} دانلود"
+  },
+  "project.follower-count-tooltip": {
+    "message": "{count, number} دنبال‌کننده"
+  },
+  "project.online-player-count": {
+    "message": "{count, number} آنلاین"
+  },
+  "project.online-player-count.tooltip": {
+    "message": "{count} بازیکن آنلاین"
+  },
+  "project.recent-plays": {
+    "message": "{count} بار بازی اخیر"
+  },
+  "form.label.first-name": {
+    "message": "نام"
+  },
+  "form.label.last-name": {
+    "message": "نام خانوادگی"
+  },
+  "form.label.date-of-birth": {
+    "message": "تاریخ تولد"
+  },
+  "form.label.business-name": {
+    "message": "نام کسب‌وکار"
+  },
+  "form.label.address-line": {
+    "message": "نشانی"
+  },
+  "form.label.address-line-2": {
+    "message": "نشانی (اختیاری)"
+  },
+  "form.label.city": {
+    "message": "شهر"
+  },
+  "form.label.state-province": {
+    "message": "استان"
+  },
+  "form.label.postal-code": {
+    "message": "کد پستی"
+  },
+  "form.label.country": {
+    "message": "کشور"
+  },
+  "form.label.bank-name": {
+    "message": "نام بانک"
+  },
+  "form.label.amount": {
+    "message": "مبلغ"
+  },
+  "form.placeholder.email": {
+    "message": "نشانی ایمیل را وارد کنید"
+  },
+  "form.placeholder.first-name": {
+    "message": "نام را وارد کنید"
+  },
+  "form.placeholder.last-name": {
+    "message": "نام خانوادگی را وارد کنید"
+  },
+  "form.placeholder.business-name": {
+    "message": "نام کسب‌وکار را وارد کنید"
+  },
+  "form.placeholder.address": {
+    "message": "نشانی را وارد کنید"
+  },
+  "form.placeholder.address-2": {
+    "message": "واحد، ساختمان و ..."
+  },
+  "form.placeholder.city": {
+    "message": "شهر را وارد کنید"
+  },
+  "form.placeholder.state": {
+    "message": "استان را وارد کنید"
+  },
+  "form.placeholder.postal-code": {
+    "message": "کد پستی را وارد کنید"
+  },
+  "form.placeholder.country": {
+    "message": "کشور را انتخاب کنید"
+  },
+  "project-type.datapack.category": {
+    "message": "دیتاپک‌ها"
+  },
+  "project-type.mod.category": {
+    "message": "مودها"
+  },
+  "project-type.modpack.category": {
+    "message": "مودپک‌ها"
+  },
+  "project-type.plugin.category": {
+    "message": "پلاگین‌ها"
+  },
+  "project-type.resourcepack.category": {
+    "message": "بسته‌های منبع"
+  },
+  "project-type.shader.category": {
+    "message": "شیدرها"
+  },
+  "project-type.server.category": {
+    "message": "سرورها"
+  },
+  "project-type.project.category": {
+    "message": "پروژه‌ها"
+  },
+  "project-type.datapack.capital": {
+    "message": "{count, plural, one {دیتاپک} other {دیتاپک‌ها}}"
+  },
+  "project-type.mod.capital": {
+    "message": "{count, plural, one {مود} other {مودها}}"
+  },
+  "project-type.modpack.capital": {
+    "message": "{count, plural, one {مودپک} other {مودپک‌ها}}"
+  },
+  "project-type.plugin.capital": {
+    "message": "{count, plural, one {پلاگین} other {پلاگین‌ها}}"
+  },
+  "project-type.resourcepack.capital": {
+    "message": "{count, plural, one {بستهٔ منبع} other {بسته‌های منبع}}"
+  },
+  "project-type.shader.capital": {
+    "message": "{count, plural, one {شیدر} other {شیدرها}}"
+  },
+  "project-type.server.capital": {
+    "message": "{count, plural, one {سرور} other {سرورها}}"
+  },
+  "project-type.project.capital": {
+    "message": "{count, plural, one {پروژه} other {پروژه‌ها}}"
+  },
+  "project-type.datapack.lowercase": {
+    "message": "{count, plural, one {دیتاپک} other {دیتاپک‌ها}}"
+  },
+  "project-type.mod.lowercase": {
+    "message": "{count, plural, one {مود} other {مودها}}"
+  },
+  "project-type.modpack.lowercase": {
+    "message": "{count, plural, one {مودپک} other {مودپک‌ها}}"
+  },
+  "project-type.plugin.lowercase": {
+    "message": "{count, plural, one {پلاگین} other {پلاگین‌ها}}"
+  },
+  "project-type.resourcepack.lowercase": {
+    "message": "{count, plural, one {ریسورس‌پک} other {ریسورس‌پک‌ها}}"
+  },
+  "project-type.shader.lowercase": {
+    "message": "{count, plural, one {شیدر} other {شیدرها}}"
+  },
+  "project-type.server.lowercase": {
+    "message": "{count, plural, one {سرور} other {سرورها}}"
+  },
+  "project-type.project.lowercase": {
+    "message": "{count, plural, one {پروژه} other {پروژه‌ها}}"
+  },
+  "settings.account.title": {
+    "message": "حساب و امنیت"
+  },
+  "settings.appearance.title": {
+    "message": "نمایش و ظاهر"
+  },
+  "settings.applications.title": {
+    "message": "برنامه‌های شما"
+  },
+  "settings.authorized-apps.title": {
+    "message": "برنامه‌های مجاز"
+  },
+  "settings.billing.title": {
+    "message": "صورتحساب و اشتراک‌ها"
+  },
+  "settings.feature-flags.title": {
+    "message": "قابلیت‌های آزمایشی"
+  },
+  "settings.language.title": {
+    "message": "زبان"
+  },
+  "settings.pats.title": {
+    "message": "توکن‌های دسترسی شخصی"
+  },
+  "settings.profile.navigation-title": {
+    "message": "نمایه"
+  },
+  "settings.sessions.title": {
+    "message": "نشست‌ها"
+  },
+  "settings.social.title": {
+    "message": "شبکه‌های اجتماعی"
+  },
+  "settings.language.platform.site": {
+    "message": "وب‌سایت"
+  },
+  "settings.language.platform.app": {
+    "message": "برنامه"
+  },
+  "settings.language.description": {
+    "message": "زبان دلخواهت را برای {platform} انتخاب کن."
+  },
+  "settings.language.warning": {
+    "message": "ممکن است بخش‌هایی که ترجمه نشده‌اند به زبان انگلیسی نمایش داده شوند."
+  },
+  "settings.language.languages.search.no-results": {
+    "message": "زبانی با این عبارت پیدا نشد."
+  },
+  "settings.language.languages.search-field.placeholder": {
+    "message": "جست‌وجوی زبان..."
+  }
+}
