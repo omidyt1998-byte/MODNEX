@@ -172,10 +172,10 @@
 						<Button
 							class="relative w-full !justify-center overflow-visible"
 							disabled
-							aria-label="ورود با گوگل؛ به‌زودی"
+							:aria-label="formatMessage(messages.googleComingSoon)"
 						>
 							<GoogleColorIcon />
-							<span>ورود با گوگل (به‌زودی)</span>
+							<span>{{ formatMessage(messages.googleComingSoon) }}</span>
 						</Button>
 						<Button
 							class="relative !w-full !justify-center overflow-visible sm:col-span-2"
@@ -428,7 +428,7 @@ const messages = defineMessages({
 	authProviderNotice: {
 		id: 'auth.sign-in.provider-notice',
 		defaultMessage:
-			'Sign-in to MODNEX uses the official Modrinth account service. Continue with your existing Modrinth account; MODNEX does not create a separate password for it.',
+			'Sign in with your independent MODNEX account. Any optional Modrinth connection is managed separately.',
 	},
 	launcherReauthTitle: {
 		id: 'auth.sign-in.launcher.reauthenticate.title',
@@ -474,6 +474,10 @@ const messages = defineMessages({
 	continueWithPasskey: {
 		id: 'auth.sign-in.continue-with-passkey',
 		defaultMessage: 'Continue with passkey',
+	},
+	googleComingSoon: {
+		id: 'auth.google-coming-soon',
+		defaultMessage: 'Google · coming soon',
 	},
 })
 </script>
