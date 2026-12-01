@@ -13,14 +13,10 @@
 				{{ formatMessage(messages.authProviderNotice) }}
 			</p>
 			<section class="flex flex-col gap-2.5">
-				<ButtonLink
-					:disabled="!oauthCodeChallenge"
-					:href="providerAuthUrl('google')"
-					@click="onOAuthProviderClick('google', $event)"
-				>
+				<Button disabled aria-label="ثبت‌نام با گوگل؛ به‌زودی">
 					<GoogleColorIcon />
-					<span>{{ formatMessage(messages.continueWithProvider, { provider: 'Google' }) }}</span>
-				</ButtonLink>
+					<span>ثبت‌نام با گوگل (به‌زودی)</span>
+				</Button>
 				<ButtonLink
 					:disabled="!oauthCodeChallenge"
 					:href="providerAuthUrl('microsoft')"
