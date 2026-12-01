@@ -5,32 +5,8 @@
   "modnex.brand.tagline": {
     "message": "دنیای مودهای ماینکرفت، یک‌جا"
   },
-  "modnex.nav.discover": {
-    "message": "کشف پروژه‌ها"
-  },
-  "modnex.nav.mods": {
-    "message": "مودها"
-  },
-  "modnex.nav.modpacks": {
-    "message": "مودپک‌ها"
-  },
-  "modnex.nav.resourcepacks": {
-    "message": "ریسورس‌پک‌ها"
-  },
-  "modnex.nav.shaders": {
-    "message": "شیدرها"
-  },
-  "modnex.nav.plugins": {
-    "message": "پلاگین‌ها"
-  },
-  "modnex.nav.creators": {
-    "message": "سازندگان"
-  },
-  "modnex.search.placeholder": {
-    "message": "جست‌وجوی مود، مودپک، شیدر و بیشتر..."
-  },
-  "modnex.search.submit": {
-    "message": "جست‌وجو"
+  "modnex.filter.category": {
+    "message": "دسته‌بندی"
   },
   "modnex.filter.gameVersion": {
     "message": "نسخه ماینکرفت"
@@ -38,19 +14,103 @@
   "modnex.filter.loader": {
     "message": "لودر"
   },
-  "modnex.filter.category": {
-    "message": "دسته‌بندی"
+  "modnex.footer.api": {
+    "message": "مستندات API مودرینث"
   },
-  "modnex.sort.relevance": {
-    "message": "مرتبط‌ترین"
+  "modnex.footer.changelog": {
+    "message": "تغییرات نسخه‌ها"
+  },
+  "modnex.footer.creators": {
+    "message": "سازندگان"
+  },
+  "modnex.footer.disclaimer": {
+    "message": "MODNEX یک فورک مستقل جامعه است و وابستگی رسمی به موجانگ، مایکروسافت یا شرکت Rinth ندارد."
+  },
+  "modnex.footer.discover": {
+    "message": "کشف محتوا"
+  },
+  "modnex.footer.hosting": {
+    "message": "میزبانی سرور"
+  },
+  "modnex.footer.launcher": {
+    "message": "اپلیکیشن MODNEX"
+  },
+  "modnex.footer.news": {
+    "message": "اخبار"
+  },
+  "modnex.footer.organizations": {
+    "message": "سازمان‌ها"
+  },
+  "modnex.footer.powered-by": {
+    "message": "اطلاعات پروژه‌ها با API مودرینث دریافت می‌شود."
+  },
+  "modnex.footer.projects": {
+    "message": "پروژه‌های شما"
+  },
+  "modnex.footer.resources": {
+    "message": "منابع"
+  },
+  "modnex.footer.sign-up": {
+    "message": "ساخت حساب کاربری"
+  },
+  "modnex.footer.source": {
+    "message": "کد منبع"
+  },
+  "modnex.footer.tagline": {
+    "message": "خانه‌ای برای مودها، مودپک‌ها، شیدرها و ساخته‌های جامعه ماینکرفت."
+  },
+  "modnex.footer.tools": {
+    "message": "ابزارها"
+  },
+  "modnex.home.kicker": {
+    "message": "جهان مودهای ماینکرفت، از نو طراحی‌شده"
+  },
+  "modnex.home.quick-links.label": {
+    "message": "دسته‌بندی محتوا"
+  },
+  "modnex.home.search.action": {
+    "message": "جست‌وجو"
+  },
+  "modnex.home.search.placeholder": {
+    "message": "جست‌وجوی مود، مودپک، شیدر و ..."
+  },
+  "modnex.nav.creators": {
+    "message": "سازندگان"
+  },
+  "modnex.nav.discover": {
+    "message": "کشف پروژه‌ها"
+  },
+  "modnex.nav.modpacks": {
+    "message": "مودپک‌ها"
+  },
+  "modnex.nav.mods": {
+    "message": "مودها"
+  },
+  "modnex.nav.plugins": {
+    "message": "پلاگین‌ها"
+  },
+  "modnex.nav.resourcepacks": {
+    "message": "ریسورس‌پک‌ها"
+  },
+  "modnex.nav.shaders": {
+    "message": "شیدرها"
+  },
+  "modnex.search.placeholder": {
+    "message": "جست‌وجوی مود، مودپک، شیدر و بیشتر..."
+  },
+  "modnex.search.submit": {
+    "message": "جست‌وجو"
   },
   "modnex.sort.downloads": {
     "message": "بیشترین دانلود"
   },
-  "modnex.sort.updated": {
-    "message": "آخرین به‌روزرسانی"
-  },
   "modnex.sort.newest": {
     "message": "جدیدترین"
+  },
+  "modnex.sort.relevance": {
+    "message": "مرتبط‌ترین"
+  },
+  "modnex.sort.updated": {
+    "message": "آخرین به‌روزرسانی"
   }
 }
