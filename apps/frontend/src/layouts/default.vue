@@ -769,7 +769,6 @@
 </template>
 <script setup>
 import {
-	ArrowBigUpDashIcon,
 	ArrowLeftRightIcon,
 	BellIcon,
 	BookOpenIcon,
@@ -1077,10 +1076,6 @@ const messages = defineMessages({
 		id: 'layout.nav.saved-projects',
 		defaultMessage: 'Saved projects',
 	},
-	upgradeToModrinthPlus: {
-		id: 'layout.nav.upgrade-to-modrinth-plus',
-		defaultMessage: 'Upgrade to MODNEX+',
-	},
 	projects: {
 		id: 'layout.nav.projects',
 		defaultMessage: 'Projects',
@@ -1273,15 +1268,6 @@ const userMenuOptions = computed(() => {
 			icon: UserIcon,
 			type: 'link',
 			to: `/user/${user.username}`,
-		},
-		{
-			id: 'plus',
-			label: formatMessage(messages.upgradeToModrinthPlus),
-			icon: ArrowBigUpDashIcon,
-			type: 'link',
-			to: '/plus',
-			tone: 'purple',
-			shown: !flags.value.hidePlusPromoInUserMenu && !hasActiveMidas(user),
 		},
 		{
 			id: 'flags',
