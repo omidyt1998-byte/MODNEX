@@ -226,7 +226,7 @@ html.light .mnx-footer {
 
 .mnx-footer__columns {
 	display: grid;
-	grid-template-columns: minmax(14rem, 1.5fr) repeat(4, minmax(9rem, 1fr));
+	grid-template-columns: minmax(14rem, 1.5fr) repeat(3, minmax(9rem, 1fr));
 	gap: 2rem;
 }
 
