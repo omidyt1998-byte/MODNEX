@@ -493,3 +493,93 @@ html.light .layout main [class*='browse-sidebar'] {
 		border-radius: 0 0 1.35rem 1.35rem;
 	}
 }
+
+
+/* MODNEX Liquid Glass: layered highlights stay transparent to pointer input. */
+.mnx-glass-panel {
+	position: relative;
+	isolation: isolate;
+	border-color: rgba(167, 205, 255, 0.19);
+	background:
+		linear-gradient(145deg, rgba(255, 255, 255, 0.055), transparent 38%),
+		rgba(17, 26, 44, 0.58);
+	box-shadow:
+		0 1.2rem 3.2rem rgba(0, 0, 0, 0.2),
+		inset 0 1px rgba(255, 255, 255, 0.14),
+		inset 0 -1px rgba(112, 173, 255, 0.08);
+	backdrop-filter: blur(26px) saturate(170%) contrast(104%);
+	-webkit-backdrop-filter: blur(26px) saturate(170%) contrast(104%);
+}
+
+.mnx-glass-panel::before {
+	position: absolute;
+	z-index: 0;
+	inset: 0;
+	content: '';
+	border: 1px solid rgba(255, 255, 255, 0.035);
+	border-radius: inherit;
+	background:
+		radial-gradient(ellipse at 12% 0%, rgba(255, 255, 255, 0.13), transparent 46%),
+		linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 34%, transparent 72%, rgba(104, 173, 255, 0.055));
+	pointer-events: none !important;
+}
+
+.mnx-glass-panel > * {
+	position: relative;
+	z-index: 1;
+}
+
+html.light-mode .mnx-glass-panel,
+html.light .mnx-glass-panel {
+	border-color: rgba(82, 137, 194, 0.2);
+	background:
+		linear-gradient(145deg, rgba(255, 255, 255, 0.62), transparent 42%),
+		rgba(245, 250, 255, 0.66);
+	box-shadow:
+		0 1rem 2.8rem rgba(39, 82, 127, 0.1),
+		inset 0 1px rgba(255, 255, 255, 0.85);
+}
+
+/* Never let collapsed navigation or its decorative overhang block page clicks. */
+.mobile-navigation .nav-menu:not(.expanded) {
+	pointer-events: none !important;
+	visibility: hidden;
+}
+
+.mobile-navigation .nav-menu.expanded {
+	pointer-events: auto !important;
+	visibility: visible;
+}
+
+.mobile-navigation .mobile-navbar,
+.mobile-navigation .mobile-navbar::after {
+	pointer-events: auto;
+}
+
+.mobile-navigation .mobile-navbar::after {
+	pointer-events: none !important;
+}
+
+/* These are not MODNEX products; keep their pages reachable by URL, not promoted in navigation. */
+.layout a[href='/app'],
+.layout a[href='/hosting'],
+.layout a[href^='/app?'],
+.layout a[href^='/hosting?'],
+.layout a[href*='modrinth.com/app'],
+.layout a[href*='modrinth.com/servers'],
+.layout .app-btn {
+	display: none !important;
+}
+
+/* Hide legacy ad slots if an upstream page still renders an empty placement. */
+.layout [data-ad-slot],
+.layout .ad-placeholder,
+.layout .ad-container {
+	display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mnx-glass-panel {
+		scroll-behavior: auto;
+	}
+}
