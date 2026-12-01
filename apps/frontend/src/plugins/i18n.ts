@@ -149,7 +149,12 @@ export default defineNuxtPlugin({
 	async setup(nuxtApp) {
 		const locale = useState<string>('i18n-locale', () => DEFAULT_LOCALE)
 
-		useHead({ htmlAttrs: { lang: () => locale.value } })
+		useHead({
+			htmlAttrs: {
+				lang: () => locale.value,
+				dir: () => LOCALES.find((item) => item.code === locale.value)?.dir ?? 'ltr',
+			},
+		})
 
 		function t(key: string, values?: Record<string, unknown>): string {
 			const currentLocale = locale.value
