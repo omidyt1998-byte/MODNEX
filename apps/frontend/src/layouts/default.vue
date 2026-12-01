@@ -1130,7 +1130,7 @@ const messages = defineMessages({
 	},
 	upgradeToModrinthPlus: {
 		id: 'layout.nav.upgrade-to-modrinth-plus',
-		defaultMessage: 'Upgrade to Modrinth+',
+		defaultMessage: 'Upgrade to MODNEX+',
 	},
 	projects: {
 		id: 'layout.nav.projects',
