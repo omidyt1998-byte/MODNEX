@@ -6,6 +6,13 @@ import MODNEXLogo from '~/components/MODNEXLogo.vue'
 const { formatMessage } = useVIntl()
 
 const messages = defineMessages({
+	mods: { id: 'modnex.footer.mods', defaultMessage: 'Mods' },
+	modpacks: { id: 'modnex.footer.modpacks', defaultMessage: 'Modpacks' },
+	shaders: { id: 'modnex.footer.shaders', defaultMessage: 'Shaders' },
+	resourcepacks: { id: 'modnex.footer.resourcepacks', defaultMessage: 'Resource packs' },
+	datapacks: { id: 'modnex.footer.datapacks', defaultMessage: 'Datapacks' },
+	plugins: { id: 'modnex.footer.plugins', defaultMessage: 'Plugins' },
+	servers: { id: 'modnex.footer.servers', defaultMessage: 'Servers' },
 	tagline: {
 		id: 'modnex.footer.tagline',
 		defaultMessage: 'A home for Minecraft mods, modpacks, shaders and community-made creations.',
@@ -87,13 +94,13 @@ const year = new Date().getFullYear()
 			</div>
 			<div class="mnx-footer__column">
 				<h3>{{ formatMessage(messages.discover) }}</h3>
-				<NuxtLink to="/discover/mods">Mods</NuxtLink>
-				<NuxtLink to="/discover/modpacks">Modpacks</NuxtLink>
-				<NuxtLink to="/discover/shaders">Shaders</NuxtLink>
-				<NuxtLink to="/discover/resourcepacks">Resource packs</NuxtLink>
-				<NuxtLink to="/discover/datapacks">Datapacks</NuxtLink>
-				<NuxtLink to="/discover/plugins">Plugins</NuxtLink>
-				<NuxtLink to="/discover/servers">Servers</NuxtLink>
+				<NuxtLink to="/discover/mods">{{ formatMessage(messages.mods) }}</NuxtLink>
+				<NuxtLink to="/discover/modpacks">{{ formatMessage(messages.modpacks) }}</NuxtLink>
+				<NuxtLink to="/discover/shaders">{{ formatMessage(messages.shaders) }}</NuxtLink>
+				<NuxtLink to="/discover/resourcepacks">{{ formatMessage(messages.resourcepacks) }}</NuxtLink>
+				<NuxtLink to="/discover/datapacks">{{ formatMessage(messages.datapacks) }}</NuxtLink>
+				<NuxtLink to="/discover/plugins">{{ formatMessage(messages.plugins) }}</NuxtLink>
+				<NuxtLink to="/discover/servers">{{ formatMessage(messages.servers) }}</NuxtLink>
 			</div>
 			<div class="mnx-footer__column">
 				<h3>{{ formatMessage(messages.creators) }}</h3>
