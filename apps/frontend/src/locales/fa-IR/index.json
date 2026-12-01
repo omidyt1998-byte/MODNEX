@@ -1,0 +1,56 @@
+{
+  "modnex.brand.name": {
+    "message": "MODNEX"
+  },
+  "modnex.brand.tagline": {
+    "message": "دنیای مودهای ماینکرفت، یک‌جا"
+  },
+  "modnex.nav.discover": {
+    "message": "کشف پروژه‌ها"
+  },
+  "modnex.nav.mods": {
+    "message": "مودها"
+  },
+  "modnex.nav.modpacks": {
+    "message": "مودپک‌ها"
+  },
+  "modnex.nav.resourcepacks": {
+    "message": "ریسورس‌پک‌ها"
+  },
+  "modnex.nav.shaders": {
+    "message": "شیدرها"
+  },
+  "modnex.nav.plugins": {
+    "message": "پلاگین‌ها"
+  },
+  "modnex.nav.creators": {
+    "message": "سازندگان"
+  },
+  "modnex.search.placeholder": {
+    "message": "جست‌وجوی مود، مودپک، شیدر و بیشتر..."
+  },
+  "modnex.search.submit": {
+    "message": "جست‌وجو"
+  },
+  "modnex.filter.gameVersion": {
+    "message": "نسخه ماینکرفت"
+  },
+  "modnex.filter.loader": {
+    "message": "لودر"
+  },
+  "modnex.filter.category": {
+    "message": "دسته‌بندی"
+  },
+  "modnex.sort.relevance": {
+    "message": "مرتبط‌ترین"
+  },
+  "modnex.sort.downloads": {
+    "message": "بیشترین دانلود"
+  },
+  "modnex.sort.updated": {
+    "message": "آخرین به‌روزرسانی"
+  },
+  "modnex.sort.newest": {
+    "message": "جدیدترین"
+  }
+}
