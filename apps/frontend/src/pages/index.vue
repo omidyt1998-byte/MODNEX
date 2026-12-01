@@ -238,15 +238,7 @@
 				<div class="feature-blob">
 					<div class="blob-text">
 						<h3>{{ formatMessage(messages.playWithLauncherHeading) }}</h3>
-						<p>
-							<IntlFormatted :message-id="messages.playWithLauncherDescription">
-								<template #link="{ children }">
-									<nuxt-link class="underline hover:brightness-[--hover-brightness]" to="/app">
-										<component :is="() => children" />
-									</nuxt-link>
-								</template>
-							</IntlFormatted>
-						</p>
+						<p>{{ formatMessage(messages.playWithLauncherDescription) }}</p>
 					</div>
 					<div class="blob-demonstration gradient-border">
 						<div class="launcher-view">
@@ -287,13 +279,6 @@
 								>
 									<PrismLauncherLogo aria-hidden="true" />
 								</a>
-								<nuxt-link
-									to="/app"
-									class="graphic gradient-border text-brand"
-									:aria-label="formatMessage(messages.modrinthAppLabel)"
-								>
-									<MODNEXLogo aria-hidden="true" class="h-10 w-auto" />
-								</nuxt-link>
 								<a
 									rel="noopener"
 									href="https://atlauncher.com/"
@@ -505,7 +490,6 @@ import {
 import { ref } from 'vue'
 
 import MODNEXAnimatedLogo from '~/components/MODNEXAnimatedLogo.vue'
-import MODNEXLogo from '~/components/MODNEXLogo.vue'
 
 import ATLauncherLogo from '~/assets/images/external/atlauncher.svg?component'
 import PrismLauncherLogo from '~/assets/images/external/prism.svg?component'
@@ -659,7 +643,7 @@ const messages = defineMessages({
 	playWithLauncherDescription: {
 		id: 'landing.feature.launcher.description',
 		defaultMessage:
-			'MODNEX is powered by the open Modrinth API, allowing launchers to integrate project discovery and updates. You can use MODNEX through <link>our own app</link> and popular launchers like ATLauncher, MultiMC, and Prism Launcher.',
+			'MODNEX uses the official Modrinth API for project discovery. Install the projects you find here with compatible launchers such as ATLauncher and Prism Launcher.',
 	},
 	notificationsHeading: {
 		id: 'landing.notifications.heading',
@@ -685,10 +669,6 @@ const messages = defineMessages({
 	prismLauncherLabel: {
 		id: 'landing.launcher.prism-launcher-label',
 		defaultMessage: 'Prism Launcher',
-	},
-	modrinthAppLabel: {
-		id: 'landing.launcher.modrinth-app-label',
-		defaultMessage: 'Modrinth App',
 	},
 	atlauncherLabel: {
 		id: 'landing.launcher.atlauncher-label',
@@ -800,7 +780,7 @@ const creatorFeatureMessages = defineMessages({
 	text-align: center;
 	flex-direction: column;
 
-	.modrinth-icon {
+	.modnex-hero-mark {
 		width: 13rem;
 		height: 13rem;
 		margin-bottom: 2.5rem;
@@ -920,7 +900,7 @@ const creatorFeatureMessages = defineMessages({
 				// Removed due to lag on mobile :(
 
 				&:hover {
-					z-index: -2;
+					z-index: 1;
 					background: var(--landing-hover-card-gradient);
 				}
 
@@ -1269,7 +1249,7 @@ const creatorFeatureMessages = defineMessages({
 	padding: 1rem 1rem 2rem 1rem;
 	overflow: hidden;
 
-	.modrinth-icon {
+	.modnex-logo-mark {
 		z-index: 2;
 		width: auto;
 		height: 32rem;
