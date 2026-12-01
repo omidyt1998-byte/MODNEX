@@ -1,5 +1,107 @@
 {
+  "button.accept": {
+    "message": "پذیرفتن"
+  },
+  "button.cancel": {
+    "message": "لغو"
+  },
+  "button.close": {
+    "message": "بستن"
+  },
+  "button.confirm": {
+    "message": "تأیید"
+  },
+  "button.continue": {
+    "message": "ادامه"
+  },
+  "button.create-a-project": {
+    "message": "ساخت پروژه"
+  },
+  "button.download": {
+    "message": "دانلود"
+  },
+  "button.download-files": {
+    "message": "دانلود فایل‌ها"
+  },
+  "button.edit": {
+    "message": "ویرایش"
+  },
+  "button.follow": {
+    "message": "دنبال‌کردن"
+  },
+  "button.more-options": {
+    "message": "گزینه‌های بیشتر"
+  },
+  "button.next": {
+    "message": "بعدی"
+  },
+  "button.open-in-modrinth": {
+    "message": "بازکردن در مودرینث"
+  },
+  "button.play": {
+    "message": "بازی"
+  },
+  "button.refresh": {
+    "message": "تازه‌سازی"
+  },
+  "button.remove": {
+    "message": "حذف"
+  },
+  "button.report": {
+    "message": "گزارش"
+  },
+  "button.retry": {
+    "message": "تلاش دوباره"
+  },
+  "button.save": {
+    "message": "ذخیره"
+  },
+  "input.view.gallery": {
+    "message": "نمای گالری"
+  },
+  "input.view.grid": {
+    "message": "نمای شبکه‌ای"
+  },
+  "input.view.list": {
+    "message": "نمای فهرست"
+  },
+  "label.dashboard": {
+    "message": "داشبورد"
+  },
+  "label.description": {
+    "message": "توضیحات"
+  },
+  "label.details": {
+    "message": "جزئیات"
+  },
+  "label.discover-content": {
+    "message": "کشف محتوا"
+  },
+  "label.email": {
+    "message": "ایمیل"
+  },
+  "label.email-username": {
+    "message": "ایمیل یا نام کاربری"
+  },
+  "label.filters": {
+    "message": "فیلترها"
+  },
+  "label.loading": {
+    "message": "در حال بارگذاری..."
+  },
+  "label.notifications": {
+    "message": "اعلان‌ها"
+  },
+  "label.password": {
+    "message": "گذرواژه"
+  },
+  "label.search": {
+    "message": "جست‌وجو"
+  },
   "locale.fa-IR": {
     "message": "فارسی"
+  },
+  "project-type.all": {
+    "message": "همه"
   }
 }
