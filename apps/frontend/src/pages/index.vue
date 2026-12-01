@@ -148,13 +148,22 @@ const { labrinth } = injectModrinthClient()
 const auth = await useAuth()
 
 const searchQuery = ref('')
-const searchResults = ref<any[]>([])
+type SearchResponse = Awaited<ReturnType<typeof labrinth.projects_v2.search>>
+type SearchProject = NonNullable<SearchResponse['hits']>[number]
+type ProjectRouteData = {
+	project_type: string
+	slug?: string | null
+	project_id?: string | null
+	id?: string | null
+}
+
+const searchResults = ref<SearchProject[]>([])
 const isSearching = ref(false)
 const hasSearched = ref(false)
 const searchError = ref(false)
 const featuredProjects = (homePageProjects ?? []).slice(0, 8)
 
-function projectPath(project: any) {
+function projectPath(project: ProjectRouteData) {
 	return '/' + project.project_type + '/' + (project.slug || project.project_id || project.id)
 }
 
