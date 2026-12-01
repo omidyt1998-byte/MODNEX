@@ -790,5 +790,8 @@
   },
   "auth.sign-in.launcher.handoff-failed": {
     "message": "ورود به نسخهٔ دسکتاپ MODNEX کامل نشد. دوباره تلاش کن."
+  },
+  "modnex.nav.categories": {
+    "message": "دسته‌بندی‌ها"
   }
 }
