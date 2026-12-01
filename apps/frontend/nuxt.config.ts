@@ -9,7 +9,7 @@ import moderationMessages, {
 	moderationMessagesDirectory,
 } from '../../packages/moderation/vite-plugin'
 
-const STAGING_API_URL = 'https://staging-api.modrinth.com/v2/'
+const PRODUCTION_API_URL = 'https://api.modrinth.com/v2/'
 const STAGING_SHARED_INSTANCES_API_URL = 'https://staging-shared-instances.modrinth.com'
 const API_CLIENT_SOURCE = fileURLToPath(
 	new URL('../../packages/api-client/src/index.ts', import.meta.url),
@@ -22,8 +22,6 @@ const preloadedFonts = [
 	'inter/Inter-Bold.woff2',
 ]
 
-const PROD_MODRINTH_URL = 'https://modrinth.com'
-const STAGING_MODRINTH_URL = 'https://staging.modrinth.com'
 
 export default defineNuxtConfig({
 	srcDir: 'src/',
@@ -157,7 +155,7 @@ export default defineNuxtConfig({
 
 			const client = new GenericModrinthClient({
 				labrinthBaseUrl: API_URL.replace('/v2/', ''),
-				userAgent: 'Knossos generator (support@modrinth.com)',
+				userAgent: 'omidyt1998-byte/MODNEX-generator/0.1.0 (github.com/omidyt1998-byte/MODNEX)',
 			})
 
 			const generatedState = await client.labrinth.state.build()
@@ -184,7 +182,7 @@ export default defineNuxtConfig({
 			console.log('Tags generated!')
 
 			const robotsContent =
-				getDomain() === PROD_MODRINTH_URL && process.env.PREVIEW !== 'true'
+				isProduction() && process.env.PREVIEW !== 'true'
 					? 'User-agent: *\nDisallow: /_internal/'
 					: 'User-agent: *\nDisallow: /'
 
@@ -325,7 +323,7 @@ export default defineNuxtConfig({
 
 function getApiUrl() {
 	// @ts-ignore
-	return process.env.BROWSER_BASE_URL ?? globalThis.BROWSER_BASE_URL ?? STAGING_API_URL
+	return process.env.BROWSER_BASE_URL ?? globalThis.BROWSER_BASE_URL ?? PRODUCTION_API_URL
 }
 
 function getSharedInstancesApiUrl() {
@@ -355,18 +353,23 @@ function getFeatureFlagOverrides() {
 }
 
 function getDomain() {
-	if (process.env.NODE_ENV === 'production') {
-		if (process.env.HEROKU_APP_NAME) {
-			return `https://${process.env.HEROKU_APP_NAME}.herokuapp.com`
-		} else if (process.env.VERCEL_URL) {
-			return `https://${process.env.VERCEL_URL}`
-		} else if (getApiUrl() === STAGING_API_URL) {
-			return STAGING_MODRINTH_URL
-		} else {
-			return PROD_MODRINTH_URL
-		}
-	} else {
-		const port = process.env.PORT || 3000
-		return `http://localhost:${port}`
+	const configuredSiteUrl = process.env.PUBLIC_SITE_URL ?? process.env.NUXT_PUBLIC_SITE_URL
+	if (configuredSiteUrl) return configuredSiteUrl.replace(/\/+$/, '')
+
+	if (process.env.HEROKU_APP_NAME) {
+		return `https://${process.env.HEROKU_APP_NAME}.herokuapp.com`
 	}
+
+	if (process.env.VERCEL_URL) {
+		return `https://${process.env.VERCEL_URL}`
+	}
+
+	if (process.env.CF_PAGES_URL) {
+		return process.env.CF_PAGES_URL
+	}
+
+	if (isProduction()) return 'https://modnex.invalid'
+
+	const port = process.env.PORT || 3000
+	return `http://localhost:${port}`
 }
