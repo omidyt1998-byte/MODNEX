@@ -722,7 +722,7 @@ const messages = defineMessages({
 	environmentMigrationMessage: {
 		id: 'project.environment.migration.message',
 		defaultMessage:
-			"We've just overhauled the Environments system on Modrinth and new options are now available. Please verify that the metadata is correct.",
+			"MODNEX has updated its project compatibility options. Please verify that the metadata is correct.",
 	},
 	environmentMigrationTitle: {
 		id: 'project.environment.migration.title',
@@ -731,7 +731,7 @@ const messages = defineMessages({
 	environmentMigrationNoPermissionMessage: {
 		id: 'project.environment.migration-no-permission.message',
 		defaultMessage:
-			"We've just overhauled the Environments system on Modrinth and new options are now available. You don't have permission to modify these settings, but please let another member of the project know that the environment metadata needs to be verified.",
+			"MODNEX has updated its project compatibility options. You don't have permission to modify these settings, but please let another project member know that the compatibility metadata needs to be verified.",
 	},
 	environmentMigrationNoPermissionTitle: {
 		id: 'project.environment.migration-no-permission.title',
@@ -1764,7 +1764,7 @@ const following = computed(() => {
 })
 
 const PROJECT_NOT_FOUND_DESCRIPTION =
-	"There's no project here, check that you have the right link! It may still be under review or no longer publicly available on Modrinth."
+	"There's no project here, check that you have the right link! It may still be under review or no longer publicly available on MODNEX."
 
 const title = computed(() =>
 	project.value
