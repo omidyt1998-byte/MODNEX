@@ -821,12 +821,6 @@
   "project.download.download-with-recommended-as-zip": {
     "message": "دانلود موارد پیشنهادی به‌صورت ZIP"
   },
-  "project.download.failed-title": {
-    "message": "دانلود فایل‌ها ناموفق بود"
-  },
-  "project.download.failed-description": {
-    "message": "دانلود یک یا چند فایل انجام نشد. دوباره تلاش کن."
-  },
   "project.download.base-game-version-incompatible-tooltip": {
     "message": "این نسخهٔ ماینکرفت با پروژهٔ اصلی سازگار نیست."
   },
@@ -874,5 +868,14 @@
   },
   "project.download.dependency-resource-pack-admonition": {
     "message": "این پروژه وابستگی‌ای دارد که به ریسورس‌پک نیاز دارد. آن را دانلود کن و در پوشهٔ {folder} قرار بده."
+  },
+  "project.download.zip-failed-title": {
+    "message": "دانلود فایل‌ها ناموفق بود"
+  },
+  "project.download.zip-failed-text": {
+    "message": "دانلود یک یا چند فایل انجام نشد. دوباره تلاش کن."
+  },
+  "project.download.game-version-unsupported-tooltip": {
+    "message": "{title} از نسخهٔ {gameVersion} برای لودر {platform} پشتیبانی نمی‌کند."
   }
 }
