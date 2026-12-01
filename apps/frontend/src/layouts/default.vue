@@ -868,8 +868,6 @@ import {
 } from '~/generated/state.json'
 import { provideCurrentProjectId } from '~/providers/current-project.ts'
 import { getProjectTypeMessage } from '~/utils/i18n-project-type.ts'
-import { hasActiveMidas } from '~/utils/user-membership.ts'
-
 const country = useUserCountry()
 
 const { formatMessage } = useVIntl()
