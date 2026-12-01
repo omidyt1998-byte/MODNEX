@@ -36,6 +36,8 @@ For website development, follow `apps/frontend/AGENTS.md` and the upstream contr
 pnpm web:dev
 ```
 
+For a Windows/PowerShell walkthrough in Persian, see [RUN_MODNEX_LOCAL_FA.md](./RUN_MODNEX_LOCAL_FA.md).
+
 ## Upstream and licensing
 
 - Upstream source: https://github.com/modrinth/code
@@ -46,4 +48,4 @@ pnpm web:dev
 
 ## Status
 
-The `modnex/initial-brand-system` branch contains the initial MODNEX document metadata, theme foundation and Persian locale registration. It is an integration starting point, not yet a completed redesign or a verified production build.
+The `modnex/initial-brand-system` branch contains the MODNEX brand foundation, neon homepage and global theme work, an operational homepage search entry point, rebranded project cards and shared brand assets, plus initial Persian locale and RTL support. The existing project discovery, project details, versions, creator dashboard and account flows are retained from the upstream codebase. This is still a development branch: broad translation coverage, the remaining historical/news asset audit, desktop-app release work, full RTL QA and production verification remain open.
