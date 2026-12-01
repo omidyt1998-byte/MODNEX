@@ -42,7 +42,7 @@ const categories = computed(() => [
 
 const isDiscovering = computed(() => route.path.startsWith('/discover/'))
 const projectPathPrefixes: Record<string, string[]> = {
-	'/discover/mods': ['/mod/', '/plugin/', '/datapack/'],
+	'/discover/mods': ['/mod/'],
 	'/discover/modpacks': ['/modpack/'],
 	'/discover/shaders': ['/shader/'],
 	'/discover/resourcepacks': ['/resourcepack/'],
