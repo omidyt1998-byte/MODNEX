@@ -170,6 +170,14 @@
 							</span>
 						</ButtonLink>
 						<Button
+							class="relative w-full !justify-center overflow-visible"
+							disabled
+							aria-label="ورود با گوگل؛ به‌زودی"
+						>
+							<GoogleColorIcon />
+							<span>ورود با گوگل (به‌زودی)</span>
+						</Button>
+						<Button
 							class="relative !w-full !justify-center overflow-visible sm:col-span-2"
 							:class="{
 								'!border !border-[var(--color-green)]': lastSignInOAuthProvider === 'passkey',
@@ -257,7 +265,7 @@
 </template>
 
 <script setup lang="ts">
-import { MailIcon, UserKeyIcon } from '@modrinth/assets'
+import { GoogleColorIcon, MailIcon, UserKeyIcon } from '@modrinth/assets'
 import {
 	AccountChoiceList,
 	Admonition,
