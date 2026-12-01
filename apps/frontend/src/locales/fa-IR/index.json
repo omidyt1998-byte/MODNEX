@@ -886,5 +886,26 @@
   },
   "discover.seo.description": {
     "message": "مودها و پروژه‌های ماینکرفت را در MODNEX جست‌وجو کن و با فیلترهای دقیق، نسخه‌های سازگار را پیدا کن."
+  },
+  "modnex.nav.menu-eyebrow": {
+    "message": "جامعهٔ ماینکرفت را کاوش کن"
+  },
+  "modnex.nav.menu-description": {
+    "message": "محتوای مناسب برای دنیای بعدی ماینکرفتت را پیدا کن."
+  },
+  "modnex.description.language-tools": {
+    "message": "زبان توضیحات"
+  },
+  "modnex.description.translate-persian": {
+    "message": "ترجمه به فارسی"
+  },
+  "modnex.description.translating": {
+    "message": "در حال ترجمه…"
+  },
+  "modnex.description.show-original": {
+    "message": "نمایش متن اصلی"
+  },
+  "modnex.description.translation-error": {
+    "message": "ترجمه موقتاً در دسترس نیست. لطفاً دوباره تلاش کن."
   }
 }
