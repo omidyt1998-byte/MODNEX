@@ -195,13 +195,13 @@ export default defineNuxtPlugin({
 			if (persist) {
 				// Awaiting loadLocale above drops the Nuxt context on the server, where useCookie needs it
 				nuxtApp.runWithContext(() => {
-					useCookie('locale', { maxAge: 31536000, path: '/' }).value = newLocale
+					useCookie('modnex-locale', { maxAge: 31536000, path: '/' }).value = newLocale
 				})
 			}
 		}
 
 		// Persian is the first-visit default; a saved language preference always wins.
-		const cookieLocale = useCookie('locale').value
+		const cookieLocale = useCookie('modnex-locale').value
 		const detectedLocale =
 			cookieLocale && LOCALES.some((l) => l.code === cookieLocale)
 				? cookieLocale
