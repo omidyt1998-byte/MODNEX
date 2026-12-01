@@ -501,7 +501,7 @@ const formatRelativeTime = useRelativeTime()
 const { formatMessage } = useVIntl()
 const { labrinth } = injectModrinthClient()
 
-const searchQuery = ref('leave')
+const searchQuery = ref('')
 const sortType = ref('relevance')
 const sortOptions = ['relevance', 'downloads', 'follows', 'updated', 'newest']
 
