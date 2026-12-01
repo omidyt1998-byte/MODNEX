@@ -52,7 +52,7 @@ const messages = defineMessages({
 	},
 	api: {
 		id: 'modnex.footer.api',
-		defaultMessage: 'Upstream API documentation (Modrinth)',
+		defaultMessage: 'Project data API documentation',
 	},
 	disclaimer: {
 		id: 'modnex.footer.disclaimer',
@@ -60,7 +60,7 @@ const messages = defineMessages({
 	},
 	poweredBy: {
 		id: 'modnex.footer.powered-by',
-		defaultMessage: 'Project data powered by the Modrinth API.',
+		defaultMessage: 'Current project data is retrieved through the Modrinth API.',
 	},
 })
 
