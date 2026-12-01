@@ -30,16 +30,23 @@ const messages = defineMessages({
 	creators: { id: 'modnex.nav.creators', defaultMessage: 'Creators' },
 	menuEyebrow: { id: 'modnex.nav.menu-eyebrow', defaultMessage: 'EXPLORE THE COMMUNITY' },
 	menuDescription: { id: 'modnex.nav.menu-description', defaultMessage: 'Find the right content for your next Minecraft world.' },
+	modsDescription: { id: 'modnex.nav.mods-description', defaultMessage: 'Gameplay changes, utilities and new mechanics' },
+	modpacksDescription: { id: 'modnex.nav.modpacks-description', defaultMessage: 'Curated collections and complete experiences' },
+	shadersDescription: { id: 'modnex.nav.shaders-description', defaultMessage: 'Lighting, atmosphere and visual upgrades' },
+	resourcepacksDescription: { id: 'modnex.nav.resourcepacks-description', defaultMessage: 'Textures, sounds and visual styles' },
+	datapacksDescription: { id: 'modnex.nav.datapacks-description', defaultMessage: 'Customize worlds with data-driven features' },
+	pluginsDescription: { id: 'modnex.nav.plugins-description', defaultMessage: 'Extend and customize server gameplay' },
+	serversDescription: { id: 'modnex.nav.servers-description', defaultMessage: 'Discover multiplayer communities' },
 })
 
 const categories = computed(() => [
-	{ to: '/discover/mods', label: formatMessage(messages.mods), description: 'Gameplay changes, utilities and new mechanics', icon: BoxIcon, accent: 'mods' },
-	{ to: '/discover/modpacks', label: formatMessage(messages.modpacks), description: 'Curated collections and complete experiences', icon: PackageOpenIcon, accent: 'modpacks' },
-	{ to: '/discover/shaders', label: formatMessage(messages.shaders), description: 'Lighting, atmosphere and visual upgrades', icon: GlassesIcon, accent: 'shaders' },
-	{ to: '/discover/resourcepacks', label: formatMessage(messages.resourcepacks), description: 'Textures, sounds and visual styles', icon: PaintbrushIcon, accent: 'resourcepacks' },
-	{ to: '/discover/datapacks', label: formatMessage(messages.datapacks), description: 'Customize worlds with data-driven features', icon: BracesIcon, accent: 'datapacks' },
-	{ to: '/discover/plugins', label: formatMessage(messages.plugins), description: 'Extend and customize server gameplay', icon: PlugIcon, accent: 'plugins' },
-	{ to: '/discover/servers', label: formatMessage(messages.servers), description: 'Discover multiplayer communities', icon: ServerIcon, accent: 'servers' },
+	{ to: '/discover/mods', label: formatMessage(messages.mods), description: formatMessage(messages.modsDescription), icon: BoxIcon, accent: 'mods' },
+	{ to: '/discover/modpacks', label: formatMessage(messages.modpacks), description: formatMessage(messages.modpacksDescription), icon: PackageOpenIcon, accent: 'modpacks' },
+	{ to: '/discover/shaders', label: formatMessage(messages.shaders), description: formatMessage(messages.shadersDescription), icon: GlassesIcon, accent: 'shaders' },
+	{ to: '/discover/resourcepacks', label: formatMessage(messages.resourcepacks), description: formatMessage(messages.resourcepacksDescription), icon: PaintbrushIcon, accent: 'resourcepacks' },
+	{ to: '/discover/datapacks', label: formatMessage(messages.datapacks), description: formatMessage(messages.datapacksDescription), icon: BracesIcon, accent: 'datapacks' },
+	{ to: '/discover/plugins', label: formatMessage(messages.plugins), description: formatMessage(messages.pluginsDescription), icon: PlugIcon, accent: 'plugins' },
+	{ to: '/discover/servers', label: formatMessage(messages.servers), description: formatMessage(messages.serversDescription), icon: ServerIcon, accent: 'servers' },
 ])
 
 const isDiscovering = computed(() => route.path.startsWith('/discover/'))
