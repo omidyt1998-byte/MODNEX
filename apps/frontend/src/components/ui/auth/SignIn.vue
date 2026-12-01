@@ -420,7 +420,7 @@ const messages = defineMessages({
 	authProviderNotice: {
 		id: 'auth.sign-in.provider-notice',
 		defaultMessage:
-			'Authentication is securely handled by the official Modrinth account service. Use your existing Modrinth account to sign in to MODNEX.',
+			'Sign-in to MODNEX uses the official Modrinth account service. Continue with your existing Modrinth account; MODNEX does not create a separate password for it.',
 	},
 	launcherReauthTitle: {
 		id: 'auth.sign-in.launcher.reauthenticate.title',
