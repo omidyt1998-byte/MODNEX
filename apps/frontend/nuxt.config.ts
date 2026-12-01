@@ -216,8 +216,8 @@ export default defineNuxtConfig({
 			preview: process.env.PREVIEW === 'true',
 			featureFlagOverrides: getFeatureFlagOverrides(),
 
-			owner: process.env.VERCEL_GIT_REPO_OWNER || 'modrinth',
-			slug: process.env.VERCEL_GIT_REPO_SLUG || 'code',
+			owner: process.env.VERCEL_GIT_REPO_OWNER || 'omidyt1998-byte',
+			slug: process.env.VERCEL_GIT_REPO_SLUG || 'MODNEX',
 			branch:
 				process.env.VERCEL_GIT_COMMIT_REF ||
 				process.env.CF_PAGES_BRANCH ||
