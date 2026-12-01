@@ -75,7 +75,7 @@
     "message": "جزئیات"
   },
   "label.discover-content": {
-    "message": "کشف محتوا"
+    "message": "کاوش محتوا"
   },
   "label.email": {
     "message": "ایمیل"
@@ -216,13 +216,13 @@
     "message": "بازنشانی"
   },
   "button.save-changes": {
-    "message": "ذخیره تغییرات"
+    "message": "ذخیرهٔ تغییرات"
   },
   "label.saved": {
     "message": "ذخیره‌شده"
   },
   "button.saving": {
-    "message": "در حال ذخیره"
+    "message": "در حال ذخیره..."
   },
   "label.scopes": {
     "message": "محدوده دسترسی"
@@ -249,7 +249,7 @@
     "message": "خروج"
   },
   "button.sign-up": {
-    "message": "ثبت‌نام"
+    "message": "ساخت حساب"
   },
   "label.singleplayer": {
     "message": "تک‌نفره"
@@ -279,10 +279,10 @@
     "message": "نام کاربری"
   },
   "label.visibility": {
-    "message": "میزان نمایش"
+    "message": "نمایانی"
   },
   "label.visit-your-profile": {
-    "message": "مشاهده نمایه شما"
+    "message": "مشاهدهٔ نمایه"
   },
   "label.yes": {
     "message": "بله"
@@ -291,7 +291,7 @@
     "message": "پلتفرم"
   },
   "label.game-version": {
-    "message": "نسخه بازی"
+    "message": "نسخهٔ بازی"
   },
   "input.select-version.placeholder": {
     "message": "انتخاب نسخه"
@@ -444,10 +444,10 @@
     "message": "نمایش فایل"
   },
   "button.enable": {
-    "message": "فعال‌سازی"
+    "message": "فعال‌کردن"
   },
   "button.disable": {
-    "message": "غیرفعال‌سازی"
+    "message": "غیرفعال‌کردن"
   },
   "button.rename": {
     "message": "تغییر نام"
@@ -585,7 +585,7 @@
     "message": "پلاگین‌ها"
   },
   "project-type.resourcepack.category": {
-    "message": "ریسورس‌پک‌ها"
+    "message": "بسته‌های منبع"
   },
   "project-type.shader.category": {
     "message": "شیدرها"
@@ -609,7 +609,7 @@
     "message": "{count, plural, one {پلاگین} other {پلاگین‌ها}}"
   },
   "project-type.resourcepack.capital": {
-    "message": "{count, plural, one {ریسورس‌پک} other {ریسورس‌پک‌ها}}"
+    "message": "{count, plural, one {بستهٔ منبع} other {بسته‌های منبع}}"
   },
   "project-type.shader.capital": {
     "message": "{count, plural, one {شیدر} other {شیدرها}}"
@@ -643,5 +643,56 @@
   },
   "project-type.project.lowercase": {
     "message": "{count, plural, one {پروژه} other {پروژه‌ها}}"
+  },
+  "settings.account.title": {
+    "message": "حساب و امنیت"
+  },
+  "settings.appearance.title": {
+    "message": "نمایش و ظاهر"
+  },
+  "settings.applications.title": {
+    "message": "برنامه‌های شما"
+  },
+  "settings.authorized-apps.title": {
+    "message": "برنامه‌های مجاز"
+  },
+  "settings.billing.title": {
+    "message": "صورتحساب و اشتراک‌ها"
+  },
+  "settings.feature-flags.title": {
+    "message": "قابلیت‌های آزمایشی"
+  },
+  "settings.language.title": {
+    "message": "زبان"
+  },
+  "settings.pats.title": {
+    "message": "توکن‌های دسترسی شخصی"
+  },
+  "settings.profile.navigation-title": {
+    "message": "نمایه"
+  },
+  "settings.sessions.title": {
+    "message": "نشست‌ها"
+  },
+  "settings.social.title": {
+    "message": "شبکه‌های اجتماعی"
+  },
+  "settings.language.platform.site": {
+    "message": "وب‌سایت"
+  },
+  "settings.language.platform.app": {
+    "message": "برنامه"
+  },
+  "settings.language.description": {
+    "message": "زبان دلخواهت را برای {platform} انتخاب کن."
+  },
+  "settings.language.warning": {
+    "message": "ممکن است بخش‌هایی که ترجمه نشده‌اند به زبان انگلیسی نمایش داده شوند."
+  },
+  "settings.language.languages.search.no-results": {
+    "message": "زبانی با این عبارت پیدا نشد."
+  },
+  "settings.language.languages.search-field.placeholder": {
+    "message": "جست‌وجوی زبان..."
   }
 }
