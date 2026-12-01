@@ -517,5 +517,20 @@
   },
   "auth.create-account.info-panel.text": {
     "message": "سرویس حساب کاربری از تاریخ تولد شما هنگام ثبت‌نام برای بررسی شرایط سنی استفاده می‌کند."
+  },
+  "auth.sign-in.launcher.callback.title": {
+    "message": "تأیید ورود لانچر دسکتاپ"
+  },
+  "auth.sign-in.launcher.opening.title": {
+    "message": "در حال بازگشت به لانچر دسکتاپ..."
+  },
+  "auth.sign-in.launcher.opening.description": {
+    "message": "اگر لانچر باز نشد، از دکمه زیر برای تکمیل ورود استفاده کنید."
+  },
+  "auth.sign-in.launcher.complete.return-button": {
+    "message": "بازکردن لانچر دسکتاپ"
+  },
+  "auth.sign-in.launcher.complete.go-to-website": {
+    "message": "بازگشت به MODNEX"
   }
 }
