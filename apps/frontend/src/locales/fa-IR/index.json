@@ -877,5 +877,14 @@
   },
   "project.download.game-version-unsupported-tooltip": {
     "message": "{title} از نسخهٔ {gameVersion} برای لودر {platform} پشتیبانی نمی‌کند."
+  },
+  "modnex.discover.eyebrow": {
+    "message": "کتابخانهٔ جامعهٔ ماینکرفت · MODNEX"
+  },
+  "modnex.discover.description": {
+    "message": "پروژه‌های جامعهٔ ماینکرفت را پیدا کن و با فیلتر نسخه، لودر و سازگاری، نتیجه‌ها را دقیق‌تر کن."
+  },
+  "discover.seo.description": {
+    "message": "مودها و پروژه‌های ماینکرفت را در MODNEX جست‌وجو کن و با فیلترهای دقیق، نسخه‌های سازگار را پیدا کن."
   }
 }
