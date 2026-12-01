@@ -460,5 +460,23 @@
   },
   "project-type.collection.plural": {
     "message": "مجموعه‌ها"
+  },
+  "auth.sign-up.provider-notice": {
+    "message": "ساخت حساب و ورود به‌صورت امن توسط سرویس رسمی حساب کاربری Modrinth انجام می‌شود. MODNEX گذرواژهٔ حساب شما را ذخیره نمی‌کند."
+  },
+  "auth.sign-up.legal-dislaimer": {
+    "message": "با ساخت حساب MODNEX، با <terms-link>شرایط استفاده از سرویس حساب</terms-link> و <privacy-policy-link>سیاست حفظ حریم خصوصی</privacy-policy-link> ارائه‌دهنده رسمی حساب Modrinth موافقت می‌کنید."
+  },
+  "auth.create-account.date-of-birth.not-meet-age-requirement": {
+    "message": "سرویس حساب کاربری برای ساخت حساب، داشتن بیش از ۱۳ سال سن را الزامی می‌داند."
+  },
+  "auth.create-account.date-of-birth.under13-helper": {
+    "message": "برای ساخت حساب در سرویس حساب کاربری باید بیش از ۱۳ سال سن داشته باشید."
+  },
+  "auth.create-account.page-title": {
+    "message": "ساخت حساب"
+  },
+  "auth.sign-up.title": {
+    "message": "ثبت‌نام"
   }
 }
