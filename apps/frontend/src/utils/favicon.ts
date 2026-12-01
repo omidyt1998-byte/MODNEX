@@ -1,20 +1,7 @@
 export type FaviconVariant = 'default' | 'review' | 'settings'
 export type FaviconEnvironment = 'local' | 'preview' | 'staging'
 
-const PRODUCTION_FAVICON_HREFS = {
-	default: {
-		light: '/favicon-light-32x32.png',
-		dark: '/favicon-32x32.png',
-	},
-	settings: {
-		light: '/favicon-light-settings-32x32.png',
-		dark: '/favicon-settings-32x32.png',
-	},
-	review: {
-		light: '/favicon-light-review.svg',
-		dark: '/favicon-review.svg',
-	},
-} as const
+const MODNEX_FAVICON = '/brand/modnex-icon.svg'
 
 const FAVICON_MEDIA = [
 	'(prefers-color-scheme:no-preference)',
@@ -49,38 +36,10 @@ export function resolveFaviconEnvironment(
 	return null
 }
 
-function getFaviconHrefs(variant: FaviconVariant, environment: FaviconEnvironment | null) {
-	if (!environment) {
-		return {
-			...PRODUCTION_FAVICON_HREFS[variant],
-			type: variant === 'review' ? 'image/svg+xml' : 'image/png',
-			sizes: variant === 'review' ? 'any' : '32x32',
-		}
-	}
-
-	if (variant === 'review') {
-		const href = `/dev-favicons/favicon-${environment}-review.svg`
-		return {
-			light: href,
-			dark: href,
-			type: 'image/svg+xml',
-			sizes: 'any',
-		}
-	}
-
-	if (variant === 'settings') {
-		return {
-			light: `/dev-favicons/favicon-${environment}-light-settings.svg`,
-			dark: `/dev-favicons/favicon-${environment}-settings.svg`,
-			type: 'image/svg+xml',
-			sizes: 'any',
-		}
-	}
-
-	const href = `/dev-favicons/favicon-${environment}.svg`
+function getFaviconHrefs(_variant: FaviconVariant, _environment: FaviconEnvironment | null) {
 	return {
-		light: href,
-		dark: href,
+		light: MODNEX_FAVICON,
+		dark: MODNEX_FAVICON,
 		type: 'image/svg+xml',
 		sizes: 'any',
 	}
