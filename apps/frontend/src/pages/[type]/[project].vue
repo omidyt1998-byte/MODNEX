@@ -1779,7 +1779,7 @@ const description = computed(() => {
 	const creator = organization.value?.name || members.value.find((x) => x.is_owner)?.user?.username
 	const byLine = creator ? ` by ${creator}` : ''
 
-	return `${project.value.description} - Download the Minecraft ${projectTypeDisplay.value} ${project.value.title}${byLine} on Modrinth`
+	return `${project.value.description} - Download the Minecraft ${projectTypeDisplay.value} ${project.value.title}${byLine} on MODNEX`
 })
 
 const projectSearchUrl = computed(
