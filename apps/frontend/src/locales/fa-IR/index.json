@@ -201,7 +201,7 @@
     "message": "با لانچر دلخواهت بازی کن"
   },
   "landing.feature.launcher.description": {
-    "message": "MODNEX برای جست‌وجوی پروژه‌ها از API رسمی Modrinth استفاده می‌کند. پروژه‌هایی را که اینجا پیدا می‌کنی با لانچرهای سازگار مانند ATLauncher و Prism Launcher نصب کن."
+    "message": "جست‌وجو و فیلترهای MODNEX به تو کمک می‌کنند پروژه‌های موردنظرت را پیدا کنی. فایل‌های سازگار را می‌توان با لانچری که از قالب پروژه پشتیبانی می‌کند اجرا کرد."
   },
   "landing.notifications.heading": {
     "message": "اعلان‌ها"
@@ -216,7 +216,7 @@
     "message": "دریافت‌شده {time}"
   },
   "landing.launcher.graphic-alt": {
-    "message": "پیش‌نمایش مفهومی یک پنجره ماینکرفت با نورپردازی آبی و بنفش MODNEX."
+    "message": "طرح مفهومی برنامهٔ دسکتاپ MODNEX با نورپردازی آبی و بنفش."
   },
   "landing.launcher.prism-launcher-label": {
     "message": "Prism Launcher"
@@ -237,10 +237,10 @@
     "message": "هم‌تیمی‌هایت را دعوت کن و نقش‌ها و دسترسی‌ها را به‌سادگی مدیریت کن."
   },
   "landing.creator.feature.monetization.title": {
-    "message": "مدیریت درآمد سازندگان"
+    "message": "ابزارهای سازندگان"
   },
   "landing.creator.feature.monetization.description": {
-    "message": "وضعیت درآمد و پرداخت‌های مربوط به حساب سازندگی‌ات را از داشبورد پیگیری کن."
+    "message": "پروژه‌ها، نسخه‌ها، اعضای تیم و جامعهٔ خودت را از یک فضای یکپارچه مدیریت کن."
   },
   "landing.creator.feature.diverse-ecosystem.title": {
     "message": "ارتباط با ابزارهای توسعه"
@@ -252,13 +252,13 @@
     "message": "آمار و گزارش‌ها"
   },
   "landing.creator.feature.data-statistics.description": {
-    "message": "گزارش بازدید، دانلود و عملکرد پروژه‌هایت را مشاهده کن."
+    "message": "گزارش‌های دقیق بازدید پروژه، دانلودها و فعالیت مخاطبان را مشاهده کن."
   },
   "landing.creator.feature.constantly-evolving.title": {
     "message": "همیشه در حال پیشرفت"
   },
   "landing.creator.feature.constantly-evolving.description": {
-    "message": "با به‌روزرسانی‌های منظم تیم MODNEX، تجربه‌ای بهتر برای مدیریت محتوای ماینکرفت داشته باش."
+    "message": "با به‌روزرسانی‌های منظم تیم MODNEX، تجربهٔ بهتری در مدیریت پروژه‌ها داشته باش."
   },
   "layout.nav.home": {
     "message": "خانه"
@@ -366,10 +366,10 @@
     "message": "بستن منو"
   },
   "layout.meta.description": {
-    "message": "MODNEX؛ کتابخانه‌ای برای کشف و انتشار مودها، مودپک‌ها، شیدرها، بسته‌های منبع، دیتاپک‌ها و پلاگین‌های ماینکرفت."
+    "message": "مودها، مودپک‌ها، شیدرها، بسته‌های منبع، دیتاپک‌ها و پلاگین‌های ماینکرفت را در MODNEX کشف کن."
   },
   "layout.meta.og-description": {
-    "message": "پروژه‌های ماینکرفت را در MODNEX کشف و منتشر کن."
+    "message": "محتوای ماینکرفت را در MODNEX کشف و منتشر کن."
   },
   "auth.sign-in.sign-in-with": {
     "message": "ورود به MODNEX"
@@ -378,7 +378,7 @@
     "message": "ورود به MODNEX از طریق سرویس رسمی حساب کاربری Modrinth انجام می‌شود. با همان حساب Modrinth خود ادامه بده؛ MODNEX برایت گذرواژهٔ جداگانه‌ای ایجاد نمی‌کند."
   },
   "auth.sign-in.launcher.reauthenticate.title": {
-    "message": "تأیید دوبارهٔ حساب MODNEX"
+    "message": "ورود به نسخهٔ دسکتاپ MODNEX"
   },
   "auth.sign-in.choose-account": {
     "message": "انتخاب حساب برای MODNEX"
@@ -462,13 +462,13 @@
     "message": "ساخت حساب و ورود به‌صورت امن توسط سرویس رسمی حساب کاربری Modrinth انجام می‌شود. MODNEX گذرواژهٔ حساب شما را ذخیره نمی‌کند."
   },
   "auth.sign-up.legal-dislaimer": {
-    "message": "با ساخت حساب MODNEX، با <terms-link>شرایط استفاده از سرویس حساب</terms-link> و <privacy-policy-link>سیاست حفظ حریم خصوصی</privacy-policy-link> ارائه‌دهنده رسمی حساب Modrinth موافقت می‌کنید."
+    "message": "با ساخت حساب، با <terms-link>شرایط استفاده از سرویس حساب</terms-link> و <privacy-policy-link>سیاست حفظ حریم خصوصی</privacy-policy-link> ارائه‌دهندهٔ رسمی حساب Modrinth موافقت می‌کنی."
   },
   "auth.create-account.date-of-birth.not-meet-age-requirement": {
-    "message": "سرویس حساب کاربری برای ساخت حساب، داشتن بیش از ۱۳ سال سن را الزامی می‌داند."
+    "message": "شرایط سنی ارائه‌دهندهٔ سرویس حساب را نداری."
   },
   "auth.create-account.date-of-birth.under13-helper": {
-    "message": "برای ساخت حساب در سرویس حساب کاربری باید بیش از ۱۳ سال سن داشته باشید."
+    "message": "ارائه‌دهندهٔ سرویس حساب، سن بالاتر از ۱۳ سال را الزامی کرده است."
   },
   "auth.create-account.page-title": {
     "message": "ساخت حساب"
@@ -516,19 +516,19 @@
     "message": "سرویس حساب کاربری از تاریخ تولد شما هنگام ثبت‌نام برای بررسی شرایط سنی استفاده می‌کند."
   },
   "auth.sign-in.launcher.callback.title": {
-    "message": "تأیید ورود لانچر دسکتاپ"
+    "message": "بازگشت ورود نسخهٔ دسکتاپ MODNEX"
   },
   "auth.sign-in.launcher.opening.title": {
-    "message": "در حال بازگشت به لانچر دسکتاپ..."
+    "message": "در حال بازکردن نسخهٔ دسکتاپ MODNEX..."
   },
   "auth.sign-in.launcher.opening.description": {
     "message": "اگر لانچر باز نشد، از دکمه زیر برای تکمیل ورود استفاده کنید."
   },
   "auth.sign-in.launcher.complete.return-button": {
-    "message": "بازکردن لانچر دسکتاپ"
+    "message": "بازگشت به نسخهٔ دسکتاپ MODNEX"
   },
   "auth.sign-in.launcher.complete.go-to-website": {
-    "message": "بازگشت به MODNEX"
+    "message": "رفتن به MODNEX"
   },
   "modnex.home.eyebrow": {
     "message": "کتابخانهٔ جامعهٔ ماینکرفت"
@@ -636,22 +636,22 @@
     "message": "کاوش پروژه‌ها"
   },
   "layout.banner.add-email.description": {
-    "message": "برای امنیت حساب، لازم است یک نشانی ایمیل به حساب خود اضافه کنی."
+    "message": "برای امنیت حساب، لطفاً یک نشانی ایمیل به حساب خود اضافه کن."
   },
   "layout.banner.verify-email.description": {
-    "message": "برای امنیت حساب، لازم است نشانی ایمیل خود را تأیید کنی."
+    "message": "برای امنیت حساب، لطفاً نشانی ایمیل متصل به حساب خود را تأیید کن."
   },
   "layout.banner.preview.title": {
-    "message": "این یک نسخهٔ پیش‌نمایش از MODNEX است."
+    "message": "این یک نسخهٔ پیش‌نمایش MODNEX است."
   },
   "layout.banner.preview.description": {
-    "message": "این نسخه برای آزمایش و بررسی قابلیت‌های در حال توسعه ساخته شده است. شاخهٔ ساخت: {ref}."
+    "message": "این نسخهٔ پیش‌نمایش MODNEX برای آزمایش ساخته شده است. شاخهٔ ساخت: {ref}."
   },
   "layout.banner.staging.title": {
     "message": "در محیط آزمایشی MODNEX هستی."
   },
   "layout.banner.staging.description": {
-    "message": "این محیط برای آزمایش و اشکال‌زدایی استفاده می‌شود و ممکن است نسخه‌های در حال توسعه را اجرا کند."
+    "message": "محیط آزمایشی از نسخهٔ اصلی جداست و برای بررسی تغییرات آیندهٔ MODNEX استفاده می‌شود."
   },
   "layout.banner.account-action": {
     "message": "اقدام لازم برای حساب"
@@ -675,7 +675,7 @@
     "message": "فرم مالیاتی لازم است"
   },
   "layout.banner.tax.description": {
-    "message": "برای ادامهٔ برداشت درآمد، لازم است فرم مالیاتی تکمیل شود. برداشت‌ها تا زمان ارسال فرم متوقف می‌مانند."
+    "message": "امسال بیش از {threshold} برداشت کرده‌ای. برای رعایت قوانین مالیاتی، باید فرم مالیاتی را تکمیل کنی. برداشت‌ها تا زمان ارسال فرم متوقف می‌مانند."
   },
   "layout.banner.tax.action": {
     "message": "تکمیل فرم مالیاتی"
@@ -693,7 +693,7 @@
     "message": "ساخت وضعیت سایت از API ناموفق بود."
   },
   "layout.banner.build-fail.description": {
-    "message": "سایت نتوانست هنگام ساخت، اطلاعات اولیه را از API دریافت کند. ممکن است سرویس موقتاً در دسترس نباشد یا تنظیمات نادرست باشند. نشانی API: {url} — خطاها: {errors}"
+    "message": "سایت MODNEX نتوانست اطلاعات اولیه را از API دریافت کند. ممکن است سرویس موقتاً از دسترس خارج شده باشد یا تنظیمات نادرست باشند. کدهای خطا: {errors}؛ نشانی API: {url}"
   },
   "layout.banner.build-fail.ignore": {
     "message": "نادیده‌گرفتن"
@@ -739,5 +739,56 @@
   },
   "auth.sign-in.continue-with-passkey": {
     "message": "ادامه با کلید عبور"
+  },
+  "ads-consent.accept": {
+    "message": "ادامه"
+  },
+  "ads-consent.body": {
+    "message": "MODNEX در حال حاضر تبلیغات شخص ثالث یا برنامهٔ درآمدزایی از تبلیغات برای سازندگان ندارد. هر زمان می‌توانی تنظیمات حریم خصوصی را بررسی کنی."
+  },
+  "ads-consent.manage": {
+    "message": "تنظیمات حریم خصوصی"
+  },
+  "ads-consent.reject": {
+    "message": "فعلاً نه"
+  },
+  "ads-consent.title": {
+    "message": "حریم خصوصی شما در MODNEX"
+  },
+  "landing.launcher.modrinth-app-label": {
+    "message": "نسخهٔ دسکتاپ MODNEX · در دست توسعه"
+  },
+  "layout.footer.modrinth-information": {
+    "message": "اطلاعات MODNEX"
+  },
+  "layout.footer.open-source": {
+    "message": "کد منبع MODNEX <github-link>متن‌باز</github-link> است."
+  },
+  "layout.footer.products.app": {
+    "message": "نسخهٔ دسکتاپ MODNEX · در دست توسعه"
+  },
+  "layout.footer.products.plus": {
+    "message": "MODNEX+ · در دست توسعه"
+  },
+  "layout.footer.products.servers": {
+    "message": "سرورهای جامعه"
+  },
+  "layout.nav.get-modrinth-app": {
+    "message": "نسخهٔ دسکتاپ MODNEX · در دست توسعه"
+  },
+  "layout.nav.host-a-server": {
+    "message": "کاوش سرورهای جامعه"
+  },
+  "layout.nav.modrinth-app": {
+    "message": "نسخهٔ دسکتاپ MODNEX"
+  },
+  "layout.nav.upgrade-to-modrinth-plus": {
+    "message": "MODNEX+ · در دست توسعه"
+  },
+  "auth.create-account.subscribe.label": {
+    "message": "دریافت گاه‌به‌گاه خبرهای پروژه‌ها و محصولات MODNEX از طریق ایمیل."
+  },
+  "auth.sign-in.launcher.handoff-failed": {
+    "message": "ورود به نسخهٔ دسکتاپ MODNEX کامل نشد. دوباره تلاش کن."
   }
 }
