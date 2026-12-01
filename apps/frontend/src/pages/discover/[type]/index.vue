@@ -450,7 +450,15 @@ const messages = defineMessages({
 	seoDescription: {
 		id: 'discover.seo.description',
 		defaultMessage:
-			'Search and browse thousands of Minecraft {projectType} on Modrinth with instant, accurate search results. Our filters help you quickly find the best Minecraft {projectType}.',
+			'Search and browse Minecraft {projectType} on MODNEX with accurate results and detailed compatibility filters.',
+	},
+	browseEyebrow: {
+		id: 'modnex.discover.eyebrow',
+		defaultMessage: 'MODNEX COMMUNITY LIBRARY',
+	},
+	browseDescription: {
+		id: 'modnex.discover.description',
+		defaultMessage: 'Discover Minecraft {projectType} from the community. Filter by game version, loader and compatibility to find the right release.',
 	},
 	gameVersionShaderMessage: {
 		id: 'search.filter.game-version-shader-message',
@@ -633,6 +641,19 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 		<div class="search-background"></div>
 	</Teleport>
 
+	<section v-if="!installContext" class="mnx-discover-intro">
+		<div class="mnx-discover-intro__brand">
+			<MODNEXAnimatedLogo class="mnx-discover-intro__logo" />
+			<span>{{ formatMessage(messages.browseEyebrow) }}</span>
+		</div>
+		<h1>{{ formatProjectTypeSentence(formatMessage, projectType?.id ?? 'project', 2) }}</h1>
+		<p>
+			{{ formatMessage(messages.browseDescription, {
+				projectType: formatProjectTypeSentence(formatMessage, projectType?.id ?? 'project', 2),
+			}) }}
+		</p>
+	</section>
+
 	<div
 		v-if="installContext"
 		ref="stickyInstallHeaderRef"
@@ -692,6 +713,53 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 	/>
 </template>
 <style lang="scss" scoped>
+.mnx-discover-intro {
+	display: flex;
+	flex-direction: column;
+	gap: 0.65rem;
+	margin-bottom: 1.25rem;
+	padding: clamp(1.1rem, 3vw, 1.75rem);
+	border: 1px solid color-mix(in srgb, var(--color-brand) 25%, var(--color-button-border));
+	border-radius: 1.45rem;
+	background:
+		radial-gradient(ellipse at 0% 0%, color-mix(in srgb, var(--color-brand) 16%, transparent), transparent 70%),
+		color-mix(in srgb, var(--color-surface-2) 76%, transparent);
+	box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 8%);
+	backdrop-filter: blur(20px) saturate(140%);
+	-webkit-backdrop-filter: blur(20px) saturate(140%);
+}
+
+.mnx-discover-intro__brand {
+	display: flex;
+	align-items: center;
+	gap: 0.55rem;
+	color: var(--color-brand);
+	font-size: 0.72rem;
+	font-weight: 850;
+	letter-spacing: 0.12em;
+}
+
+.mnx-discover-intro__logo {
+	width: 1.55rem;
+	height: 1.55rem;
+}
+
+.mnx-discover-intro h1 {
+	margin: 0;
+	color: var(--color-contrast);
+	font-size: clamp(1.7rem, 3vw, 2.4rem);
+	font-weight: 900;
+	letter-spacing: -0.035em;
+}
+
+.mnx-discover-intro p {
+	max-width: 54rem;
+	margin: 0;
+	color: var(--color-secondary);
+	font-size: 0.92rem;
+	line-height: 1.8;
+}
+
 .search-background {
 	width: 100%;
 	height: 20rem;
