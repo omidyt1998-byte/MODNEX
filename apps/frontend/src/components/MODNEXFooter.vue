@@ -1,9 +1,14 @@
 <script setup lang="ts">
-import { defineMessages, useVIntl } from '@modrinth/ui'
+import { defineMessages, injectI18n, useVIntl } from '@modrinth/ui'
 
 import MODNEXLogo from '~/components/MODNEXLogo.vue'
 
 const { formatMessage } = useVIntl()
+const { locale, setLocale } = injectI18n()
+
+function toggleLocale() {
+	void setLocale(locale.value === 'fa-IR' ? 'en-US' : 'fa-IR')
+}
 
 const messages = defineMessages({
 	mods: { id: 'modnex.footer.mods', defaultMessage: 'Mods' },
@@ -45,14 +50,6 @@ const messages = defineMessages({
 		id: 'modnex.footer.sign-up',
 		defaultMessage: 'Create an account',
 	},
-	launcher: {
-		id: 'modnex.footer.launcher',
-		defaultMessage: 'Modrinth App',
-	},
-	hosting: {
-		id: 'modnex.footer.hosting',
-		defaultMessage: 'Server hosting',
-	},
 	news: {
 		id: 'modnex.footer.news',
 		defaultMessage: 'News',
@@ -67,7 +64,7 @@ const messages = defineMessages({
 	},
 	api: {
 		id: 'modnex.footer.api',
-		defaultMessage: 'Modrinth API documentation',
+		defaultMessage: 'Upstream API documentation (Modrinth)',
 	},
 	disclaimer: {
 		id: 'modnex.footer.disclaimer',
@@ -110,8 +107,6 @@ const year = new Date().getFullYear()
 			</div>
 			<div class="mnx-footer__column">
 				<h3>{{ formatMessage(messages.tools) }}</h3>
-				<NuxtLink to="/app">{{ formatMessage(messages.launcher) }}</NuxtLink>
-				<NuxtLink to="/hosting">{{ formatMessage(messages.hosting) }}</NuxtLink>
 				<NuxtLink to="/discover">{{ formatMessage(messages.discover) }}</NuxtLink>
 			</div>
 			<div class="mnx-footer__column">
@@ -125,6 +120,10 @@ const year = new Date().getFullYear()
 		<div class="mnx-footer__bottom">
 			<span>© {{ year }} MODNEX · {{ formatMessage(messages.poweredBy) }}</span>
 			<span>{{ formatMessage(messages.disclaimer) }}</span>
+			<button class="mnx-language-toggle" type="button" @click="toggleLocale">
+				{{ locale === 'fa-IR' ? 'English' : 'فارسی' }}
+			</button>
 		</div>
+		<div class="mnx-footer__signature" aria-label="Created by OMIDXYT">BY OMIDXYT</div>
 	</footer>
 </template>
