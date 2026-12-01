@@ -42,7 +42,7 @@ export default defineNuxtPlugin(async () => {
 
 		keybinds.value.handle(event, {
 			scope: 'global',
-			officialUrl: `${String(config.public.siteUrl).replace(/\\/+$/, '')}${pathAndSearch}`,
+			officialUrl: `${String(config.public.siteUrl).replace(/\/+$/, '')}${pathAndSearch}`,
 			alternativeUrl: alternativeOrigin ? `${alternativeOrigin}${pathAndSearch}` : '',
 			notifyCopied,
 		})
