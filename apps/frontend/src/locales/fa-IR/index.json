@@ -478,5 +478,41 @@
   },
   "auth.sign-up.title": {
     "message": "ثبت‌نام"
+  },
+  "modnex.news.status": {
+    "message": "به‌زودی"
+  },
+  "modnex.news.title": {
+    "message": "اخبار MODNEX"
+  },
+  "modnex.news.description": {
+    "message": "بخش اخبار MODNEX در حال آماده‌سازی است. در این قسمت به‌روزرسانی‌های محصول، رویدادهای جامعه و اطلاعیه‌های مهم منتشر خواهند شد."
+  },
+  "modnex.news.explore": {
+    "message": "کشف پروژه‌های ماینکرفت"
+  },
+  "modnex.changelog.status": {
+    "message": "در حال توسعه"
+  },
+  "modnex.changelog.title": {
+    "message": "تغییرات MODNEX"
+  },
+  "modnex.changelog.description": {
+    "message": "یادداشت‌های انتشار پس از ارائه نسخه‌های مستقل MODNEX در اینجا منتشر می‌شوند. تغییرات پلتفرم‌های دیگر را به‌عنوان تغییرات خودمان بازنشر نمی‌کنیم."
+  },
+  "modnex.changelog.back": {
+    "message": "بازگشت به اخبار MODNEX"
+  },
+  "modnex.hosting.status": {
+    "message": "هنوز ارائه نمی‌شود"
+  },
+  "modnex.hosting.title": {
+    "message": "میزبانی سرور MODNEX"
+  },
+  "modnex.hosting.description": {
+    "message": "MODNEX در حال حاضر سرویس پولی میزبانی سرور اختصاصی ارائه نمی‌کند. تا زمان توسعه سرویس‌های خودمان، می‌توانی سرورهای عمومی جامعه ماینکرفت را جست‌وجو کنی."
+  },
+  "modnex.hosting.explore": {
+    "message": "کشف سرورهای جامعه"
   }
 }
