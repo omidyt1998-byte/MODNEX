@@ -118,7 +118,6 @@ import {
 	injectModrinthClient,
 	injectNotificationManager,
 	NewModal,
-	ServersPromo,
 	SplitButton,
 	truncatedTooltip,
 	useDebugLogger,
