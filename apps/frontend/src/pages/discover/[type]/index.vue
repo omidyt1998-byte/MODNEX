@@ -40,7 +40,6 @@ import { computed, ref, watch } from 'vue'
 import type { LocationQueryRaw } from 'vue-router'
 
 import MODNEXAnimatedLogo from '~/components/MODNEXAnimatedLogo.vue'
-import AdPlaceholder from '~/components/ui/AdPlaceholder.vue'
 import { projectQueryOptions, warmProjectCheckCaches } from '~/composables/queries/project'
 import { versionQueryOptions } from '~/composables/queries/version'
 import { useDiscoverProjectTypeLinks } from '~/composables/use-discover-project-type-links'
@@ -676,11 +675,7 @@ const { isStuck: isInstallHeaderStuck } = useStickyObserver(
 			:class="cosmetics.rightSearchLayout ? 'lg:order-2' : 'lg:order-1'"
 			:aria-label="formatMessage(commonMessages.filtersLabel)"
 		>
-			<BrowseSidebar>
-				<template #prepend>
-					<AdPlaceholder v-if="!auth.user && !serverData" />
-				</template>
-			</BrowseSidebar>
+			<BrowseSidebar />
 		</aside>
 	</div>
 
