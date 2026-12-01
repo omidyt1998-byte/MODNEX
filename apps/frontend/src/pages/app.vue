@@ -30,7 +30,7 @@ import {
 import ATLauncher from '~/assets/images/external/atlauncher.svg?component'
 import CurseForge from '~/assets/images/external/curseforge.svg?component'
 import PrismIcon from '~/assets/images/external/prism.svg?component'
-import LogoAnimated from '~/components/brand/LogoAnimated.vue'
+import MODNEXAnimatedLogo from '~/components/MODNEXAnimatedLogo.vue'
 import LatestNewsRow from '~/components/ui/news/LatestNewsRow.vue'
 import { homePageProjects } from '~/generated/state.json'
 
@@ -745,7 +745,7 @@ useSeoMeta({
 				</div>
 				<div class="feature gradient-border website">
 					<div class="icon-logo">
-						<LogoAnimated class="icon" />
+						<MODNEXAnimatedLogo class="icon" />
 					</div>
 					<div class="ellipsis" />
 					<div class="projects-showcase">
@@ -786,7 +786,7 @@ useSeoMeta({
 					</div>
 					<div class="inner-circle circle">
 						<div class="icon-logo">
-							<LogoAnimated class="icon" />
+							<MODNEXAnimatedLogo class="icon" />
 						</div>
 						<div class="launcher-badge top-left">
 							<img
