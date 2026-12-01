@@ -474,7 +474,7 @@ const messages = defineMessages({
 .oauth-provider-last-sign-in-badge {
 	position: absolute;
 	top: -0.75rem;
-	right: 0.25rem;
+	inset-inline-end: 0.25rem;
 	z-index: 1;
 	border-radius: 9999px;
 	background-color: var(--surface-3);
