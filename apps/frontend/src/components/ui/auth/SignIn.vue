@@ -141,6 +141,9 @@
 							formatMessage(addingAccount ? messages.launcherReauthTitle : messages.signInWithLabel)
 						}}
 					</div>
+					<p class="text-center text-sm leading-6 text-secondary">
+						{{ formatMessage(messages.authProviderNotice) }}
+					</p>
 
 					<section class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
 						<ButtonLink
@@ -412,11 +415,16 @@ const messages = defineMessages({
 	},
 	signInWithLabel: {
 		id: 'auth.sign-in.sign-in-with',
-		defaultMessage: 'Sign into Modrinth',
+		defaultMessage: 'Sign in to MODNEX',
+	},
+	authProviderNotice: {
+		id: 'auth.sign-in.provider-notice',
+		defaultMessage:
+			'Authentication is securely handled by the official Modrinth account service. Use your existing Modrinth account to sign in to MODNEX.',
 	},
 	launcherReauthTitle: {
 		id: 'auth.sign-in.launcher.reauthenticate.title',
-		defaultMessage: 'Sign into Modrinth App',
+		defaultMessage: 'Verify your MODNEX account',
 	},
 	useDifferentAccount: {
 		id: 'auth.sign-in.reauthenticate.use-different-account',
@@ -424,7 +432,7 @@ const messages = defineMessages({
 	},
 	chooseAccountLabel: {
 		id: 'auth.sign-in.choose-account',
-		defaultMessage: 'Choose an account to use in Modrinth App',
+		defaultMessage: 'Choose an account for MODNEX',
 	},
 	addAccountLabel: {
 		id: 'auth.sign-in.add-account',
