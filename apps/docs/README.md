@@ -1,7 +1,4 @@
-<picture>
-	<source media="(prefers-color-scheme: light)" srcset="../../.github/assets/docs_cover_light.png">
-	<img alt="Modrinth Docs Cover" src="../../.github/assets/docs_cover.png">
-</picture>
+![MODNEX](../../.github/assets/modnex-cover.svg)
 
 # Modrinth Documentation
 
