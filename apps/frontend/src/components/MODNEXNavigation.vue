@@ -57,7 +57,7 @@ const projectPathPrefixes: Record<string, string[]> = {
 	'/discover/resourcepacks': ['/resourcepack/'],
 	'/discover/datapacks': ['/datapack/'],
 	'/discover/plugins': ['/plugin/'],
-	'/discover/servers': ['/server/'],
+	'/discover/servers': ['/server/', '/servers/'],
 }
 
 const isCategoryActive = (path: string) =>
