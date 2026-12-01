@@ -249,76 +249,6 @@
 								</IconButton>
 							</div>
 
-							<Tooltip
-								v-if="
-									showProjectHeaderCreateServerAction && flags.showProjectPageCreateServersTooltip
-								"
-								theme="dismissable-prompt"
-								class="inline-flex"
-								open
-								placement="bottom-start"
-							>
-								<ButtonLink
-									v-tooltip="formatMessage(messages.createServerTooltip)"
-									size="xl"
-									:to="projectHeaderCreateServerTo"
-									:aria-label="formatMessage(messages.serversPromoTitle)"
-									class="!w-12 !rounded-full !px-0"
-									@click="dismissProjectHeaderCreateServerPrompt"
-								>
-									<ServerPlusIcon />
-								</ButtonLink>
-								<template #popper>
-									<div class="grid max-w-[18rem] gap-2">
-										<div class="flex items-center justify-between gap-4">
-											<div class="flex items-center gap-2">
-												<h3 class="m-0 text-base font-bold text-contrast">
-													{{ formatMessage(messages.serversPromoTitle) }}
-												</h3>
-												<span
-													class="rounded-full bg-brand-highlight px-2 py-0.5 text-xs font-bold text-brand"
-												>
-													{{ formatMessage(commonMessages.newBadge) }}
-												</span>
-											</div>
-											<IconButton
-												v-tooltip="formatMessage(messages.dontShowAgain)"
-												class="!size-6"
-												size="xs"
-												:label="formatMessage(messages.dontShowAgain)"
-												@click="dismissProjectHeaderCreateServerPrompt"
-											>
-												<XIcon aria-hidden="true" />
-											</IconButton>
-										</div>
-										<p class="m-0 text-sm font-medium leading-tight text-secondary">
-											{{ formatMessage(messages.serversPromoDescription) }}
-										</p>
-										<p class="m-0 text-sm font-semibold text-contrast">
-											<IntlFormatted
-												:message-id="messages.serversPromoPricing"
-												:values="{ price: formatPrice(500, 'USD', true) }"
-											>
-												<template #small="{ children }">
-													<small><component :is="() => children" /></small>
-												</template>
-											</IntlFormatted>
-										</p>
-									</div>
-								</template>
-							</Tooltip>
-							<ButtonLink
-								v-else-if="showProjectHeaderCreateServerAction"
-								v-tooltip="formatMessage(messages.createServerTooltip)"
-								size="xl"
-								:to="projectHeaderCreateServerTo"
-								:aria-label="formatMessage(messages.serversPromoTitle)"
-								class="!w-12 !rounded-full !px-0"
-								@click="dismissProjectHeaderCreateServerPrompt"
-							>
-								<ServerPlusIcon />
-							</ButtonLink>
-
 							<ClientOnly>
 								<IconButton
 									v-if="auth.user"
@@ -582,7 +512,6 @@ import {
 	ReportIcon,
 	ScaleIcon,
 	SearchIcon,
-	ServerPlusIcon,
 	SettingsIcon,
 	XIcon,
 } from '@modrinth/assets'
@@ -604,7 +533,6 @@ import {
 	IconButton,
 	injectModrinthClient,
 	injectNotificationManager,
-	IntlFormatted,
 	NavTabs,
 	OpenInAppModal,
 	PageHeader,
@@ -624,9 +552,7 @@ import {
 	provideProjectPageContext,
 	SelectedProjectsFloatingBar,
 	TeleportOverflowMenu,
-	Tooltip,
 	useDebugLogger,
-	useFormatPrice,
 	useRelativeTime,
 	useStickyObserver,
 	useVIntl,
@@ -715,7 +641,6 @@ const cosmetics = useCosmetics()
 const formatRelativeTime = useRelativeTime()
 
 const { formatMessage } = useVIntl()
-const formatPrice = useFormatPrice()
 
 const debug = useDebugLogger('DownloadModal')
 
@@ -773,14 +698,6 @@ const messages = defineMessages({
 	changelogTab: {
 		id: 'project.navigation.changelog',
 		defaultMessage: 'Changelog',
-	},
-	createServer: {
-		id: 'project.actions.create-server',
-		defaultMessage: 'Create a server',
-	},
-	createServerTooltip: {
-		id: 'project.actions.create-server-tooltip',
-		defaultMessage: 'Create a server',
 	},
 	createNewCollection: {
 		id: 'project.collections.create-new',
@@ -933,18 +850,6 @@ const messages = defineMessages({
 	modpackArchiveWarningDescription: {
 		id: 'project.modpack-archive-warning.description',
 		defaultMessage: 'Importing this .mrpack might be broken.',
-	},
-	serversPromoDescription: {
-		id: 'project.actions.servers-promo.description',
-		defaultMessage: 'Modrinth Hosting is the easiest way to play with your friends without hassle!',
-	},
-	serversPromoPricing: {
-		id: 'project.actions.servers-promo.pricing',
-		defaultMessage: 'Starting at {price}<small> / month</small>',
-	},
-	serversPromoTitle: {
-		id: 'project.actions.servers-promo.title',
-		defaultMessage: 'Create a server',
 	},
 	versionsTab: {
 		id: 'project.versions.title',
@@ -1877,11 +1782,6 @@ const description = computed(() => {
 	return `${project.value.description} - Download the Minecraft ${projectTypeDisplay.value} ${project.value.title}${byLine} on Modrinth`
 })
 
-const canCreateServerFrom = computed(() => {
-	if (!project.value) return false
-	return project.value.project_type === 'modpack' && project.value.server_side !== 'unsupported'
-})
-
 const projectSearchUrl = computed(
 	() => `/discover/${isServerProject.value ? 'servers' : `${project.value?.project_type}s`}`,
 )
@@ -1925,13 +1825,6 @@ const settingsBackDestination = computed(() => {
 const projectHeaderPrimaryColor = computed(() =>
 	currentMember.value || route.name === 'type-project-version-version' ? 'standard' : 'brand',
 )
-const showProjectHeaderCreateServerAction = computed(
-	() => canCreateServerFrom.value && flags.value.showProjectPageQuickServerButton,
-)
-const projectHeaderCreateServerTo = computed(() =>
-	project.value ? `/hosting?project=${project.value.id}#plan` : '/hosting',
-)
-
 const MRPACK_ARCHIVE_WARNING_START = new Date('2026-08-10T17:00:00.000Z').getTime()
 const MRPACK_ARCHIVE_WARNING_END = new Date('2026-08-13T20:00:00.000Z').getTime()
 const hasModpackArchiveInWarningWindow = computed(() =>
@@ -2177,11 +2070,6 @@ function handleProjectHeaderPrimary(event) {
 	} else {
 		downloadModal.value?.show(event)
 	}
-}
-
-function dismissProjectHeaderCreateServerPrompt() {
-	flags.value.showProjectPageCreateServersTooltip = false
-	saveFeatureFlags()
 }
 
 function followProjectFromHeader() {
