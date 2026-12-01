@@ -15,14 +15,6 @@ const API_CLIENT_SOURCE = fileURLToPath(
 	new URL('../../packages/api-client/src/index.ts', import.meta.url),
 )
 
-const preloadedFonts = [
-	'inter/Inter-Regular.woff2',
-	'inter/Inter-Medium.woff2',
-	'inter/Inter-SemiBold.woff2',
-	'inter/Inter-Bold.woff2',
-]
-
-
 export default defineNuxtConfig({
 	srcDir: 'src/',
 	alias: {
@@ -33,21 +25,11 @@ export default defineNuxtConfig({
 		buildAssetsDir: '/_assets/',
 		head: {
 			htmlAttrs: {
-				lang: 'en-US',
-				dir: 'ltr',
+				lang: 'fa-IR',
+				dir: 'rtl',
 			},
 			title: 'MODNEX — Minecraft Mods & Modpacks',
 			link: [
-				// The type is necessary because the linter can't always compare this very nested/complex type on itself
-				...preloadedFonts.map((font): object => {
-					return {
-						rel: 'preload',
-						href: `https://cdn.modrinth.com/fonts/${font}?v=3.19`,
-						as: 'font',
-						type: 'font/woff2',
-						crossorigin: 'anonymous',
-					}
-				}),
 				{
 					rel: 'icon',
 					type: 'image/svg+xml',
