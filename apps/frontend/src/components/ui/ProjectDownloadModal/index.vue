@@ -403,7 +403,7 @@ const messages = defineMessages({
 	},
 	downloadWithDependencies: {
 		id: 'project.download.download-with-dependencies',
-		defaultMessage: 'Download with deps',
+		defaultMessage: 'Download with dependencies',
 	},
 	downloadWithRecommended: {
 		id: 'project.download.download-with-recommended',
@@ -420,6 +420,14 @@ const messages = defineMessages({
 	downloadZipFailedText: {
 		id: 'project.download.zip-failed-text',
 		defaultMessage: 'One or more files could not be downloaded. Please try again.',
+	},
+	downloadCenterLabel: {
+		id: 'project.download.center-label',
+		defaultMessage: 'MODNEX Download Center',
+	},
+	downloadCenterDescription: {
+		id: 'project.download.center-description',
+		defaultMessage: 'Choose a compatible Minecraft version and loader, then download the project and its required dependencies.',
 	},
 })
 
