@@ -26,7 +26,7 @@
 			<ModrinthPlusIcon class="h-8 w-max text-contrast" />
 			<h1 class="m-0 text-[4rem]">Support creators and go ad-free</h1>
 			<p class="m-0 mb-4 text-[18px] leading-relaxed">
-				Subscribe to Modrinth Plus to go ad-free, support Modrinth's development, and get an
+				Subscribe to MODNEX+ to go ad-free, support Modrinth's development, and get an
 				exclusive profile badge! Half your subscription goes directly to Modrinth creators. Cancel
 				anytime.
 			</p>
@@ -68,7 +68,7 @@
 		</div>
 	</div>
 	<div class="perks-hero">
-		<h2>What you get with Modrinth Plus!</h2>
+		<h2>What you get with MODNEX+!</h2>
 		<div class="mt-8 grid max-w-screen-lg gap-8 lg:grid-cols-3">
 			<div class="flex flex-col gap-4 rounded-xl bg-bg-raised p-4">
 				<HeartIcon class="h-8 w-8 text-purple" />
@@ -112,9 +112,9 @@ import { hasActiveMidas } from '~/utils/user-membership.ts'
 const { addNotification } = injectNotificationManager()
 const formatPrice = useFormatPrice()
 
-const title = 'Subscribe to Modrinth Plus!'
+const title = 'Subscribe to MODNEX+!'
 const description =
-	"Subscribe to Modrinth Plus to go ad-free, support Modrinth's development, and get an exclusive profile badge! Half your subscription goes directly to Modrinth creators."
+	"Subscribe to MODNEX+ to go ad-free, support Modrinth's development, and get an exclusive profile badge! Half your subscription goes directly to Modrinth creators."
 
 useSeoMeta({
 	title,
