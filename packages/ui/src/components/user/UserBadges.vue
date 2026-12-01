@@ -181,7 +181,7 @@ const BADGES = [
 		icon: PlusBadge,
 		name: defineMessage({
 			id: 'user.profile.badge.plus.name',
-			defaultMessage: 'Modrinth+ Member',
+			defaultMessage: 'MODNEX+ Member',
 		}),
 		about: [
 			defineMessage({
