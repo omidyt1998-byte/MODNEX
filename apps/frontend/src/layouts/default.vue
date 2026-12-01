@@ -534,14 +534,11 @@ import {
 	BookOpenIcon,
 	BoxIcon,
 	BoxPlusIcon,
-	BracesIcon,
 	ChartIcon,
 	CollectionPlusIcon,
-	CompassIcon,
 	CurrencyIcon,
 	DropdownIcon,
 	FileSearchCornerIcon,
-	GlassesIcon,
 	GlobeIcon,
 	HamburgerIcon,
 	HashIcon,
@@ -554,9 +551,6 @@ import {
 	MoonIcon,
 	OrganizationIcon,
 	OrganizationPlusIcon,
-	PackageOpenIcon,
-	PaintbrushIcon,
-	PlugIcon,
 	PlusIcon,
 	ReportIcon,
 	ScaleIcon,
@@ -578,7 +572,6 @@ import {
 	Button,
 	ButtonLink,
 	commonMessages,
-	commonProjectTypeCategoryMessages,
 	commonSettingsMessages,
 	createHostingIntercomIdentityKey,
 	defineMessages,
@@ -1128,13 +1121,6 @@ const userMenuOptions = computed(() => {
 	return options
 })
 
-const isDiscovering = computed(
-	() => route.name && route.name.startsWith('discover-') && !route.query.sid,
-)
-
-const isDiscoveringSubpage = computed(
-	() => route.name && route.name.startsWith('type-project') && !route.query.sid,
-)
 
 const isRussia = computed(() => country.value === 'ru')
 
