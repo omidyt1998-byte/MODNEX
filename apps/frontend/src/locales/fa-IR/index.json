@@ -907,5 +907,26 @@
   },
   "modnex.description.translation-error": {
     "message": "ترجمه موقتاً در دسترس نیست. لطفاً دوباره تلاش کن."
+  },
+  "modnex.nav.mods-description": {
+    "message": "تغییرات گیم‌پلی، ابزارهای کاربردی و قابلیت‌های تازه"
+  },
+  "modnex.nav.modpacks-description": {
+    "message": "مجموعه‌های گزینش‌شده و تجربه‌های کامل بازی"
+  },
+  "modnex.nav.shaders-description": {
+    "message": "نورپردازی، اتمسفر و جلوه‌های بصری تازه"
+  },
+  "modnex.nav.resourcepacks-description": {
+    "message": "بافت‌ها، صداها و سبک‌های بصری"
+  },
+  "modnex.nav.datapacks-description": {
+    "message": "شخصی‌سازی دنیا با قابلیت‌های مبتنی بر داده"
+  },
+  "modnex.nav.plugins-description": {
+    "message": "گسترش و شخصی‌سازی گیم‌پلی سرورها"
+  },
+  "modnex.nav.servers-description": {
+    "message": "پیداکردن انجمن‌ها و سرورهای چندنفره"
   }
 }
