@@ -35,9 +35,10 @@ export default defineNuxtConfig({
 		buildAssetsDir: '/_assets/',
 		head: {
 			htmlAttrs: {
-				lang: 'en',
+				lang: 'en-US',
+				dir: 'ltr',
 			},
-			title: 'Modrinth',
+			title: 'MODNEX — Minecraft Mods & Modpacks',
 			link: [
 				// The type is necessary because the linter can't always compare this very nested/complex type on itself
 				...preloadedFonts.map((font): object => {
@@ -50,13 +51,25 @@ export default defineNuxtConfig({
 					}
 				}),
 				{
+					rel: 'icon',
+					type: 'image/svg+xml',
+					href: '/brand/modnex-icon.svg',
+				},
+				{
 					rel: 'search',
 					type: 'application/opensearchdescription+xml',
 					href: '/opensearch.xml',
-					title: 'Modrinth mods',
+					title: 'MODNEX mods',
 				},
 			],
 		},
+		meta: [
+			{ name: 'theme-color', content: '#080b14' },
+			{
+				name: 'description',
+				content: 'Discover Minecraft mods, modpacks, shaders, resource packs and more on MODNEX.',
+			},
+		],
 	},
 	vite: {
 		css: {
