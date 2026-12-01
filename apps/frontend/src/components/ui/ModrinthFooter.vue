@@ -20,7 +20,7 @@ import {
 } from '@modrinth/ui'
 import { commonSettingsMessages } from '@modrinth/ui/src/utils/common-messages.js'
 
-import TextLogo from '~/components/brand/TextLogo.vue'
+import MODNEXLogo from '~/components/MODNEXLogo.vue'
 
 const flags = useFeatureFlags()
 const { formatMessage } = useVIntl()
@@ -280,7 +280,7 @@ function developerModeIncrement() {
 							@click="developerModeIncrement()"
 						>
 							<span class="inline-flex">
-								<TextLogo aria-hidden="true" class="text-logo h-6 w-auto text-contrast lg:h-8" />
+								<MODNEXLogo aria-hidden="true" class="text-logo h-6 w-auto text-contrast lg:h-8" />
 							</span>
 						</Button>
 						<ButtonLink
