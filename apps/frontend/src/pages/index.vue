@@ -250,18 +250,33 @@
 					</div>
 					<div class="blob-demonstration gradient-border">
 						<div class="launcher-view">
-							<img
-								v-if="$theme.active === 'light'"
-								src="https://cdn.modrinth.com/landing-new/launcher-light.webp"
-								:alt="formatMessage(messages.launcherGraphicAlt)"
-								class="minecraft-screen"
-							/>
-							<img
-								v-else
-								src="https://cdn.modrinth.com/landing-new/launcher.webp"
-								:alt="formatMessage(messages.launcherGraphicAlt)"
-								class="minecraft-screen"
-							/>
+							<div class="minecraft-screen modnex-launcher-screen" role="img" :aria-label="formatMessage(messages.launcherGraphicAlt)">
+								<div class="modnex-launcher-window">
+									<div class="modnex-launcher-topbar">
+										<span class="modnex-launcher-wordmark">MODNEX</span>
+										<span class="modnex-launcher-status"><i></i> ONLINE</span>
+									</div>
+									<div class="modnex-launcher-body">
+										<aside class="modnex-launcher-sidebar">
+											<span class="active">DISCOVER</span>
+											<span>LIBRARY</span>
+											<span>INSTANCES</span>
+											<span>SETTINGS</span>
+										</aside>
+										<div class="modnex-launcher-content">
+											<div class="modnex-launcher-heading">
+												<small>YOUR NEXT ADVENTURE</small>
+												<strong>Explore new worlds.</strong>
+											</div>
+											<div class="modnex-launcher-projects">
+												<div class="modnex-launcher-project modnex-launcher-project--blue"><i></i><b>Skybound</b><small>MODPACK · 1.21</small></div>
+												<div class="modnex-launcher-project modnex-launcher-project--violet"><i></i><b>Beyond</b><small>MODPACK · FABRIC</small></div>
+												<div class="modnex-launcher-project modnex-launcher-project--cyan"><i></i><b>Wildlands</b><small>ADVENTURE · 1.20</small></div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
 							<div class="launcher-graphics">
 								<a
 									rel="noopener"
@@ -277,7 +292,7 @@
 									class="graphic gradient-border text-brand"
 									:aria-label="formatMessage(messages.modrinthAppLabel)"
 								>
-									<ModrinthIcon aria-hidden="true" />
+									<MODNEXLogo aria-hidden="true" class="h-10 w-auto" />
 								</nuxt-link>
 								<a
 									rel="noopener"
@@ -490,6 +505,7 @@ import {
 import { ref } from 'vue'
 
 import MODNEXAnimatedLogo from '~/components/MODNEXAnimatedLogo.vue'
+import MODNEXLogo from '~/components/MODNEXLogo.vue'
 
 import ATLauncherLogo from '~/assets/images/external/atlauncher.svg?component'
 import PrismLauncherLogo from '~/assets/images/external/prism.svg?component'
@@ -1700,5 +1716,218 @@ const creatorFeatureMessages = defineMessages({
 			}
 		}
 	}
+
+
+				.modnex-launcher-screen {
+					display: flex;
+					align-items: stretch;
+					padding: 1.1rem;
+					overflow: hidden;
+					background:
+						radial-gradient(ellipse at 14% 12%, rgba(57, 184, 255, 0.2), transparent 48%),
+						radial-gradient(ellipse at 84% 90%, rgba(155, 114, 255, 0.18), transparent 48%),
+						linear-gradient(145deg, #0d1424 0%, #080b14 100%);
+					border: 1px solid rgba(95, 170, 230, 0.24);
+					box-shadow: inset 0 0 2.5rem rgba(57, 184, 255, 0.06);
+				}
+
+				.modnex-launcher-window {
+					display: flex;
+					flex-direction: column;
+					width: 100%;
+					min-width: 0;
+					gap: 0.75rem;
+				}
+
+				.modnex-launcher-topbar {
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					gap: 0.75rem;
+					min-height: 1.55rem;
+				}
+
+				.modnex-launcher-wordmark {
+					color: #f4f7ff;
+					font-size: clamp(0.7rem, 1.5vw, 1rem);
+					font-weight: 900;
+					letter-spacing: 0.22em;
+				}
+
+				.modnex-launcher-status {
+					display: inline-flex;
+					align-items: center;
+					gap: 0.38rem;
+					color: #9aa8c2;
+					font-size: 0.55rem;
+					font-weight: 800;
+					letter-spacing: 0.12em;
+
+					i {
+						width: 0.42rem;
+						height: 0.42rem;
+						border-radius: 50%;
+						background: #42e7d5;
+						box-shadow: 0 0 0.6rem rgba(66, 231, 213, 0.75);
+					}
+				}
+
+				.modnex-launcher-body {
+					display: grid;
+					grid-template-columns: minmax(4.3rem, 0.27fr) minmax(0, 1fr);
+					flex: 1;
+					min-height: 0;
+					gap: 0.85rem;
+				}
+
+				.modnex-launcher-sidebar {
+					display: flex;
+					flex-direction: column;
+					gap: 0.45rem;
+					padding: 0.65rem 0.45rem;
+					border: 1px solid rgba(157, 181, 220, 0.11);
+					border-radius: 0.7rem;
+					background: rgba(15, 23, 40, 0.72);
+
+					span {
+						padding: 0.45rem 0.4rem;
+						border-radius: 0.35rem;
+						color: #8d9cb6;
+						font-size: clamp(0.38rem, 0.8vw, 0.55rem);
+						font-weight: 800;
+						letter-spacing: 0.04em;
+						white-space: nowrap;
+					}
+
+					.active {
+						background: rgba(57, 184, 255, 0.15);
+						color: #8fdbff;
+					}
+				}
+
+				.modnex-launcher-content {
+					display: flex;
+					min-width: 0;
+					flex-direction: column;
+					justify-content: center;
+					gap: 0.75rem;
+				}
+
+				.modnex-launcher-heading {
+					display: flex;
+					flex-direction: column;
+					gap: 0.25rem;
+
+					small {
+						color: #42e7d5;
+						font-size: clamp(0.4rem, 0.8vw, 0.55rem);
+						font-weight: 800;
+						letter-spacing: 0.13em;
+					}
+
+					strong {
+						color: #f4f7ff;
+						font-size: clamp(0.85rem, 2vw, 1.5rem);
+						line-height: 1.1;
+					}
+				}
+
+				.modnex-launcher-projects {
+					display: grid;
+					grid-template-columns: repeat(3, minmax(0, 1fr));
+					gap: 0.5rem;
+				}
+
+				.modnex-launcher-project {
+					position: relative;
+					display: flex;
+					min-width: 0;
+					min-height: 5.2rem;
+					flex-direction: column;
+					justify-content: flex-end;
+					gap: 0.2rem;
+					overflow: hidden;
+					padding: 0.55rem;
+					border: 1px solid rgba(255, 255, 255, 0.12);
+					border-radius: 0.65rem;
+					background: linear-gradient(155deg, rgba(57, 184, 255, 0.34), rgba(11, 17, 30, 0.94));
+
+					&:before {
+						position: absolute;
+						inset: 0;
+						content: '';
+						background: radial-gradient(circle at 72% 24%, rgba(255, 255, 255, 0.22), transparent 42%);
+					}
+
+					i {
+						position: absolute;
+						top: 0.55rem;
+						right: 0.55rem;
+						width: 1rem;
+						height: 1rem;
+						border: 1px solid rgba(255, 255, 255, 0.28);
+						border-radius: 0.3rem;
+						background: rgba(255, 255, 255, 0.12);
+					}
+
+					b,
+					small {
+						position: relative;
+						z-index: 1;
+						display: block;
+						max-width: 100%;
+						overflow: hidden;
+						text-overflow: ellipsis;
+						white-space: nowrap;
+					}
+
+					b {
+						color: #f4f7ff;
+						font-size: clamp(0.5rem, 1vw, 0.7rem);
+					}
+
+					small {
+						color: #a9b5ca;
+						font-size: clamp(0.34rem, 0.65vw, 0.45rem);
+						font-weight: 700;
+						letter-spacing: 0.07em;
+					}
+				}
+
+				.modnex-launcher-project--violet {
+					background: linear-gradient(155deg, rgba(155, 114, 255, 0.42), rgba(11, 17, 30, 0.94));
+				}
+
+				.modnex-launcher-project--cyan {
+					background: linear-gradient(155deg, rgba(66, 231, 213, 0.3), rgba(11, 17, 30, 0.94));
+				}
+
+				@media screen and (max-width: 520px) {
+					.modnex-launcher-screen {
+						padding: 0.65rem;
+					}
+
+					.modnex-launcher-body {
+						grid-template-columns: 3.6rem minmax(0, 1fr);
+						gap: 0.5rem;
+					}
+
+					.modnex-launcher-sidebar {
+						padding: 0.3rem;
+						span {
+							font-size: 0.38rem;
+							padding: 0.35rem 0.2rem;
+						}
+					}
+
+					.modnex-launcher-projects {
+						gap: 0.25rem;
+					}
+
+					.modnex-launcher-project {
+						min-height: 4.1rem;
+						padding: 0.3rem;
+					}
+				}
 
 </style>
