@@ -571,5 +571,77 @@
   },
   "form.placeholder.country": {
     "message": "کشور را انتخاب کنید"
+  },
+  "project-type.datapack.category": {
+    "message": "دیتاپک‌ها"
+  },
+  "project-type.mod.category": {
+    "message": "مودها"
+  },
+  "project-type.modpack.category": {
+    "message": "مودپک‌ها"
+  },
+  "project-type.plugin.category": {
+    "message": "پلاگین‌ها"
+  },
+  "project-type.resourcepack.category": {
+    "message": "ریسورس‌پک‌ها"
+  },
+  "project-type.shader.category": {
+    "message": "شیدرها"
+  },
+  "project-type.server.category": {
+    "message": "سرورها"
+  },
+  "project-type.project.category": {
+    "message": "پروژه‌ها"
+  },
+  "project-type.datapack.capital": {
+    "message": "{count, plural, one {دیتاپک} other {دیتاپک‌ها}}"
+  },
+  "project-type.mod.capital": {
+    "message": "{count, plural, one {مود} other {مودها}}"
+  },
+  "project-type.modpack.capital": {
+    "message": "{count, plural, one {مودپک} other {مودپک‌ها}}"
+  },
+  "project-type.plugin.capital": {
+    "message": "{count, plural, one {پلاگین} other {پلاگین‌ها}}"
+  },
+  "project-type.resourcepack.capital": {
+    "message": "{count, plural, one {ریسورس‌پک} other {ریسورس‌پک‌ها}}"
+  },
+  "project-type.shader.capital": {
+    "message": "{count, plural, one {شیدر} other {شیدرها}}"
+  },
+  "project-type.server.capital": {
+    "message": "{count, plural, one {سرور} other {سرورها}}"
+  },
+  "project-type.project.capital": {
+    "message": "{count, plural, one {پروژه} other {پروژه‌ها}}"
+  },
+  "project-type.datapack.lowercase": {
+    "message": "{count, plural, one {دیتاپک} other {دیتاپک‌ها}}"
+  },
+  "project-type.mod.lowercase": {
+    "message": "{count, plural, one {مود} other {مودها}}"
+  },
+  "project-type.modpack.lowercase": {
+    "message": "{count, plural, one {مودپک} other {مودپک‌ها}}"
+  },
+  "project-type.plugin.lowercase": {
+    "message": "{count, plural, one {پلاگین} other {پلاگین‌ها}}"
+  },
+  "project-type.resourcepack.lowercase": {
+    "message": "{count, plural, one {ریسورس‌پک} other {ریسورس‌پک‌ها}}"
+  },
+  "project-type.shader.lowercase": {
+    "message": "{count, plural, one {شیدر} other {شیدرها}}"
+  },
+  "project-type.server.lowercase": {
+    "message": "{count, plural, one {سرور} other {سرورها}}"
+  },
+  "project-type.project.lowercase": {
+    "message": "{count, plural, one {پروژه} other {پروژه‌ها}}"
   }
 }
