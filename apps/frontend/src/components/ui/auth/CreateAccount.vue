@@ -240,7 +240,7 @@ const messages = defineMessages({
 	infoPanelText: {
 		id: 'auth.create-account.info-panel.text',
 		defaultMessage:
-			'We do not store your date of birth. We only use it during sign-up to validate COPPA compliance.',
+			'The account service uses your date of birth during sign-up to check its age requirements.',
 	},
 	relevantSourceCodeText: {
 		id: 'auth.create-account.info-panel.source-code-link',
