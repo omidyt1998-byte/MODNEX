@@ -59,17 +59,6 @@
 			<Turnstile v-if="globals?.captcha_enabled" :ref="onSetCaptchaRef" v-model="tokenModel" />
 		</section>
 
-		<div
-			class="flex gap-2.5 rounded-2xl border border-solid border-surface-5 bg-surface-3 transition-all hover:brightness-110"
-		>
-			<Checkbox
-				v-model="subscribeModel"
-				class="p-3 text-left leading-snug text-primary transition-all"
-				:label="formatMessage(messages.subscribeLabel)"
-				:description="formatMessage(messages.subscribeLabel)"
-			/>
-		</div>
-
 		<div class="hidden" aria-hidden="true">
 			<input
 				id="create-account-consent"
@@ -100,7 +89,6 @@ import { RightArrowIcon } from '@modrinth/assets'
 import {
 	Admonition,
 	Button,
-	Checkbox,
 	DatePicker,
 	defineMessages,
 	injectNotificationManager,
@@ -132,12 +120,11 @@ const {
 } = defineProps<Props>()
 
 const SOURCE_CODE_URL =
-	'https://github.com/modrinth/code/blob/main/apps/frontend/src/components/ui/auth/CreateAccount.vue'
+	'https://github.com/omidyt1998-byte/MODNEX/blob/modnex/initial-brand-system/apps/frontend/src/components/ui/auth/CreateAccount.vue'
 
 const dateOfBirthModel = defineModel<string | null>('dateOfBirth', { default: '' })
 const usernameModel = defineModel<string>('username', { default: '' })
 const tokenModel = defineModel<string>('token', { default: '' })
-const subscribeModel = defineModel<boolean>('subscribe', { default: false })
 const accountConsent = ref(false)
 
 const maxInputDate = computed(() => `${new Date().getFullYear()}-12-31`)
@@ -244,7 +231,7 @@ const messages = defineMessages({
 	},
 	under13HelperText: {
 		id: 'auth.create-account.date-of-birth.not-meet-age-requirement',
-		defaultMessage: 'You do not meet the age requirement to create an account at Modrinth.',
+		defaultMessage: 'The account service requires users to be over 13 years old.',
 	},
 	ageRequirementWarningTitle: {
 		id: 'auth.create-account.age-requirement.warning-title',
@@ -270,10 +257,6 @@ const messages = defineMessages({
 	securityCheckLabel: {
 		id: 'auth.create-account.security-check.label',
 		defaultMessage: 'Security check',
-	},
-	subscribeLabel: {
-		id: 'auth.create-account.subscribe.label',
-		defaultMessage: 'Keep me updated on the cool things Modrinth is working on via email',
 	},
 	completeSignUpButton: {
 		id: 'auth.create-account.complete-sign-up',
