@@ -41,8 +41,19 @@ const categories = computed(() => [
 ])
 
 const isDiscovering = computed(() => route.path.startsWith('/discover/'))
+const projectPathPrefixes: Record<string, string[]> = {
+	'/discover/mods': ['/mod/', '/plugin/', '/datapack/'],
+	'/discover/modpacks': ['/modpack/'],
+	'/discover/shaders': ['/shader/'],
+	'/discover/resourcepacks': ['/resourcepack/'],
+	'/discover/datapacks': ['/datapack/'],
+	'/discover/plugins': ['/plugin/'],
+	'/discover/servers': ['/server/'],
+}
+
 const isCategoryActive = (path: string) =>
-	route.path === path || route.path.startsWith(path.replace('/discover', ''))
+	route.path.startsWith(path) ||
+	(projectPathPrefixes[path] ?? []).some((prefix) => route.path.startsWith(prefix))
 
 watch(
 	() => route.fullPath,
