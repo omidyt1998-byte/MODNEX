@@ -76,8 +76,9 @@ export function useMCTracker() {
 	}
 
 	const iranian = computed(() => servers.value.filter(server => ['ir', 'iran', 'ایران'].includes(server.country.toLowerCase())))
-	const international = computed(() => servers.value.filter(server => !['ir', 'iran', 'ایران'].includes(server.country.toLowerCase())))
-	return { servers, iranian, international, loading, error, lastUpdated, refresh }
+	const international = computed(() => servers.value.filter(server => !!server.country && !['ir', 'iran', 'ایران'].includes(server.country.toLowerCase())))
+	const unclassified = computed(() => servers.value.filter(server => !server.country))
+	return { servers, iranian, international, unclassified, loading, error, lastUpdated, refresh }
 }
 
 export async function getMCTrackerServer(id: string) {
