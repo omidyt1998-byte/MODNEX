@@ -2,7 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { useMCTracker, type TrackerServer } from '~/composables/use-mctracker'
 
-const { servers, iranian, international, loading, error, lastUpdated, refresh } = useMCTracker()
+const { servers, iranian, international, unclassified, loading, error, lastUpdated, refresh } = useMCTracker()
 const category = ref<'iran' | 'global'>('iran')
 const search = ref('')
 const sort = ref<'players' | 'name'>('players')
@@ -60,7 +60,7 @@ onMounted(() => { void refresh() })
 				<div class="mt-4 flex items-center justify-between border-t border-divider pt-3 text-sm"><span class="text-secondary">{{ category === 'iran' ? '🇮🇷 میزبانی ایران' : '🌍 بین‌المللی' }}</span><strong class="text-brand">مشاهده پروفایل ←</strong></div>
 			</article>
 		</div>
-		<p class="mt-6 text-xs text-secondary">داده‌های وضعیت و بازیکنان از API عمومی MC Tracker دریافت می‌شوند. توضیحات فقط در صورت ارائه توسط منبع نمایش داده می‌شوند؛ اطلاعات ناموجود به‌صورت ساختگی تولید نمی‌شوند.</p>
+		<p v-if="unclassified.length" class="mt-6 text-xs text-secondary">{{ unclassified.length }} سرور به‌دلیل مشخص نبودن کشور محل میزبانی، در هیچ‌یک از دو دسته قرار نگرفته‌اند؛ برای جلوگیری از دسته‌بندی اشتباه، کشور آن‌ها حدس زده نمی‌شود.</p><p class="mt-2 text-xs text-secondary">داده‌های وضعیت و بازیکنان از API عمومی MC Tracker دریافت می‌شوند. دسته‌بندی کشور فقط بر اساس کد کشور موجود در اطلاعات منبع انجام می‌شود؛ سرورهای خارجیِ خارج از فهرست MC Tracker تا زمان اتصال منبع بین‌المللی یا ثبت مستقل، در این فهرست ظاهر نمی‌شوند.</p>
 	</main>
 </template>
 
