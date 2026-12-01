@@ -14,7 +14,6 @@
 		</template>
 		<template #default>
 			<div v-if="project" class="mx-auto flex w-full flex-col gap-4">
-				<InstallWithModrinthApp :project="project" />
 				<DownloadProject
 					:project="project"
 					:versions="versions"
@@ -36,16 +35,7 @@
 				<div class="flex flex-col gap-4 empty:hidden">
 					<DownloadDependencies @download="onDownload" />
 				</div>
-				<ServersPromo
-					v-if="flags.showProjectPageDownloadModalServersPromo"
-					:link="`/hosting#plan`"
-					@close="
-						() => {
-							flags.showProjectPageDownloadModalServersPromo = false
-							saveFeatureFlags()
-						}
-					"
-				/>
+
 			</div>
 		</template>
 		<template v-if="showDownloadActions" #actions>
@@ -153,7 +143,6 @@ import {
 import { provideDownloadModalProvider } from './download-modal-provider'
 import DownloadDependencies from './DownloadDependencies.vue'
 import DownloadProject from './DownloadProject.vue'
-import InstallWithModrinthApp from './InstallWithModrinthApp.vue'
 
 type DownloadModalProject = Omit<Labrinth.Projects.v2.Project, 'project_type'> & {
 	project_type: DisplayProjectType
