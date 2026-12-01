@@ -27,7 +27,7 @@
     "message": "شیدرها"
   },
   "landing.subheading": {
-    "message": "مودها، مودپک‌ها، شیدرها و ساخته‌های جامعه ماینکرفت را در یک کتابخانه سینمایی کشف کن."
+    "message": "مودها، مودپک‌ها، شیدرها و ساخته‌های جامعه ماینکرفت را در یک کتابخانه یکپارچه و سینمایی پیدا کن."
   },
   "modnex.brand.name": {
     "message": "MODNEX"
@@ -45,7 +45,7 @@
     "message": "لودر"
   },
   "modnex.footer.api": {
-    "message": "مستندات API مودرینث"
+    "message": "مستندات API زیرساخت (Modrinth)"
   },
   "modnex.footer.changelog": {
     "message": "تغییرات نسخه‌ها"
@@ -84,7 +84,7 @@
     "message": "پلاگین‌ها"
   },
   "modnex.footer.powered-by": {
-    "message": "اطلاعات پروژه‌ها با API مودرینث دریافت می‌شود."
+    "message": "داده پروژه‌ها از API رسمی Modrinth دریافت می‌شود."
   },
   "modnex.footer.projects": {
     "message": "پروژه‌های شما"
@@ -114,7 +114,7 @@
     "message": "ابزارها"
   },
   "modnex.home.kicker": {
-    "message": "جهان مودهای ماینکرفت، از نو طراحی‌شده"
+    "message": "جهان مودهای ماینکرفت؛ با هویت MODNEX"
   },
   "modnex.home.quick-links.label": {
     "message": "دسته‌بندی محتوا"
@@ -163,5 +163,248 @@
   },
   "modnex.sort.updated": {
     "message": "آخرین به‌روزرسانی"
+  },
+  "landing.heading.the-place-for-minecraft": {
+    "message": "دنیای ماینکرفت تو، با {content} گسترده‌تر می‌شود"
+  },
+  "landing.error.failedToLoadRandomProjects": {
+    "message": "بارگذاری پروژه‌های پیشنهادی ناموفق بود."
+  },
+  "messages.noResults": {
+    "message": "نتیجه‌ای برای جست‌وجوی شما پیدا نشد."
+  },
+  "landing.section.for-players.label": {
+    "message": "برای بازیکنان"
+  },
+  "landing.section.for-creators.label": {
+    "message": "برای سازندگان"
+  },
+  "landing.section.for-players.tagline": {
+    "message": "بیش از {count, number} ساخته را کشف کن"
+  },
+  "landing.section.for-creators.tagline": {
+    "message": "ساخته‌هایت را با دنیا به اشتراک بگذار"
+  },
+  "landing.section.for-players.description": {
+    "message": "از زیست‌بوم‌های جادویی تا سیاه‌چال‌های اسرارآمیز، محتوایی پیدا کن که تجربه ماینکرفتت را متحول کند."
+  },
+  "landing.section.for-creators.description": {
+    "message": "برای ساخته‌هایت یک خانه آنلاین بساز و آن‌ها را به بازیکنان بیشتری معرفی کن."
+  },
+  "landing.feature.search.heading": {
+    "message": "چیزی را که می‌خواهی سریع و آسان پیدا کن"
+  },
+  "landing.feature.search.description": {
+    "message": "جست‌وجو و فیلترهای قدرتمند MODNEX کمک می‌کنند پروژه مناسب را همان لحظه پیدا کنی."
+  },
+  "landing.feature.follow.heading": {
+    "message": "پروژه‌های موردعلاقه‌ات را دنبال کن"
+  },
+  "landing.feature.follow.description": {
+    "message": "با هر به‌روزرسانی پروژه‌های محبوبت اعلان دریافت کن و از آخرین تغییرات باخبر بمان."
+  },
+  "landing.feature.launcher.heading": {
+    "message": "با لانچر دلخواهت بازی کن"
+  },
+  "landing.feature.launcher.description": {
+    "message": "MODNEX برای جست‌وجوی پروژه‌ها از API رسمی Modrinth استفاده می‌کند. پروژه‌هایی را که اینجا پیدا می‌کنی با لانچرهای سازگار مانند ATLauncher و Prism Launcher نصب کن."
+  },
+  "landing.notifications.heading": {
+    "message": "اعلان‌ها"
+  },
+  "landing.notifications.has-been-updated": {
+    "message": "{title} به‌روزرسانی شد!"
+  },
+  "landing.notifications.version-released": {
+    "message": "نسخه {version} برای {gameVersion} منتشر شد"
+  },
+  "landing.notifications.received-time": {
+    "message": "دریافت‌شده {time}"
+  },
+  "landing.launcher.graphic-alt": {
+    "message": "پیش‌نمایش مفهومی یک پنجره ماینکرفت با نورپردازی آبی و بنفش MODNEX."
+  },
+  "landing.launcher.prism-launcher-label": {
+    "message": "Prism Launcher"
+  },
+  "landing.launcher.atlauncher-label": {
+    "message": "ATLauncher"
+  },
+  "landing.creator.feature.discovery.title": {
+    "message": "دیده‌شدن پروژه‌ها"
+  },
+  "landing.creator.feature.discovery.description": {
+    "message": "پروژه‌هایت را از طریق جست‌وجو، صفحه اصلی و انجمن سازندگان به بازیکنان بیشتری معرفی کن."
+  },
+  "landing.creator.feature.team-management.title": {
+    "message": "مدیریت تیم"
+  },
+  "landing.creator.feature.team-management.description": {
+    "message": "هم‌تیمی‌هایت را دعوت کن و نقش‌ها و دسترسی‌ها را به‌سادگی مدیریت کن."
+  },
+  "landing.creator.feature.monetization.title": {
+    "message": "مدیریت درآمد سازندگان"
+  },
+  "landing.creator.feature.monetization.description": {
+    "message": "وضعیت درآمد و پرداخت‌های مربوط به حساب سازندگی‌ات را از داشبورد پیگیری کن."
+  },
+  "landing.creator.feature.diverse-ecosystem.title": {
+    "message": "ارتباط با ابزارهای توسعه"
+  },
+  "landing.creator.feature.diverse-ecosystem.description": {
+    "message": "ابزارهای انتشار و ساخت پروژه‌ات را به فرایند مدیریت نسخه‌ها متصل کن."
+  },
+  "landing.creator.feature.data-statistics.title": {
+    "message": "آمار و گزارش‌ها"
+  },
+  "landing.creator.feature.data-statistics.description": {
+    "message": "گزارش بازدید، دانلود و عملکرد پروژه‌هایت را مشاهده کن."
+  },
+  "landing.creator.feature.constantly-evolving.title": {
+    "message": "همیشه در حال پیشرفت"
+  },
+  "landing.creator.feature.constantly-evolving.description": {
+    "message": "با به‌روزرسانی‌های منظم تیم MODNEX، تجربه‌ای بهتر برای مدیریت محتوای ماینکرفت داشته باش."
+  },
+  "layout.nav.home": {
+    "message": "خانه"
+  },
+  "layout.nav.search": {
+    "message": "جست‌وجو"
+  },
+  "layout.nav.discover": {
+    "message": "کشف محتوا"
+  },
+  "layout.menu-toggle.action": {
+    "message": "باز و بسته‌کردن منو"
+  },
+  "layout.avatar.alt": {
+    "message": "تصویر نمایه شما"
+  },
+  "layout.action.change-theme": {
+    "message": "تغییر پوسته"
+  },
+  "layout.nav.modrinth-home-page": {
+    "message": "صفحه اصلی MODNEX"
+  },
+  "layout.action.create-new": {
+    "message": "ساخت مورد جدید..."
+  },
+  "layout.action.publish": {
+    "message": "انتشار"
+  },
+  "layout.publish.email-verification-required.title": {
+    "message": "تأیید ایمیل لازم است"
+  },
+  "layout.publish.email-verification-required.description": {
+    "message": "برای انتشار در MODNEX باید ایمیل خود را تأیید کنید."
+  },
+  "layout.action.review-projects": {
+    "message": "بررسی پروژه‌ها"
+  },
+  "layout.action.reports": {
+    "message": "بررسی گزارش‌ها"
+  },
+  "layout.action.external-projects": {
+    "message": "پروژه‌های خارجی"
+  },
+  "layout.action.user-lookup": {
+    "message": "جست‌وجوی کاربر"
+  },
+  "layout.action.file-lookup": {
+    "message": "جست‌وجوی فایل"
+  },
+  "layout.action.manage-server-notices": {
+    "message": "مدیریت اعلان‌های سرور"
+  },
+  "layout.action.analytics-events": {
+    "message": "رویدادهای تحلیلی"
+  },
+  "layout.action.new-project": {
+    "message": "پروژه جدید"
+  },
+  "layout.action.new-server-project": {
+    "message": "پروژه سرور جدید"
+  },
+  "layout.action.new-collection": {
+    "message": "مجموعه جدید"
+  },
+  "layout.action.new-organization": {
+    "message": "سازمان جدید"
+  },
+  "layout.nav.profile": {
+    "message": "نمایه"
+  },
+  "layout.nav.saved-projects": {
+    "message": "پروژه‌های ذخیره‌شده"
+  },
+  "layout.nav.upgrade-to-modrinth-plus": {
+    "message": "ارتقا به MODNEX+"
+  },
+  "layout.nav.projects": {
+    "message": "پروژه‌ها"
+  },
+  "layout.nav.organizations": {
+    "message": "سازمان‌ها"
+  },
+  "layout.nav.revenue": {
+    "message": "درآمد"
+  },
+  "layout.nav.active-reports": {
+    "message": "گزارش‌های فعال"
+  },
+  "layout.nav.switch-account": {
+    "message": "تغییر حساب"
+  },
+  "layout.nav.add-account": {
+    "message": "افزودن حساب"
+  },
+  "layout.nav.remove-account": {
+    "message": "حذف حساب"
+  },
+  "layout.nav.use-signed-out": {
+    "message": "ادامه بدون ورود"
+  },
+  "layout.nav.switch-account-failed": {
+    "message": "تغییر حساب انجام نشد. دوباره تلاش کنید."
+  },
+  "layout.mobile.open-menu": {
+    "message": "بازکردن منو"
+  },
+  "layout.mobile.close-menu": {
+    "message": "بستن منو"
+  },
+  "layout.meta.description": {
+    "message": "مودها، مودپک‌ها، شیدرها، ریسورس‌پک‌ها، دیتاپک‌ها و پلاگین‌های ماینکرفت را در MODNEX کشف و منتشر کن."
+  },
+  "layout.meta.og-description": {
+    "message": "کشف و انتشار محتوای ماینکرفت در MODNEX"
+  },
+  "auth.sign-in.sign-in-with": {
+    "message": "ورود به MODNEX"
+  },
+  "auth.sign-in.provider-notice": {
+    "message": "احراز هویت از طریق سرویس رسمی حساب کاربری Modrinth انجام می‌شود. برای ورود به MODNEX از حساب موجود Modrinth خود استفاده کنید."
+  },
+  "auth.sign-in.launcher.reauthenticate.title": {
+    "message": "تأیید حساب MODNEX"
+  },
+  "auth.sign-in.choose-account": {
+    "message": "یک حساب برای MODNEX انتخاب کنید"
+  },
+  "modnex.desktop.title": {
+    "message": "نسخه دسکتاپ MODNEX"
+  },
+  "modnex.desktop.status": {
+    "message": "در حال توسعه"
+  },
+  "modnex.desktop.description": {
+    "message": "کلاینت دسکتاپ MODNEX در حال توسعه است. فعلاً می‌توانی پروژه‌ها را در وب‌سایت پیدا کنی؛ اطلاعات دانلود پس از آماده‌شدن برنامه همین‌جا منتشر می‌شود."
+  },
+  "modnex.desktop.explore": {
+    "message": "مشاهده پروژه‌های ماینکرفت"
+  },
+  "modnex.desktop.note": {
+    "message": "هنوز فایل نصب دسکتاپی منتشر نشده است؛ ما لانچر محصول دیگری را با نام MODNEX عرضه نمی‌کنیم."
   }
 }
